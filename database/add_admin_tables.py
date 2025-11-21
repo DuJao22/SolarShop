@@ -1,5 +1,6 @@
 import sqlite3
 import os
+from werkzeug.security import generate_password_hash
 
 def add_admin_tables():
     db_path = 'database/ecommerce.db'
@@ -41,12 +42,20 @@ def add_admin_tables():
     
     if admin_existe == 0:
         # Inserir usuário admin padrão (senha: admin123)
+        hashed_password = generate_password_hash('admin123')
         cursor.execute('''
             INSERT INTO usuarios_admin (username, password, nome, email)
             VALUES (?, ?, ?, ?)
-        ''', ('admin', 'admin123', 'Administrador', 'admin@ecosolar.com'))
+        ''', ('admin', hashed_password, 'Administrador', 'admin@ecosolar.com'))
         print("Usuário admin criado com sucesso!")
         print("Login: admin | Senha: admin123")
+    else:
+        # Atualizar senha existente para hash (se ainda estiver em texto plano)
+        admin_atual = cursor.execute('SELECT password FROM usuarios_admin WHERE username = ?', ('admin',)).fetchone()
+        if admin_atual and admin_atual[0] == 'admin123':
+            hashed_password = generate_password_hash('admin123')
+            cursor.execute('UPDATE usuarios_admin SET password = ? WHERE username = ?', (hashed_password, 'admin'))
+            print("Senha do admin atualizada para hash!")
     
     # Verificar se já existem configurações
     config_existe = cursor.execute('SELECT COUNT(*) FROM configuracoes').fetchone()[0]
