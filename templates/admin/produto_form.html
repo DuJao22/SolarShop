@@ -1,0 +1,121 @@
+{% extends "admin/base.html" %}
+
+{% block title %}{{ 'Editar' if produto else 'Novo' }} Produto{% endblock %}
+{% block page_title %}{{ 'Editar' if produto else 'Novo' }} Produto{% endblock %}
+
+{% block content %}
+<div class="section-card">
+    <form method="POST" enctype="multipart/form-data" class="product-form">
+        <div class="form-grid">
+            <div class="form-group col-2">
+                <label for="nome">Nome do Produto *</label>
+                <input type="text" id="nome" name="nome" value="{{ produto.nome if produto else '' }}" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="slug">Slug (URL)</label>
+                <input type="text" id="slug" name="slug" value="{{ produto.slug if produto else '' }}" placeholder="auto-gerado">
+                <small>Deixe em branco para gerar automaticamente</small>
+            </div>
+            
+            <div class="form-group">
+                <label for="categoria_id">Categoria *</label>
+                <select id="categoria_id" name="categoria_id" required>
+                    <option value="">Selecione...</option>
+                    {% for cat in categorias %}
+                        <option value="{{ cat.id }}" {{ 'selected' if produto and produto.categoria_id == cat.id else '' }}>
+                            {{ cat.nome }}
+                        </option>
+                    {% endfor %}
+                </select>
+            </div>
+            
+            <div class="form-group col-3">
+                <label for="descricao">Descrição</label>
+                <textarea id="descricao" name="descricao" rows="4">{{ produto.descricao if produto else '' }}</textarea>
+            </div>
+            
+            <div class="form-group col-3">
+                <label for="especificacoes">Especificações</label>
+                <textarea id="especificacoes" name="especificacoes" rows="4">{{ produto.especificacoes if produto else '' }}</textarea>
+            </div>
+            
+            <div class="form-group">
+                <label for="preco_original">Preço Original *</label>
+                <input type="number" step="0.01" id="preco_original" name="preco_original" 
+                       value="{{ produto.preco_original if produto else '' }}" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="preco_pix">Preço PIX *</label>
+                <input type="number" step="0.01" id="preco_pix" name="preco_pix" 
+                       value="{{ produto.preco_pix if produto else '' }}" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="preco_parcelado">Preço Parcelado *</label>
+                <input type="number" step="0.01" id="preco_parcelado" name="preco_parcelado" 
+                       value="{{ produto.preco_parcelado if produto else '' }}" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="parcelas">Número de Parcelas</label>
+                <input type="number" id="parcelas" name="parcelas" 
+                       value="{{ produto.parcelas if produto else '12' }}">
+            </div>
+            
+            <div class="form-group">
+                <label for="estoque">Estoque *</label>
+                <input type="number" id="estoque" name="estoque" 
+                       value="{{ produto.estoque if produto else '0' }}" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="desconto_percentual">Desconto (%)</label>
+                <input type="number" id="desconto_percentual" name="desconto_percentual" 
+                       value="{{ produto.desconto_percentual if produto else '0' }}">
+            </div>
+            
+            <div class="form-group col-3">
+                <label>Imagem Principal</label>
+                {% if produto and produto.imagem_principal %}
+                    <div class="current-image">
+                        <img src="{{ produto.imagem_principal }}" alt="{{ produto.nome }}">
+                    </div>
+                {% endif %}
+                <input type="file" name="imagem_principal" accept="image/*">
+                <small>ou</small>
+                <input type="text" name="imagem_url" placeholder="URL da imagem" 
+                       value="{{ produto.imagem_principal if produto else '' }}">
+            </div>
+            
+            <div class="form-group col-3">
+                <label>Opções</label>
+                <div class="checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="destaque" {{ 'checked' if produto and produto.destaque else '' }}>
+                        <span>Produto em Destaque</span>
+                    </label>
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="novidade" {{ 'checked' if produto and produto.novidade else '' }}>
+                        <span>Produto Novo</span>
+                    </label>
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="frete_gratis" {{ 'checked' if produto and produto.frete_gratis else '' }}>
+                        <span>Frete Grátis</span>
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <div class="form-actions">
+            <a href="{{ url_for('admin_produtos') }}" class="btn-secondary">
+                <i class="fas fa-times"></i> Cancelar
+            </a>
+            <button type="submit" class="btn-primary">
+                <i class="fas fa-save"></i> Salvar Produto
+            </button>
+        </div>
+    </form>
+</div>
+{% endblock %}

@@ -1,0 +1,55 @@
+{% extends "admin/base.html" %}
+
+{% block title %}Categorias{% endblock %}
+{% block page_title %}Gerenciar Categorias{% endblock %}
+
+{% block content %}
+<div class="section-card">
+    <div class="section-header">
+        <h2><i class="fas fa-tags"></i> Lista de Categorias</h2>
+        <a href="{{ url_for('admin_categoria_nova') }}" class="btn-primary">
+            <i class="fas fa-plus"></i> Nova Categoria
+        </a>
+    </div>
+    
+    <div class="table-responsive">
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nome</th>
+                    <th>Slug</th>
+                    <th>Descrição</th>
+                    <th>Ordem</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for categoria in categorias %}
+                <tr>
+                    <td>{{ categoria.id }}</td>
+                    <td><strong>{{ categoria.nome }}</strong></td>
+                    <td><code>{{ categoria.slug }}</code></td>
+                    <td>{{ categoria.descricao }}</td>
+                    <td>{{ categoria.ordem }}</td>
+                    <td>
+                        <div class="action-buttons">
+                            <a href="{{ url_for('admin_categoria_editar', id=categoria.id) }}" 
+                               class="btn-icon btn-edit" title="Editar">
+                                <i class="fas fa-edit"></i>
+                            </a>
+                            <a href="{{ url_for('admin_categoria_excluir', id=categoria.id) }}" 
+                               class="btn-icon btn-delete" 
+                               title="Excluir"
+                               onclick="return confirm('Tem certeza que deseja excluir esta categoria?')">
+                                <i class="fas fa-trash"></i>
+                            </a>
+                        </div>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}

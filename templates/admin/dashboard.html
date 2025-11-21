@@ -1,0 +1,94 @@
+{% extends "admin/base.html" %}
+
+{% block title %}Dashboard{% endblock %}
+{% block page_title %}Dashboard{% endblock %}
+
+{% block content %}
+<div class="stats-grid">
+    <div class="stat-card">
+        <div class="stat-icon">
+            <i class="fas fa-box"></i>
+        </div>
+        <div class="stat-info">
+            <h3>{{ total_produtos }}</h3>
+            <p>Total de Produtos</p>
+        </div>
+    </div>
+    
+    <div class="stat-card">
+        <div class="stat-icon">
+            <i class="fas fa-tags"></i>
+        </div>
+        <div class="stat-info">
+            <h3>{{ total_categorias }}</h3>
+            <p>Categorias</p>
+        </div>
+    </div>
+    
+    <div class="stat-card">
+        <div class="stat-icon">
+            <i class="fas fa-star"></i>
+        </div>
+        <div class="stat-info">
+            <h3>{{ produtos_destaque }}</h3>
+            <p>Em Destaque</p>
+        </div>
+    </div>
+    
+    <div class="stat-card">
+        <div class="stat-icon">
+            <i class="fas fa-exclamation-triangle"></i>
+        </div>
+        <div class="stat-info">
+            <h3>{{ produtos_sem_estoque }}</h3>
+            <p>Sem Estoque</p>
+        </div>
+    </div>
+</div>
+
+<div class="section-card">
+    <div class="section-header">
+        <h2><i class="fas fa-clock"></i> Produtos Recentes</h2>
+        <a href="{{ url_for('admin_produtos') }}" class="btn-primary">
+            <i class="fas fa-box"></i> Ver Todos
+        </a>
+    </div>
+    
+    <div class="table-responsive">
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>Imagem</th>
+                    <th>Nome</th>
+                    <th>Categoria</th>
+                    <th>Preço PIX</th>
+                    <th>Estoque</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for produto in produtos_recentes %}
+                <tr>
+                    <td>
+                        <img src="{{ produto.imagem_principal }}" alt="{{ produto.nome }}" class="product-thumb">
+                    </td>
+                    <td>{{ produto.nome }}</td>
+                    <td>{{ produto.categoria_nome }}</td>
+                    <td>R$ {{ "%.2f"|format(produto.preco_pix) }}</td>
+                    <td>
+                        <span class="badge badge-{{ 'success' if produto.estoque > 0 else 'danger' }}">
+                            {{ produto.estoque }}
+                        </span>
+                    </td>
+                    <td>
+                        <a href="{{ url_for('admin_produto_editar', id=produto.id) }}" class="btn-icon" title="Editar">
+                            <i class="fas fa-edit"></i>
+                        </a>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}
