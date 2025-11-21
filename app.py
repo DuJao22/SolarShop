@@ -107,7 +107,7 @@ def admin_dashboard():
     ''').fetchone()['media'] or 0
     
     # Produtos por categoria para gráfico
-    produtos_por_categoria = db.execute('''
+    produtos_por_categoria_raw = db.execute('''
         SELECT c.nome, COUNT(p.id) as total, SUM(p.preco_pix * p.estoque) as valor_estoque
         FROM categorias c
         LEFT JOIN produtos p ON p.categoria_id = c.id
@@ -115,13 +115,19 @@ def admin_dashboard():
         ORDER BY total DESC
     ''').fetchall()
     
+    # Convert Row objects to dicts
+    produtos_por_categoria = [dict(row) for row in produtos_por_categoria_raw]
+    
     # Produtos mais valiosos
-    produtos_top_valor = db.execute('''
+    produtos_top_valor_raw = db.execute('''
         SELECT p.nome, p.preco_pix, p.estoque, (p.preco_pix * p.estoque) as valor_total
         FROM produtos p
         ORDER BY valor_total DESC
         LIMIT 5
     ''').fetchall()
+    
+    # Convert Row objects to dicts
+    produtos_top_valor = [dict(row) for row in produtos_top_valor_raw]
     
     # Análise de estoque
     produtos_baixo_estoque = db.execute('''
