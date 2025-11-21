@@ -1,0 +1,58 @@
+
+{% extends "admin/base.html" %}
+
+{% block title %}Vendas{% endblock %}
+{% block page_title %}Gerenciar Vendas{% endblock %}
+
+{% block content %}
+<div class="section-card">
+    <div class="section-header">
+        <h2><i class="fas fa-shopping-cart"></i> Lista de Vendas</h2>
+        <a href="{{ url_for('admin_venda_nova') }}" class="btn-primary">
+            <i class="fas fa-plus"></i> Nova Venda
+        </a>
+    </div>
+    
+    <div class="table-responsive">
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>Número</th>
+                    <th>Cliente</th>
+                    <th>Data</th>
+                    <th>Pagamento</th>
+                    <th>Valor Total</th>
+                    <th>Status</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for pedido in pedidos %}
+                <tr>
+                    <td><strong>{{ pedido.numero_pedido }}</strong></td>
+                    <td>
+                        {{ pedido.cliente_nome or 'N/A' }}<br>
+                        <small>{{ pedido.cliente_email or '' }}</small>
+                    </td>
+                    <td>{{ pedido.data_pedido.split()[0] if pedido.data_pedido else 'N/A' }}</td>
+                    <td>{{ pedido.forma_pagamento|upper }}</td>
+                    <td><strong>R$ {{ "{:,.2f}".format(pedido.valor_total) }}</strong></td>
+                    <td>
+                        <span class="badge badge-{{ 'success' if pedido.status == 'confirmado' else ('warning' if pedido.status == 'pendente' else 'danger') }}">
+                            {{ pedido.status|capitalize }}
+                        </span>
+                    </td>
+                    <td>
+                        <div class="action-buttons">
+                            <a href="{{ url_for('admin_venda_detalhes', id=pedido.id) }}" class="btn-icon btn-view" title="Ver Detalhes">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                        </div>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}

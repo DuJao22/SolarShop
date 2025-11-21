@@ -1,0 +1,75 @@
+
+{% extends "admin/base.html" %}
+
+{% block title %}Detalhes da Venda{% endblock %}
+{% block page_title %}Venda {{ pedido.numero_pedido }}{% endblock %}
+
+{% block content %}
+<div class="section-card">
+    <div class="form-grid">
+        <div class="form-group col-2">
+            <strong>Cliente:</strong> {{ pedido.cliente_nome }}<br>
+            <strong>E-mail:</strong> {{ pedido.cliente_email }}<br>
+            <strong>Telefone:</strong> {{ pedido.cliente_telefone or 'N/A' }}
+        </div>
+        
+        <div class="form-group">
+            <strong>Data:</strong> {{ pedido.data_pedido }}<br>
+            <strong>Status:</strong> 
+            <span class="badge badge-{{ 'success' if pedido.status == 'confirmado' else ('warning' if pedido.status == 'pendente' else 'danger') }}">
+                {{ pedido.status|capitalize }}
+            </span><br>
+            <strong>Pagamento:</strong> {{ pedido.forma_pagamento|upper }}
+        </div>
+    </div>
+    
+    <hr>
+    
+    <h3>Produtos</h3>
+    <div class="table-responsive">
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>Produto</th>
+                    <th>Quantidade</th>
+                    <th>Preço Unit.</th>
+                    <th>Subtotal</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for item in itens %}
+                <tr>
+                    <td>{{ item.produto_nome }}</td>
+                    <td>{{ item.quantidade }}</td>
+                    <td>R$ {{ "{:,.2f}".format(item.preco_unitario) }}</td>
+                    <td><strong>R$ {{ "{:,.2f}".format(item.subtotal) }}</strong></td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    
+    <hr>
+    
+    <div class="form-grid">
+        <div class="form-group"></div>
+        <div class="form-group">
+            <p><strong>Produtos:</strong> R$ {{ "{:,.2f}".format(pedido.valor_produtos) }}</p>
+            <p><strong>Frete:</strong> R$ {{ "{:,.2f}".format(pedido.valor_frete) }}</p>
+            <p><strong>Desconto:</strong> R$ {{ "{:,.2f}".format(pedido.valor_desconto) }}</p>
+            <h3><strong>Total:</strong> R$ {{ "{:,.2f}".format(pedido.valor_total) }}</h3>
+        </div>
+    </div>
+    
+    {% if pedido.observacoes %}
+    <hr>
+    <p><strong>Observações:</strong><br>{{ pedido.observacoes }}</p>
+    {% endif %}
+    
+    <div class="form-actions">
+        <a href="{{ url_for('admin_vendas') }}" class="btn-secondary">
+            <i class="fas fa-arrow-left"></i> Voltar
+        </a>
+    </div>
+</div>
+{% endblock %}

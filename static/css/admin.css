@@ -447,6 +447,16 @@ body {
 
 .btn-delete:hover {
     background: #cc4444;
+    color: white;
+}
+
+.btn-icon.btn-view {
+    background: #4facfe;
+    color: white;
+}
+
+.btn-icon.btn-view:hover {
+    background: #00f2fe;
 }
 
 .form-grid {
@@ -683,27 +693,27 @@ body {
     .sidebar {
         transform: translateX(-100%);
     }
-    
+
     .main-content {
         margin-left: 0;
     }
-    
+
     .stats-grid {
         grid-template-columns: 1fr;
     }
-    
+
     .alerts-grid {
         grid-template-columns: 1fr;
     }
-    
+
     .analytics-grid {
         grid-template-columns: 1fr;
     }
-    
+
     .form-grid {
         grid-template-columns: 1fr;
     }
-    
+
     .form-grid .col-2,
     .form-grid .col-3 {
         grid-column: span 1;

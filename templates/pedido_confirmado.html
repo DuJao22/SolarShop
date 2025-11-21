@@ -1,0 +1,137 @@
+
+{% extends "base.html" %}
+
+{% block title %}Pedido Confirmado - EcoSolar{% endblock %}
+
+{% block content %}
+<section class="confirmation-page">
+    <div class="container">
+        <div class="confirmation-box">
+            <div class="success-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            
+            <h1>Pedido Realizado com Sucesso!</h1>
+            <p class="order-number">Número do Pedido: <strong>{{ pedido.numero_pedido }}</strong></p>
+            
+            <div class="order-info">
+                <h2>Detalhes do Pedido</h2>
+                
+                <div class="info-grid">
+                    <div>
+                        <strong>Cliente:</strong> {{ pedido.cliente_nome }}<br>
+                        <strong>E-mail:</strong> {{ pedido.cliente_email }}<br>
+                        <strong>Forma de Pagamento:</strong> {{ pedido.forma_pagamento|upper }}
+                    </div>
+                    <div>
+                        <strong>Status:</strong> 
+                        <span class="badge badge-warning">{{ pedido.status|capitalize }}</span><br>
+                        <strong>Total:</strong> 
+                        <span style="font-size: 24px; color: #30d158;">R$ {{ "{:,.2f}".format(pedido.valor_total) }}</span>
+                    </div>
+                </div>
+                
+                <hr>
+                
+                <h3>Produtos</h3>
+                <table class="order-table">
+                    <thead>
+                        <tr>
+                            <th>Produto</th>
+                            <th>Quantidade</th>
+                            <th>Subtotal</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for item in itens %}
+                        <tr>
+                            <td>{{ item.produto_nome }}</td>
+                            <td>{{ item.quantidade }}</td>
+                            <td>R$ {{ "{:,.2f}".format(item.subtotal) }}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="next-steps">
+                <h3>Próximos Passos</h3>
+                <p>Enviamos um e-mail de confirmação para <strong>{{ pedido.cliente_email }}</strong> com todos os detalhes do seu pedido.</p>
+                <p>Em breve entraremos em contato para confirmar o pagamento e dar continuidade à entrega.</p>
+            </div>
+            
+            <a href="{{ url_for('index') }}" class="btn btn-primary btn-large">
+                <i class="fas fa-home"></i> Voltar para a Página Inicial
+            </a>
+        </div>
+    </div>
+</section>
+
+<style>
+.confirmation-page {
+    padding: 60px 20px;
+    background: var(--fundo);
+}
+
+.confirmation-box {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    padding: 40px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.success-icon {
+    font-size: 80px;
+    color: #30d158;
+    margin-bottom: 20px;
+}
+
+.order-number {
+    font-size: 20px;
+    color: var(--tom-5);
+    margin: 20px 0;
+}
+
+.order-info {
+    text-align: left;
+    margin: 30px 0;
+    padding: 20px;
+    background: var(--fundo);
+    border-radius: var(--border-radius);
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.order-table {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.order-table th,
+.order-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid var(--tom-2);
+}
+
+.next-steps {
+    background: #e3f2fd;
+    padding: 20px;
+    border-radius: var(--border-radius);
+    margin: 30px 0;
+}
+
+.next-steps h3 {
+    color: var(--primaria);
+    margin-bottom: 10px;
+}
+</style>
+{% endblock %}

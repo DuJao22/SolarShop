@@ -8,22 +8,32 @@
 <!-- KPIs Principais -->
 <div class="stats-grid">
     <div class="stat-card">
-        <div class="stat-icon" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
-            <i class="fas fa-box"></i>
+        <div class="stat-icon" style="background: linear-gradient(135deg, #30d158 0%, #00a651 100%);">
+            <i class="fas fa-dollar-sign"></i>
         </div>
         <div class="stat-info">
-            <h3>{{ total_produtos }}</h3>
-            <p>Total de Produtos</p>
+            <h3>R$ {{ "{:,.2f}".format(faturamento_total) }}</h3>
+            <p>Faturamento Total</p>
+        </div>
+    </div>
+    
+    <div class="stat-card">
+        <div class="stat-icon" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+            <i class="fas fa-calendar-alt"></i>
+        </div>
+        <div class="stat-info">
+            <h3>R$ {{ "{:,.2f}".format(faturamento_mes) }}</h3>
+            <p>Faturamento do Mês</p>
         </div>
     </div>
     
     <div class="stat-card">
         <div class="stat-icon" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
-            <i class="fas fa-dollar-sign"></i>
+            <i class="fas fa-shopping-cart"></i>
         </div>
         <div class="stat-info">
-            <h3>R$ {{ "{:,.2f}".format(valor_total_estoque) }}</h3>
-            <p>Valor Total em Estoque</p>
+            <h3>{{ total_vendas }}</h3>
+            <p>Total de Vendas</p>
         </div>
     </div>
     
@@ -32,18 +42,8 @@
             <i class="fas fa-chart-line"></i>
         </div>
         <div class="stat-info">
-            <h3>R$ {{ "{:,.2f}".format(valor_medio_produto) }}</h3>
-            <p>Preço Médio por Produto</p>
-        </div>
-    </div>
-    
-    <div class="stat-card">
-        <div class="stat-icon" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
-            <i class="fas fa-tags"></i>
-        </div>
-        <div class="stat-info">
-            <h3>{{ total_categorias }}</h3>
-            <p>Categorias Ativas</p>
+            <h3>R$ {{ "{:,.2f}".format(ticket_medio) }}</h3>
+            <p>Ticket Médio</p>
         </div>
     </div>
 </div>
@@ -83,6 +83,16 @@
 
 <!-- Gráficos e Análises -->
 <div class="analytics-grid">
+    <!-- Gráfico de Faturamento -->
+    <div class="section-card">
+        <div class="section-header">
+            <h2><i class="fas fa-chart-line"></i> Faturamento Mensal (Últimos 6 Meses)</h2>
+        </div>
+        <div class="chart-container">
+            <canvas id="salesChart"></canvas>
+        </div>
+    </div>
+    
     <!-- Gráfico de Produtos por Categoria -->
     <div class="section-card">
         <div class="section-header">
@@ -90,16 +100,6 @@
         </div>
         <div class="chart-container">
             <canvas id="categoryChart"></canvas>
-        </div>
-    </div>
-    
-    <!-- Gráfico de Valor em Estoque -->
-    <div class="section-card">
-        <div class="section-header">
-            <h2><i class="fas fa-chart-bar"></i> Valor em Estoque por Categoria</h2>
-        </div>
-        <div class="chart-container">
-            <canvas id="valueChart"></canvas>
         </div>
     </div>
 </div>
@@ -131,6 +131,47 @@
                         <div class="progress-bar">
                             <div class="progress-fill" style="width: {{ (produto.valor_total / produtos_top_valor[0].valor_total * 100) }}%"></div>
                         </div>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Pedidos Recentes -->
+<div class="section-card">
+    <div class="section-header">
+        <h2><i class="fas fa-shopping-bag"></i> Pedidos Recentes</h2>
+        <a href="{{ url_for('admin_vendas') }}" class="btn-primary">
+            <i class="fas fa-list"></i> Ver Todos
+        </a>
+    </div>
+    
+    <div class="table-responsive">
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>Número</th>
+                    <th>Cliente</th>
+                    <th>Data</th>
+                    <th>Pagamento</th>
+                    <th>Valor</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for pedido in pedidos_recentes %}
+                <tr>
+                    <td><strong>{{ pedido.numero_pedido }}</strong></td>
+                    <td>{{ pedido.cliente_nome or 'N/A' }}</td>
+                    <td>{{ pedido.data_pedido.split()[0] if pedido.data_pedido else 'N/A' }}</td>
+                    <td>{{ pedido.forma_pagamento|upper }}</td>
+                    <td><strong>R$ {{ "{:,.2f}".format(pedido.valor_total) }}</strong></td>
+                    <td>
+                        <span class="badge badge-{{ 'success' if pedido.status == 'confirmado' else ('warning' if pedido.status == 'pendente' else 'danger') }}">
+                            {{ pedido.status|capitalize }}
+                        </span>
                     </td>
                 </tr>
                 {% endfor %}
@@ -224,6 +265,59 @@
 <script>
 // Dados para os gráficos
 const categoriasData = {{ produtos_por_categoria|tojson }};
+const vendasData = {{ vendas_por_mes|tojson }};
+
+// Gráfico de Faturamento Mensal
+const salesCtx = document.getElementById('salesChart').getContext('2d');
+const salesChart = new Chart(salesCtx, {
+    type: 'line',
+    data: {
+        labels: vendasData.reverse().map(v => {
+            const [ano, mes] = v.mes.split('-');
+            const meses = ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez'];
+            return `${meses[parseInt(mes) - 1]}/${ano}`;
+        }),
+        datasets: [{
+            label: 'Faturamento (R$)',
+            data: vendasData.map(v => v.faturamento || 0),
+            borderColor: '#30d158',
+            backgroundColor: 'rgba(48, 209, 88, 0.1)',
+            borderWidth: 3,
+            fill: true,
+            tension: 0.4,
+            pointRadius: 5,
+            pointBackgroundColor: '#30d158',
+            pointBorderColor: '#fff',
+            pointBorderWidth: 2
+        }]
+    },
+    options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+            legend: {
+                display: false
+            },
+            tooltip: {
+                callbacks: {
+                    label: function(context) {
+                        return 'R$ ' + context.parsed.y.toLocaleString('pt-BR', {minimumFractionDigits: 2});
+                    }
+                }
+            }
+        },
+        scales: {
+            y: {
+                beginAtZero: true,
+                ticks: {
+                    callback: function(value) {
+                        return 'R$ ' + value.toLocaleString('pt-BR');
+                    }
+                }
+            }
+        }
+    }
+});
 
 // Configuração do gráfico de pizza - Produtos por Categoria
 const categoryCtx = document.getElementById('categoryChart').getContext('2d');
@@ -263,49 +357,6 @@ const categoryChart = new Chart(categoryCtx, {
                 callbacks: {
                     label: function(context) {
                         return context.label + ': ' + context.parsed + ' produtos';
-                    }
-                }
-            }
-        }
-    }
-});
-
-// Configuração do gráfico de barras - Valor em Estoque
-const valueCtx = document.getElementById('valueChart').getContext('2d');
-const valueChart = new Chart(valueCtx, {
-    type: 'bar',
-    data: {
-        labels: categoriasData.map(c => c.nome),
-        datasets: [{
-            label: 'Valor em Estoque (R$)',
-            data: categoriasData.map(c => c.valor_estoque || 0),
-            backgroundColor: 'rgba(102, 126, 234, 0.8)',
-            borderColor: 'rgba(102, 126, 234, 1)',
-            borderWidth: 2,
-            borderRadius: 8
-        }]
-    },
-    options: {
-        responsive: true,
-        maintainAspectRatio: false,
-        plugins: {
-            legend: {
-                display: false
-            },
-            tooltip: {
-                callbacks: {
-                    label: function(context) {
-                        return 'R$ ' + context.parsed.y.toLocaleString('pt-BR', {minimumFractionDigits: 2});
-                    }
-                }
-            }
-        },
-        scales: {
-            y: {
-                beginAtZero: true,
-                ticks: {
-                    callback: function(value) {
-                        return 'R$ ' + value.toLocaleString('pt-BR');
                     }
                 }
             }

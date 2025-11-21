@@ -106,6 +106,36 @@ def admin_dashboard():
         SELECT AVG(preco_pix) as media FROM produtos
     ''').fetchone()['media'] or 0
     
+    # Dados de vendas
+    total_vendas = db.execute('SELECT COUNT(*) as total FROM pedidos').fetchone()['total'] or 0
+    
+    faturamento_total = db.execute('''
+        SELECT SUM(valor_total) as total FROM pedidos WHERE status != 'cancelado'
+    ''').fetchone()['total'] or 0
+    
+    faturamento_mes = db.execute('''
+        SELECT SUM(valor_total) as total FROM pedidos 
+        WHERE status != 'cancelado' 
+        AND strftime('%Y-%m', data_pedido) = strftime('%Y-%m', 'now')
+    ''').fetchone()['total'] or 0
+    
+    ticket_medio = db.execute('''
+        SELECT AVG(valor_total) as media FROM pedidos WHERE status != 'cancelado'
+    ''').fetchone()['media'] or 0
+    
+    # Vendas por mês (últimos 6 meses)
+    vendas_por_mes_raw = db.execute('''
+        SELECT strftime('%Y-%m', data_pedido) as mes, 
+               COUNT(*) as total_pedidos,
+               SUM(valor_total) as faturamento
+        FROM pedidos 
+        WHERE status != 'cancelado'
+        GROUP BY mes
+        ORDER BY mes DESC
+        LIMIT 6
+    ''').fetchall()
+    vendas_por_mes = [dict(row) for row in vendas_por_mes_raw]
+    
     # Produtos por categoria para gráfico
     produtos_por_categoria_raw = db.execute('''
         SELECT c.nome, COUNT(p.id) as total, SUM(p.preco_pix * p.estoque) as valor_estoque
@@ -114,8 +144,6 @@ def admin_dashboard():
         GROUP BY c.id, c.nome
         ORDER BY total DESC
     ''').fetchall()
-    
-    # Convert Row objects to dicts
     produtos_por_categoria = [dict(row) for row in produtos_por_categoria_raw]
     
     # Produtos mais valiosos
@@ -125,8 +153,6 @@ def admin_dashboard():
         ORDER BY valor_total DESC
         LIMIT 5
     ''').fetchall()
-    
-    # Convert Row objects to dicts
     produtos_top_valor = [dict(row) for row in produtos_top_valor_raw]
     
     # Análise de estoque
@@ -142,6 +168,16 @@ def admin_dashboard():
         LIMIT 5
     ''').fetchall()
     
+    # Pedidos recentes
+    pedidos_recentes_raw = db.execute('''
+        SELECT p.*, c.nome as cliente_nome 
+        FROM pedidos p
+        LEFT JOIN clientes c ON p.cliente_id = c.id
+        ORDER BY p.data_pedido DESC
+        LIMIT 5
+    ''').fetchall()
+    pedidos_recentes = [dict(row) for row in pedidos_recentes_raw]
+    
     db.close()
     
     return render_template('admin/dashboard.html',
@@ -154,7 +190,13 @@ def admin_dashboard():
                          valor_medio_produto=valor_medio_produto,
                          produtos_por_categoria=produtos_por_categoria,
                          produtos_top_valor=produtos_top_valor,
-                         produtos_recentes=produtos_recentes)
+                         produtos_recentes=produtos_recentes,
+                         total_vendas=total_vendas,
+                         faturamento_total=faturamento_total,
+                         faturamento_mes=faturamento_mes,
+                         ticket_medio=ticket_medio,
+                         vendas_por_mes=vendas_por_mes,
+                         pedidos_recentes=pedidos_recentes)
 
 @app.route('/admin/api/analytics')
 @login_required
@@ -780,6 +822,300 @@ def atualizar_carrinho():
 @app.route('/sobre')
 def sobre():
     return render_template('sobre.html')
+
+@app.route('/admin/vendas')
+@login_required
+def admin_vendas():
+    db = get_db()
+    pedidos = db.execute('''
+        SELECT p.*, c.nome as cliente_nome, c.email as cliente_email
+        FROM pedidos p
+        LEFT JOIN clientes c ON p.cliente_id = c.id
+        ORDER BY p.data_pedido DESC
+    ''').fetchall()
+    db.close()
+    return render_template('admin/vendas.html', pedidos=pedidos)
+
+@app.route('/admin/vendas/nova', methods=['GET', 'POST'])
+@login_required
+def admin_venda_nova():
+    if request.method == 'POST':
+        try:
+            # Dados do cliente
+            cliente_nome = request.form.get('cliente_nome', '').strip()
+            cliente_email = request.form.get('cliente_email', '').strip()
+            cliente_telefone = request.form.get('cliente_telefone', '').strip()
+            
+            # Dados do pedido
+            forma_pagamento = request.form.get('forma_pagamento', 'pix')
+            valor_frete = float(request.form.get('valor_frete', 0))
+            valor_desconto = float(request.form.get('valor_desconto', 0))
+            observacoes = request.form.get('observacoes', '').strip()
+            
+            # Produtos
+            produtos_ids = request.form.getlist('produto_id[]')
+            quantidades = request.form.getlist('quantidade[]')
+            
+            if not produtos_ids:
+                flash('Adicione pelo menos um produto ao pedido!', 'error')
+                return redirect(url_for('admin_venda_nova'))
+            
+            db = get_db()
+            
+            # Criar ou buscar cliente
+            cliente = db.execute('SELECT id FROM clientes WHERE email = ?', (cliente_email,)).fetchone()
+            if cliente:
+                cliente_id = cliente['id']
+            else:
+                cursor = db.execute('''
+                    INSERT INTO clientes (nome, email, telefone)
+                    VALUES (?, ?, ?)
+                ''', (cliente_nome, cliente_email, cliente_telefone))
+                cliente_id = cursor.lastrowid
+            
+            # Gerar número do pedido
+            numero_pedido = f"PED{datetime.now().strftime('%Y%m%d%H%M%S')}"
+            
+            # Calcular valor dos produtos
+            valor_produtos = 0
+            itens_pedido = []
+            
+            for i, produto_id in enumerate(produtos_ids):
+                quantidade = int(quantidades[i])
+                produto = db.execute('SELECT * FROM produtos WHERE id = ?', (produto_id,)).fetchone()
+                
+                if produto:
+                    preco = produto['preco_pix'] if forma_pagamento == 'pix' else produto['preco_parcelado']
+                    subtotal = preco * quantidade
+                    valor_produtos += subtotal
+                    
+                    itens_pedido.append({
+                        'produto_id': produto_id,
+                        'quantidade': quantidade,
+                        'preco_unitario': preco,
+                        'subtotal': subtotal
+                    })
+            
+            valor_total = valor_produtos + valor_frete - valor_desconto
+            
+            # Criar pedido
+            cursor = db.execute('''
+                INSERT INTO pedidos (
+                    cliente_id, numero_pedido, status, forma_pagamento,
+                    valor_produtos, valor_frete, valor_desconto, valor_total,
+                    observacoes, admin_id
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            ''', (cliente_id, numero_pedido, 'confirmado', forma_pagamento,
+                  valor_produtos, valor_frete, valor_desconto, valor_total,
+                  observacoes, session['admin_id']))
+            
+            pedido_id = cursor.lastrowid
+            
+            # Adicionar itens do pedido
+            for item in itens_pedido:
+                db.execute('''
+                    INSERT INTO pedidos_itens (pedido_id, produto_id, quantidade, preco_unitario, subtotal)
+                    VALUES (?, ?, ?, ?, ?)
+                ''', (pedido_id, item['produto_id'], item['quantidade'], 
+                      item['preco_unitario'], item['subtotal']))
+                
+                # Atualizar estoque
+                db.execute('''
+                    UPDATE produtos SET estoque = estoque - ? WHERE id = ?
+                ''', (item['quantidade'], item['produto_id']))
+            
+            db.commit()
+            flash(f'Venda {numero_pedido} registrada com sucesso!', 'success')
+            return redirect(url_for('admin_vendas'))
+            
+        except Exception as e:
+            db.rollback()
+            flash(f'Erro ao registrar venda: {str(e)}', 'error')
+        finally:
+            db.close()
+    
+    db = get_db()
+    produtos = db.execute('SELECT * FROM produtos WHERE estoque > 0 ORDER BY nome').fetchall()
+    db.close()
+    
+    return render_template('admin/venda_form.html', produtos=produtos)
+
+@app.route('/admin/vendas/<int:id>')
+@login_required
+def admin_venda_detalhes(id):
+    db = get_db()
+    
+    pedido = db.execute('''
+        SELECT p.*, c.nome as cliente_nome, c.email as cliente_email, 
+               c.telefone as cliente_telefone, c.endereco, c.cidade, c.estado, c.cep
+        FROM pedidos p
+        LEFT JOIN clientes c ON p.cliente_id = c.id
+        WHERE p.id = ?
+    ''', (id,)).fetchone()
+    
+    if not pedido:
+        flash('Pedido não encontrado!', 'error')
+        db.close()
+        return redirect(url_for('admin_vendas'))
+    
+    itens = db.execute('''
+        SELECT pi.*, p.nome as produto_nome, p.imagem_principal
+        FROM pedidos_itens pi
+        LEFT JOIN produtos p ON pi.produto_id = p.id
+        WHERE pi.pedido_id = ?
+    ''', (id,)).fetchall()
+    
+    db.close()
+    
+    return render_template('admin/venda_detalhes.html', pedido=pedido, itens=itens)
+
+@app.route('/checkout', methods=['GET', 'POST'])
+def checkout():
+    if 'carrinho' not in session or not session['carrinho']:
+        flash('Seu carrinho está vazio!', 'error')
+        return redirect(url_for('index'))
+    
+    if request.method == 'POST':
+        try:
+            # Dados do cliente
+            nome = request.form.get('nome', '').strip()
+            email = request.form.get('email', '').strip()
+            telefone = request.form.get('telefone', '').strip()
+            cpf = request.form.get('cpf', '').strip()
+            endereco = request.form.get('endereco', '').strip()
+            cidade = request.form.get('cidade', '').strip()
+            estado = request.form.get('estado', '').strip()
+            cep = request.form.get('cep', '').strip()
+            forma_pagamento = request.form.get('forma_pagamento', 'pix')
+            
+            if not all([nome, email, telefone, endereco, cidade, estado, cep]):
+                flash('Preencha todos os campos obrigatórios!', 'error')
+                return redirect(url_for('checkout'))
+            
+            db = get_db()
+            
+            # Criar ou atualizar cliente
+            cliente = db.execute('SELECT id FROM clientes WHERE email = ?', (email,)).fetchone()
+            if cliente:
+                db.execute('''
+                    UPDATE clientes SET nome = ?, telefone = ?, cpf = ?,
+                    endereco = ?, cidade = ?, estado = ?, cep = ?
+                    WHERE id = ?
+                ''', (nome, telefone, cpf, endereco, cidade, estado, cep, cliente['id']))
+                cliente_id = cliente['id']
+            else:
+                cursor = db.execute('''
+                    INSERT INTO clientes (nome, email, telefone, cpf, endereco, cidade, estado, cep)
+                    VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+                ''', (nome, email, telefone, cpf, endereco, cidade, estado, cep))
+                cliente_id = cursor.lastrowid
+            
+            # Calcular valores
+            valor_produtos = 0
+            itens_pedido = []
+            
+            for item in session['carrinho']:
+                produto = db.execute('SELECT * FROM produtos WHERE id = ?', (item['produto_id'],)).fetchone()
+                if produto:
+                    preco = produto['preco_pix'] if forma_pagamento == 'pix' else produto['preco_parcelado']
+                    subtotal = preco * item['quantidade']
+                    valor_produtos += subtotal
+                    
+                    itens_pedido.append({
+                        'produto_id': item['produto_id'],
+                        'quantidade': item['quantidade'],
+                        'preco_unitario': preco,
+                        'subtotal': subtotal
+                    })
+            
+            valor_frete = 0  # Calcular frete aqui se necessário
+            valor_total = valor_produtos + valor_frete
+            
+            # Gerar número do pedido
+            numero_pedido = f"WEB{datetime.now().strftime('%Y%m%d%H%M%S')}"
+            
+            # Criar pedido
+            cursor = db.execute('''
+                INSERT INTO pedidos (
+                    cliente_id, numero_pedido, status, forma_pagamento,
+                    valor_produtos, valor_frete, valor_desconto, valor_total
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+            ''', (cliente_id, numero_pedido, 'pendente', forma_pagamento,
+                  valor_produtos, valor_frete, 0, valor_total))
+            
+            pedido_id = cursor.lastrowid
+            
+            # Adicionar itens
+            for item in itens_pedido:
+                db.execute('''
+                    INSERT INTO pedidos_itens (pedido_id, produto_id, quantidade, preco_unitario, subtotal)
+                    VALUES (?, ?, ?, ?, ?)
+                ''', (pedido_id, item['produto_id'], item['quantidade'],
+                      item['preco_unitario'], item['subtotal']))
+                
+                # Atualizar estoque
+                db.execute('''
+                    UPDATE produtos SET estoque = estoque - ? WHERE id = ?
+                ''', (item['quantidade'], item['produto_id']))
+            
+            db.commit()
+            db.close()
+            
+            # Limpar carrinho
+            session.pop('carrinho', None)
+            
+            flash(f'Pedido {numero_pedido} realizado com sucesso!', 'success')
+            return redirect(url_for('pedido_confirmado', numero=numero_pedido))
+            
+        except Exception as e:
+            if 'db' in locals():
+                db.rollback()
+                db.close()
+            flash(f'Erro ao processar pedido: {str(e)}', 'error')
+            return redirect(url_for('checkout'))
+    
+    # GET - Mostrar formulário
+    db = get_db()
+    itens_carrinho = []
+    total = 0
+    
+    for item in session['carrinho']:
+        produto = db.execute('SELECT * FROM produtos WHERE id = ?', (item['produto_id'],)).fetchone()
+        if produto:
+            item_info = dict(produto)
+            item_info['quantidade'] = item['quantidade']
+            item_info['subtotal'] = produto['preco_pix'] * item['quantidade']
+            itens_carrinho.append(item_info)
+            total += item_info['subtotal']
+    
+    db.close()
+    
+    return render_template('checkout.html', itens=itens_carrinho, total=total)
+
+@app.route('/pedido/<numero>')
+def pedido_confirmado(numero):
+    db = get_db()
+    pedido = db.execute('''
+        SELECT p.*, c.nome as cliente_nome, c.email as cliente_email
+        FROM pedidos p
+        LEFT JOIN clientes c ON p.cliente_id = c.id
+        WHERE p.numero_pedido = ?
+    ''', (numero,)).fetchone()
+    
+    if not pedido:
+        db.close()
+        return "Pedido não encontrado", 404
+    
+    itens = db.execute('''
+        SELECT pi.*, p.nome as produto_nome, p.imagem_principal
+        FROM pedidos_itens pi
+        LEFT JOIN produtos p ON pi.produto_id = p.id
+        WHERE pi.pedido_id = ?
+    ''', (pedido['id'],)).fetchall()
+    
+    db.close()
+    
+    return render_template('pedido_confirmado.html', pedido=pedido, itens=itens)
 
 @app.context_processor
 def utility_processor():
