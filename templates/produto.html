@@ -8,7 +8,7 @@
     <div class="container">
         <a href="{{ url_for('index') }}">Início</a>
         <span>/</span>
-        <a href="{{ url_for('categoria', slug=categorias[0].slug if categorias else 'produtos') }}">{{ produto.categoria_nome }}</a>
+        <a href="{{ url_for('categoria', slug=produto.categoria_slug) }}">{{ produto.categoria_nome }}</a>
         <span>/</span>
         <span>{{ produto.nome }}</span>
     </div>
@@ -29,7 +29,7 @@
                 <h1 class="product-detail__title">{{ produto.nome }}</h1>
                 
                 <div class="product-detail__category">
-                    Categoria: <a href="{{ url_for('categoria', slug=categorias[0].slug if categorias else 'produtos') }}">{{ produto.categoria_nome }}</a>
+                    Categoria: <a href="{{ url_for('categoria', slug=produto.categoria_slug) }}">{{ produto.categoria_nome }}</a>
                 </div>
                 
                 <div class="product-detail__prices">

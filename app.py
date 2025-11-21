@@ -34,7 +34,6 @@ def index():
         LIMIT 8
     ''').fetchall()
     
-    categorias = db.execute('SELECT * FROM categorias ORDER BY ordem').fetchall()
     noticias = db.execute('SELECT * FROM noticias ORDER BY data_publicacao DESC LIMIT 4').fetchall()
     
     db.close()
@@ -42,7 +41,6 @@ def index():
     return render_template('index.html', 
                          produtos_destaque=produtos_destaque,
                          kits=kits,
-                         categorias=categorias,
                          noticias=noticias)
 
 @app.route('/produto/<slug>')
@@ -50,7 +48,7 @@ def produto(slug):
     db = get_db()
     
     produto = db.execute('''
-        SELECT p.*, c.nome as categoria_nome 
+        SELECT p.*, c.nome as categoria_nome, c.slug as categoria_slug
         FROM produtos p 
         LEFT JOIN categorias c ON p.categoria_id = c.id 
         WHERE p.slug = ?
@@ -92,14 +90,11 @@ def categoria(slug):
         ORDER BY p.data_cadastro DESC
     ''', (slug,)).fetchall()
     
-    categorias = db.execute('SELECT * FROM categorias ORDER BY ordem').fetchall()
-    
     db.close()
     
     return render_template('categoria.html', 
                          categoria=categoria,
-                         produtos=produtos,
-                         categorias=categorias)
+                         produtos=produtos)
 
 @app.route('/buscar')
 def buscar():
@@ -118,27 +113,22 @@ def buscar():
         ORDER BY p.data_cadastro DESC
     ''', (f'%{query}%', f'%{query}%')).fetchall()
     
-    categorias = db.execute('SELECT * FROM categorias ORDER BY ordem').fetchall()
-    
     db.close()
     
     return render_template('busca.html', 
                          query=query,
-                         produtos=produtos,
-                         categorias=categorias)
+                         produtos=produtos)
 
 @app.route('/noticias')
 def noticias():
     db = get_db()
     
     noticias = db.execute('SELECT * FROM noticias ORDER BY data_publicacao DESC').fetchall()
-    categorias = db.execute('SELECT * FROM categorias ORDER BY ordem').fetchall()
     
     db.close()
     
     return render_template('noticias.html', 
-                         noticias=noticias,
-                         categorias=categorias)
+                         noticias=noticias)
 
 @app.route('/noticia/<slug>')
 def noticia(slug):
@@ -157,14 +147,11 @@ def noticia(slug):
         LIMIT 3
     ''', (noticia['id'],)).fetchall()
     
-    categorias = db.execute('SELECT * FROM categorias ORDER BY ordem').fetchall()
-    
     db.close()
     
     return render_template('noticia.html', 
                          noticia=noticia,
-                         noticias_recentes=noticias_recentes,
-                         categorias=categorias)
+                         noticias_recentes=noticias_recentes)
 
 @app.route('/carrinho')
 def carrinho():
@@ -172,7 +159,6 @@ def carrinho():
         session['carrinho'] = []
     
     db = get_db()
-    categorias = db.execute('SELECT * FROM categorias ORDER BY ordem').fetchall()
     
     itens_carrinho = []
     total = 0
@@ -190,8 +176,7 @@ def carrinho():
     
     return render_template('carrinho.html', 
                          itens=itens_carrinho,
-                         total=total,
-                         categorias=categorias)
+                         total=total)
 
 @app.route('/carrinho/adicionar', methods=['POST'])
 def adicionar_carrinho():
@@ -245,11 +230,7 @@ def atualizar_carrinho():
 
 @app.route('/sobre')
 def sobre():
-    db = get_db()
-    categorias = db.execute('SELECT * FROM categorias ORDER BY ordem').fetchall()
-    db.close()
-    
-    return render_template('sobre.html', categorias=categorias)
+    return render_template('sobre.html')
 
 @app.context_processor
 def utility_processor():
@@ -258,7 +239,19 @@ def utility_processor():
             return sum(item['quantidade'] for item in session['carrinho'])
         return 0
     
-    return dict(get_cart_count=get_cart_count)
+    conn = None
+    categorias_list = []
+    try:
+        conn = sqlite3.connect(app.config['DATABASE'])
+        conn.row_factory = sqlite3.Row
+        categorias_list = conn.execute('SELECT * FROM categorias ORDER BY ordem').fetchall()
+    except Exception as e:
+        print(f"Erro ao carregar categorias: {e}")
+    finally:
+        if conn:
+            conn.close()
+    
+    return dict(get_cart_count=get_cart_count, categorias=categorias_list)
 
 if __name__ == '__main__':
     if not os.path.exists(app.config['DATABASE']):
