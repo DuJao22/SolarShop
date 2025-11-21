@@ -97,6 +97,37 @@ def admin_dashboard():
     produtos_destaque = db.execute('SELECT COUNT(*) as total FROM produtos WHERE destaque = 1').fetchone()['total']
     produtos_sem_estoque = db.execute('SELECT COUNT(*) as total FROM produtos WHERE estoque = 0').fetchone()['total']
     
+    # Análise de faturamento
+    valor_total_estoque = db.execute('''
+        SELECT SUM(preco_pix * estoque) as total FROM produtos
+    ''').fetchone()['total'] or 0
+    
+    valor_medio_produto = db.execute('''
+        SELECT AVG(preco_pix) as media FROM produtos
+    ''').fetchone()['media'] or 0
+    
+    # Produtos por categoria para gráfico
+    produtos_por_categoria = db.execute('''
+        SELECT c.nome, COUNT(p.id) as total, SUM(p.preco_pix * p.estoque) as valor_estoque
+        FROM categorias c
+        LEFT JOIN produtos p ON p.categoria_id = c.id
+        GROUP BY c.id, c.nome
+        ORDER BY total DESC
+    ''').fetchall()
+    
+    # Produtos mais valiosos
+    produtos_top_valor = db.execute('''
+        SELECT p.nome, p.preco_pix, p.estoque, (p.preco_pix * p.estoque) as valor_total
+        FROM produtos p
+        ORDER BY valor_total DESC
+        LIMIT 5
+    ''').fetchall()
+    
+    # Análise de estoque
+    produtos_baixo_estoque = db.execute('''
+        SELECT COUNT(*) as total FROM produtos WHERE estoque > 0 AND estoque < 10
+    ''').fetchone()['total']
+    
     produtos_recentes = db.execute('''
         SELECT p.*, c.nome as categoria_nome 
         FROM produtos p 
@@ -112,7 +143,31 @@ def admin_dashboard():
                          total_categorias=total_categorias,
                          produtos_destaque=produtos_destaque,
                          produtos_sem_estoque=produtos_sem_estoque,
+                         produtos_baixo_estoque=produtos_baixo_estoque,
+                         valor_total_estoque=valor_total_estoque,
+                         valor_medio_produto=valor_medio_produto,
+                         produtos_por_categoria=produtos_por_categoria,
+                         produtos_top_valor=produtos_top_valor,
                          produtos_recentes=produtos_recentes)
+
+@app.route('/admin/api/analytics')
+@login_required
+def admin_analytics_api():
+    db = get_db()
+    
+    # Dados para gráficos
+    categorias_data = db.execute('''
+        SELECT c.nome, COUNT(p.id) as total
+        FROM categorias c
+        LEFT JOIN produtos p ON p.categoria_id = c.id
+        GROUP BY c.id, c.nome
+    ''').fetchall()
+    
+    db.close()
+    
+    return jsonify({
+        'categorias': [{'nome': c['nome'], 'total': c['total']} for c in categorias_data]
+    })
 
 @app.route('/admin/produtos')
 @login_required

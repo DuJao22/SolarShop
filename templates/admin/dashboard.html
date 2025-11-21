@@ -1,12 +1,14 @@
+
 {% extends "admin/base.html" %}
 
 {% block title %}Dashboard{% endblock %}
-{% block page_title %}Dashboard{% endblock %}
+{% block page_title %}Dashboard - Análise de Dados{% endblock %}
 
 {% block content %}
+<!-- KPIs Principais -->
 <div class="stats-grid">
     <div class="stat-card">
-        <div class="stat-icon">
+        <div class="stat-icon" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
             <i class="fas fa-box"></i>
         </div>
         <div class="stat-info">
@@ -16,39 +18,131 @@
     </div>
     
     <div class="stat-card">
-        <div class="stat-icon">
+        <div class="stat-icon" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+            <i class="fas fa-dollar-sign"></i>
+        </div>
+        <div class="stat-info">
+            <h3>R$ {{ "{:,.2f}".format(valor_total_estoque) }}</h3>
+            <p>Valor Total em Estoque</p>
+        </div>
+    </div>
+    
+    <div class="stat-card">
+        <div class="stat-icon" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+            <i class="fas fa-chart-line"></i>
+        </div>
+        <div class="stat-info">
+            <h3>R$ {{ "{:,.2f}".format(valor_medio_produto) }}</h3>
+            <p>Preço Médio por Produto</p>
+        </div>
+    </div>
+    
+    <div class="stat-card">
+        <div class="stat-icon" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
             <i class="fas fa-tags"></i>
         </div>
         <div class="stat-info">
             <h3>{{ total_categorias }}</h3>
-            <p>Categorias</p>
-        </div>
-    </div>
-    
-    <div class="stat-card">
-        <div class="stat-icon">
-            <i class="fas fa-star"></i>
-        </div>
-        <div class="stat-info">
-            <h3>{{ produtos_destaque }}</h3>
-            <p>Em Destaque</p>
-        </div>
-    </div>
-    
-    <div class="stat-card">
-        <div class="stat-icon">
-            <i class="fas fa-exclamation-triangle"></i>
-        </div>
-        <div class="stat-info">
-            <h3>{{ produtos_sem_estoque }}</h3>
-            <p>Sem Estoque</p>
+            <p>Categorias Ativas</p>
         </div>
     </div>
 </div>
 
+<!-- Alertas e Indicadores -->
+<div class="alerts-grid">
+    <div class="alert-card alert-success">
+        <div class="alert-icon">
+            <i class="fas fa-star"></i>
+        </div>
+        <div class="alert-content">
+            <h4>{{ produtos_destaque }}</h4>
+            <p>Produtos em Destaque</p>
+        </div>
+    </div>
+    
+    <div class="alert-card alert-warning">
+        <div class="alert-icon">
+            <i class="fas fa-exclamation-triangle"></i>
+        </div>
+        <div class="alert-content">
+            <h4>{{ produtos_baixo_estoque }}</h4>
+            <p>Produtos com Estoque Baixo</p>
+        </div>
+    </div>
+    
+    <div class="alert-card alert-danger">
+        <div class="alert-icon">
+            <i class="fas fa-times-circle"></i>
+        </div>
+        <div class="alert-content">
+            <h4>{{ produtos_sem_estoque }}</h4>
+            <p>Produtos Sem Estoque</p>
+        </div>
+    </div>
+</div>
+
+<!-- Gráficos e Análises -->
+<div class="analytics-grid">
+    <!-- Gráfico de Produtos por Categoria -->
+    <div class="section-card">
+        <div class="section-header">
+            <h2><i class="fas fa-chart-pie"></i> Distribuição por Categoria</h2>
+        </div>
+        <div class="chart-container">
+            <canvas id="categoryChart"></canvas>
+        </div>
+    </div>
+    
+    <!-- Gráfico de Valor em Estoque -->
+    <div class="section-card">
+        <div class="section-header">
+            <h2><i class="fas fa-chart-bar"></i> Valor em Estoque por Categoria</h2>
+        </div>
+        <div class="chart-container">
+            <canvas id="valueChart"></canvas>
+        </div>
+    </div>
+</div>
+
+<!-- Top Produtos por Valor -->
 <div class="section-card">
     <div class="section-header">
-        <h2><i class="fas fa-clock"></i> Produtos Recentes</h2>
+        <h2><i class="fas fa-trophy"></i> Top 5 Produtos por Valor em Estoque</h2>
+    </div>
+    <div class="table-responsive">
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>Produto</th>
+                    <th>Preço Unitário</th>
+                    <th>Estoque</th>
+                    <th>Valor Total</th>
+                    <th>Performance</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for produto in produtos_top_valor %}
+                <tr>
+                    <td><strong>{{ produto.nome }}</strong></td>
+                    <td>R$ {{ "{:,.2f}".format(produto.preco_pix) }}</td>
+                    <td>{{ produto.estoque }} un.</td>
+                    <td><strong>R$ {{ "{:,.2f}".format(produto.valor_total) }}</strong></td>
+                    <td>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: {{ (produto.valor_total / produtos_top_valor[0].valor_total * 100) }}%"></div>
+                        </div>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Produtos Recentes -->
+<div class="section-card">
+    <div class="section-header">
+        <h2><i class="fas fa-clock"></i> Produtos Adicionados Recentemente</h2>
         <a href="{{ url_for('admin_produtos') }}" class="btn-primary">
             <i class="fas fa-box"></i> Ver Todos
         </a>
@@ -76,12 +170,12 @@
                     <td>{{ produto.categoria_nome }}</td>
                     <td>R$ {{ "%.2f"|format(produto.preco_pix) }}</td>
                     <td>
-                        <span class="badge badge-{{ 'success' if produto.estoque > 0 else 'danger' }}">
+                        <span class="badge badge-{{ 'success' if produto.estoque > 10 else ('warning' if produto.estoque > 0 else 'danger') }}">
                             {{ produto.estoque }}
                         </span>
                     </td>
                     <td>
-                        <a href="{{ url_for('admin_produto_editar', id=produto.id) }}" class="btn-icon" title="Editar">
+                        <a href="{{ url_for('admin_produto_editar', id=produto.id) }}" class="btn-icon btn-edit" title="Editar">
                             <i class="fas fa-edit"></i>
                         </a>
                     </td>
@@ -91,4 +185,132 @@
         </table>
     </div>
 </div>
+
+<!-- Assistente de Análise -->
+<div class="section-card ai-assistant">
+    <div class="section-header">
+        <h2><i class="fas fa-robot"></i> Assistente de Análise de Dados</h2>
+    </div>
+    <div class="assistant-content">
+        <div class="insight-card">
+            <i class="fas fa-lightbulb"></i>
+            <div>
+                <h4>Insight Automático</h4>
+                <p>Você tem {{ produtos_baixo_estoque }} produtos com estoque abaixo de 10 unidades. Considere reabastecer para evitar rupturas.</p>
+            </div>
+        </div>
+        
+        <div class="insight-card">
+            <i class="fas fa-chart-line"></i>
+            <div>
+                <h4>Oportunidade de Vendas</h4>
+                <p>Seus produtos em destaque representam {{ "%.1f"|format((produtos_destaque / total_produtos * 100) if total_produtos > 0 else 0) }}% do catálogo. Considere adicionar mais produtos em destaque.</p>
+            </div>
+        </div>
+        
+        <div class="insight-card">
+            <i class="fas fa-coins"></i>
+            <div>
+                <h4>Análise Financeira</h4>
+                <p>O valor médio dos seus produtos é R$ {{ "{:,.2f}".format(valor_medio_produto) }}. O valor total em estoque é R$ {{ "{:,.2f}".format(valor_total_estoque) }}.</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<script>
+// Dados para os gráficos
+const categoriasData = {{ produtos_por_categoria|tojson }};
+
+// Configuração do gráfico de pizza - Produtos por Categoria
+const categoryCtx = document.getElementById('categoryChart').getContext('2d');
+const categoryChart = new Chart(categoryCtx, {
+    type: 'doughnut',
+    data: {
+        labels: categoriasData.map(c => c.nome),
+        datasets: [{
+            data: categoriasData.map(c => c.total),
+            backgroundColor: [
+                '#667eea',
+                '#f093fb',
+                '#4facfe',
+                '#fa709a',
+                '#30d158',
+                '#ffc107',
+                '#17a2b8',
+                '#ff5555'
+            ],
+            borderWidth: 0
+        }]
+    },
+    options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+            legend: {
+                position: 'bottom',
+                labels: {
+                    padding: 15,
+                    font: {
+                        size: 12
+                    }
+                }
+            },
+            tooltip: {
+                callbacks: {
+                    label: function(context) {
+                        return context.label + ': ' + context.parsed + ' produtos';
+                    }
+                }
+            }
+        }
+    }
+});
+
+// Configuração do gráfico de barras - Valor em Estoque
+const valueCtx = document.getElementById('valueChart').getContext('2d');
+const valueChart = new Chart(valueCtx, {
+    type: 'bar',
+    data: {
+        labels: categoriasData.map(c => c.nome),
+        datasets: [{
+            label: 'Valor em Estoque (R$)',
+            data: categoriasData.map(c => c.valor_estoque || 0),
+            backgroundColor: 'rgba(102, 126, 234, 0.8)',
+            borderColor: 'rgba(102, 126, 234, 1)',
+            borderWidth: 2,
+            borderRadius: 8
+        }]
+    },
+    options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+            legend: {
+                display: false
+            },
+            tooltip: {
+                callbacks: {
+                    label: function(context) {
+                        return 'R$ ' + context.parsed.y.toLocaleString('pt-BR', {minimumFractionDigits: 2});
+                    }
+                }
+            }
+        },
+        scales: {
+            y: {
+                beginAtZero: true,
+                ticks: {
+                    callback: function(value) {
+                        return 'R$ ' + value.toLocaleString('pt-BR');
+                    }
+                }
+            }
+        }
+    }
+});
+</script>
 {% endblock %}
