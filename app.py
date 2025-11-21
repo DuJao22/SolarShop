@@ -1,16 +1,358 @@
-from flask import Flask, render_template, request, session, redirect, url_for, jsonify
+from flask import Flask, render_template, request, session, redirect, url_for, jsonify, flash
+from werkzeug.utils import secure_filename
+from functools import wraps
 import sqlite3
 import os
 from datetime import datetime
+import re
 
 app = Flask(__name__)
 app.secret_key = os.environ.get('SESSION_SECRET', 'dev-secret-key-change-in-production')
 app.config['DATABASE'] = 'database/ecommerce.db'
+app.config['UPLOAD_FOLDER'] = 'static/uploads'
+app.config['ALLOWED_EXTENSIONS'] = {'png', 'jpg', 'jpeg', 'gif', 'webp'}
+app.config['MAX_CONTENT_LENGTH'] = 16 * 1024 * 1024
+
+os.makedirs(app.config['UPLOAD_FOLDER'], exist_ok=True)
 
 def get_db():
     conn = sqlite3.connect(app.config['DATABASE'])
     conn.row_factory = sqlite3.Row
     return conn
+
+def allowed_file(filename):
+    return '.' in filename and filename.rsplit('.', 1)[1].lower() in app.config['ALLOWED_EXTENSIONS']
+
+def gerar_slug(texto):
+    texto = texto.lower().strip()
+    texto = re.sub(r'[áàâãä]', 'a', texto)
+    texto = re.sub(r'[éèêë]', 'e', texto)
+    texto = re.sub(r'[íìîï]', 'i', texto)
+    texto = re.sub(r'[óòôõö]', 'o', texto)
+    texto = re.sub(r'[úùûü]', 'u', texto)
+    texto = re.sub(r'[ç]', 'c', texto)
+    texto = re.sub(r'[^a-z0-9]+', '-', texto)
+    texto = texto.strip('-')
+    return texto
+
+def login_required(f):
+    @wraps(f)
+    def decorated_function(*args, **kwargs):
+        if 'admin_id' not in session:
+            flash('Por favor, faça login para acessar o painel admin.', 'error')
+            return redirect(url_for('admin_login'))
+        return f(*args, **kwargs)
+    return decorated_function
+
+@app.route('/admin/login', methods=['GET', 'POST'])
+def admin_login():
+    if request.method == 'POST':
+        username = request.form.get('username')
+        password = request.form.get('password')
+        
+        db = get_db()
+        admin = db.execute('SELECT * FROM usuarios_admin WHERE username = ? AND password = ? AND ativo = 1', 
+                          (username, password)).fetchone()
+        db.close()
+        
+        if admin:
+            session['admin_id'] = admin['id']
+            session['admin_nome'] = admin['nome']
+            flash('Login realizado com sucesso!', 'success')
+            return redirect(url_for('admin_dashboard'))
+        else:
+            flash('Usuário ou senha inválidos!', 'error')
+    
+    return render_template('admin/login.html')
+
+@app.route('/admin/logout')
+def admin_logout():
+    session.pop('admin_id', None)
+    session.pop('admin_nome', None)
+    flash('Logout realizado com sucesso!', 'success')
+    return redirect(url_for('admin_login'))
+
+@app.route('/admin')
+@login_required
+def admin_dashboard():
+    db = get_db()
+    
+    total_produtos = db.execute('SELECT COUNT(*) as total FROM produtos').fetchone()['total']
+    total_categorias = db.execute('SELECT COUNT(*) as total FROM categorias').fetchone()['total']
+    produtos_destaque = db.execute('SELECT COUNT(*) as total FROM produtos WHERE destaque = 1').fetchone()['total']
+    produtos_sem_estoque = db.execute('SELECT COUNT(*) as total FROM produtos WHERE estoque = 0').fetchone()['total']
+    
+    produtos_recentes = db.execute('''
+        SELECT p.*, c.nome as categoria_nome 
+        FROM produtos p 
+        LEFT JOIN categorias c ON p.categoria_id = c.id 
+        ORDER BY p.data_cadastro DESC 
+        LIMIT 5
+    ''').fetchall()
+    
+    db.close()
+    
+    return render_template('admin/dashboard.html',
+                         total_produtos=total_produtos,
+                         total_categorias=total_categorias,
+                         produtos_destaque=produtos_destaque,
+                         produtos_sem_estoque=produtos_sem_estoque,
+                         produtos_recentes=produtos_recentes)
+
+@app.route('/admin/produtos')
+@login_required
+def admin_produtos():
+    db = get_db()
+    produtos = db.execute('''
+        SELECT p.*, c.nome as categoria_nome 
+        FROM produtos p 
+        LEFT JOIN categorias c ON p.categoria_id = c.id 
+        ORDER BY p.data_cadastro DESC
+    ''').fetchall()
+    db.close()
+    
+    return render_template('admin/produtos.html', produtos=produtos)
+
+@app.route('/admin/produtos/novo', methods=['GET', 'POST'])
+@login_required
+def admin_produto_novo():
+    if request.method == 'POST':
+        nome = request.form.get('nome')
+        slug = gerar_slug(request.form.get('slug') or nome)
+        descricao = request.form.get('descricao')
+        especificacoes = request.form.get('especificacoes')
+        preco_original = float(request.form.get('preco_original', 0))
+        preco_pix = float(request.form.get('preco_pix', 0))
+        preco_parcelado = float(request.form.get('preco_parcelado', 0))
+        parcelas = int(request.form.get('parcelas', 12))
+        categoria_id = request.form.get('categoria_id')
+        estoque = int(request.form.get('estoque', 0))
+        destaque = 1 if request.form.get('destaque') else 0
+        novidade = 1 if request.form.get('novidade') else 0
+        frete_gratis = 1 if request.form.get('frete_gratis') else 0
+        desconto_percentual = int(request.form.get('desconto_percentual', 0))
+        
+        imagem_principal = ''
+        if 'imagem_principal' in request.files:
+            file = request.files['imagem_principal']
+            if file and allowed_file(file.filename):
+                filename = secure_filename(file.filename)
+                timestamp = datetime.now().strftime('%Y%m%d%H%M%S')
+                filename = f"{timestamp}_{filename}"
+                file.save(os.path.join(app.config['UPLOAD_FOLDER'], filename))
+                imagem_principal = f"/static/uploads/{filename}"
+        
+        if not imagem_principal:
+            imagem_principal = request.form.get('imagem_url', '')
+        
+        db = get_db()
+        db.execute('''
+            INSERT INTO produtos (
+                nome, slug, descricao, especificacoes, preco_original, preco_pix,
+                preco_parcelado, parcelas, categoria_id, imagem_principal, estoque,
+                destaque, novidade, frete_gratis, desconto_percentual
+            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        ''', (nome, slug, descricao, especificacoes, preco_original, preco_pix,
+              preco_parcelado, parcelas, categoria_id, imagem_principal, estoque,
+              destaque, novidade, frete_gratis, desconto_percentual))
+        db.commit()
+        db.close()
+        
+        flash('Produto cadastrado com sucesso!', 'success')
+        return redirect(url_for('admin_produtos'))
+    
+    db = get_db()
+    categorias = db.execute('SELECT * FROM categorias ORDER BY nome').fetchall()
+    db.close()
+    
+    return render_template('admin/produto_form.html', categorias=categorias, produto=None)
+
+@app.route('/admin/produtos/editar/<int:id>', methods=['GET', 'POST'])
+@login_required
+def admin_produto_editar(id):
+    db = get_db()
+    
+    if request.method == 'POST':
+        nome = request.form.get('nome')
+        slug = gerar_slug(request.form.get('slug') or nome)
+        descricao = request.form.get('descricao')
+        especificacoes = request.form.get('especificacoes')
+        preco_original = float(request.form.get('preco_original', 0))
+        preco_pix = float(request.form.get('preco_pix', 0))
+        preco_parcelado = float(request.form.get('preco_parcelado', 0))
+        parcelas = int(request.form.get('parcelas', 12))
+        categoria_id = request.form.get('categoria_id')
+        estoque = int(request.form.get('estoque', 0))
+        destaque = 1 if request.form.get('destaque') else 0
+        novidade = 1 if request.form.get('novidade') else 0
+        frete_gratis = 1 if request.form.get('frete_gratis') else 0
+        desconto_percentual = int(request.form.get('desconto_percentual', 0))
+        
+        produto_atual = db.execute('SELECT imagem_principal FROM produtos WHERE id = ?', (id,)).fetchone()
+        imagem_principal = produto_atual['imagem_principal']
+        
+        if 'imagem_principal' in request.files:
+            file = request.files['imagem_principal']
+            if file and allowed_file(file.filename):
+                filename = secure_filename(file.filename)
+                timestamp = datetime.now().strftime('%Y%m%d%H%M%S')
+                filename = f"{timestamp}_{filename}"
+                file.save(os.path.join(app.config['UPLOAD_FOLDER'], filename))
+                imagem_principal = f"/static/uploads/{filename}"
+        
+        if request.form.get('imagem_url'):
+            imagem_principal = request.form.get('imagem_url')
+        
+        db.execute('''
+            UPDATE produtos SET 
+                nome = ?, slug = ?, descricao = ?, especificacoes = ?,
+                preco_original = ?, preco_pix = ?, preco_parcelado = ?, parcelas = ?,
+                categoria_id = ?, imagem_principal = ?, estoque = ?,
+                destaque = ?, novidade = ?, frete_gratis = ?, desconto_percentual = ?
+            WHERE id = ?
+        ''', (nome, slug, descricao, especificacoes, preco_original, preco_pix,
+              preco_parcelado, parcelas, categoria_id, imagem_principal, estoque,
+              destaque, novidade, frete_gratis, desconto_percentual, id))
+        db.commit()
+        db.close()
+        
+        flash('Produto atualizado com sucesso!', 'success')
+        return redirect(url_for('admin_produtos'))
+    
+    produto = db.execute('SELECT * FROM produtos WHERE id = ?', (id,)).fetchone()
+    categorias = db.execute('SELECT * FROM categorias ORDER BY nome').fetchall()
+    db.close()
+    
+    if not produto:
+        flash('Produto não encontrado!', 'error')
+        return redirect(url_for('admin_produtos'))
+    
+    return render_template('admin/produto_form.html', categorias=categorias, produto=produto)
+
+@app.route('/admin/produtos/excluir/<int:id>')
+@login_required
+def admin_produto_excluir(id):
+    db = get_db()
+    db.execute('DELETE FROM produtos WHERE id = ?', (id,))
+    db.commit()
+    db.close()
+    
+    flash('Produto excluído com sucesso!', 'success')
+    return redirect(url_for('admin_produtos'))
+
+@app.route('/admin/categorias')
+@login_required
+def admin_categorias():
+    db = get_db()
+    categorias = db.execute('SELECT * FROM categorias ORDER BY ordem').fetchall()
+    db.close()
+    
+    return render_template('admin/categorias.html', categorias=categorias)
+
+@app.route('/admin/categorias/nova', methods=['GET', 'POST'])
+@login_required
+def admin_categoria_nova():
+    if request.method == 'POST':
+        nome = request.form.get('nome')
+        slug = gerar_slug(request.form.get('slug') or nome)
+        descricao = request.form.get('descricao')
+        ordem = int(request.form.get('ordem', 0))
+        
+        db = get_db()
+        db.execute('INSERT INTO categorias (nome, slug, descricao, ordem) VALUES (?, ?, ?, ?)',
+                  (nome, slug, descricao, ordem))
+        db.commit()
+        db.close()
+        
+        flash('Categoria cadastrada com sucesso!', 'success')
+        return redirect(url_for('admin_categorias'))
+    
+    return render_template('admin/categoria_form.html', categoria=None)
+
+@app.route('/admin/categorias/editar/<int:id>', methods=['GET', 'POST'])
+@login_required
+def admin_categoria_editar(id):
+    db = get_db()
+    
+    if request.method == 'POST':
+        nome = request.form.get('nome')
+        slug = gerar_slug(request.form.get('slug') or nome)
+        descricao = request.form.get('descricao')
+        ordem = int(request.form.get('ordem', 0))
+        
+        db.execute('UPDATE categorias SET nome = ?, slug = ?, descricao = ?, ordem = ? WHERE id = ?',
+                  (nome, slug, descricao, ordem, id))
+        db.commit()
+        db.close()
+        
+        flash('Categoria atualizada com sucesso!', 'success')
+        return redirect(url_for('admin_categorias'))
+    
+    categoria = db.execute('SELECT * FROM categorias WHERE id = ?', (id,)).fetchone()
+    db.close()
+    
+    if not categoria:
+        flash('Categoria não encontrada!', 'error')
+        return redirect(url_for('admin_categorias'))
+    
+    return render_template('admin/categoria_form.html', categoria=categoria)
+
+@app.route('/admin/categorias/excluir/<int:id>')
+@login_required
+def admin_categoria_excluir(id):
+    db = get_db()
+    db.execute('DELETE FROM categorias WHERE id = ?', (id,))
+    db.commit()
+    db.close()
+    
+    flash('Categoria excluída com sucesso!', 'success')
+    return redirect(url_for('admin_categorias'))
+
+@app.route('/admin/configuracoes', methods=['GET', 'POST'])
+@login_required
+def admin_configuracoes():
+    db = get_db()
+    
+    if request.method == 'POST':
+        for key in request.form.keys():
+            if key.startswith('config_'):
+                chave = key.replace('config_', '')
+                valor = request.form.get(key)
+                
+                db.execute('''
+                    UPDATE configuracoes SET valor = ?, data_atualizacao = CURRENT_TIMESTAMP 
+                    WHERE chave = ?
+                ''', (valor, chave))
+        
+        if 'logo' in request.files:
+            file = request.files['logo']
+            if file and allowed_file(file.filename):
+                filename = secure_filename(file.filename)
+                timestamp = datetime.now().strftime('%Y%m%d%H%M%S')
+                filename = f"logo_{timestamp}_{filename}"
+                file.save(os.path.join(app.config['UPLOAD_FOLDER'], filename))
+                logo_path = f"/static/uploads/{filename}"
+                db.execute('UPDATE configuracoes SET valor = ? WHERE chave = ?', (logo_path, 'logo'))
+        
+        if 'banner_principal' in request.files:
+            file = request.files['banner_principal']
+            if file and allowed_file(file.filename):
+                filename = secure_filename(file.filename)
+                timestamp = datetime.now().strftime('%Y%m%d%H%M%S')
+                filename = f"banner_{timestamp}_{filename}"
+                file.save(os.path.join(app.config['UPLOAD_FOLDER'], filename))
+                banner_path = f"/static/uploads/{filename}"
+                db.execute('UPDATE configuracoes SET valor = ? WHERE chave = ?', (banner_path, 'banner_principal'))
+        
+        db.commit()
+        flash('Configurações atualizadas com sucesso!', 'success')
+    
+    configuracoes = db.execute('SELECT * FROM configuracoes ORDER BY chave').fetchall()
+    db.close()
+    
+    config_dict = {config['chave']: config['valor'] for config in configuracoes}
+    
+    return render_template('admin/configuracoes.html', configuracoes=config_dict)
 
 @app.route('/')
 def index():
