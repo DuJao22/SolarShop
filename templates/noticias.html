@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+
+{% block title %}Blog - EcoSolar{% endblock %}
+
+{% block content %}
+<div class="breadcrumb">
+    <div class="container">
+        <a href="{{ url_for('index') }}">Início</a>
+        <span>/</span>
+        <span>Blog</span>
+    </div>
+</div>
+
+<section class="news-page">
+    <div class="container">
+        <h1 class="page-title">Blog</h1>
+        
+        {% if noticias %}
+        <div class="news-grid">
+            {% for noticia in noticias %}
+            <article class="news-card">
+                <a href="{{ url_for('noticia', slug=noticia.slug) }}" class="news-card__image">
+                    <img src="{{ noticia.imagem }}" alt="{{ noticia.titulo }}">
+                </a>
+                <div class="news-card__content">
+                    <h2 class="news-card__title">
+                        <a href="{{ url_for('noticia', slug=noticia.slug) }}">{{ noticia.titulo }}</a>
+                    </h2>
+                    <p class="news-card__excerpt">{{ noticia.conteudo[:200] }}...</p>
+                    <a href="{{ url_for('noticia', slug=noticia.slug) }}" class="btn btn-link">Ler mais</a>
+                </div>
+            </article>
+            {% endfor %}
+        </div>
+        {% else %}
+        <div class="empty-state">
+            <i class="fas fa-newspaper"></i>
+            <p>Nenhuma notícia publicada ainda.</p>
+        </div>
+        {% endif %}
+    </div>
+</section>
+{% endblock %}

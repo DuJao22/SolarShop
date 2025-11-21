@@ -1,0 +1,160 @@
+{% extends "base.html" %}
+
+{% block title %}EcoSolar - Placas Solares e Energia Solar - Página Inicial{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="hero-slider">
+        <div class="hero-slide active">
+            <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=1600" alt="Energia Solar">
+            <div class="hero-content">
+                <h1>Energia Sustentável para seu Futuro</h1>
+                <p>Baterias portáteis e painéis solares de alta qualidade</p>
+                <a href="#produtos-destaque" class="btn btn-primary">Ver Produtos</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="featured-categories">
+    <div class="container">
+        <div class="categories-grid">
+            {% for categoria in categorias[:6] %}
+            <a href="{{ url_for('categoria', slug=categoria.slug) }}" class="category-card">
+                <div class="category-card__image">
+                    <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=400" alt="{{ categoria.nome }}">
+                </div>
+                <h3 class="category-card__title">{{ categoria.nome }}</h3>
+            </a>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<section class="products-section" id="produtos-destaque">
+    <div class="container">
+        <h2 class="section-title">Produtos em Destaque</h2>
+        
+        <div class="products-grid">
+            {% for produto in produtos_destaque %}
+            <div class="product-card">
+                {% if produto.novidade %}
+                <span class="product-badge product-badge--new">Novidade</span>
+                {% endif %}
+                {% if produto.destaque %}
+                <span class="product-badge product-badge--featured">Destaque</span>
+                {% endif %}
+                {% if produto.desconto_percentual > 0 %}
+                <span class="product-badge product-badge--discount">-{{ produto.desconto_percentual }}%</span>
+                {% endif %}
+                {% if produto.frete_gratis %}
+                <span class="product-badge product-badge--shipping">Frete Grátis</span>
+                {% endif %}
+                
+                <a href="{{ url_for('produto', slug=produto.slug) }}" class="product-card__image">
+                    <img src="{{ produto.imagem_principal }}" alt="{{ produto.nome }}">
+                </a>
+                
+                <div class="product-card__content">
+                    <h3 class="product-card__title">
+                        <a href="{{ url_for('produto', slug=produto.slug) }}">{{ produto.nome }}</a>
+                    </h3>
+                    
+                    <div class="product-card__prices">
+                        {% if produto.preco_original > produto.preco_parcelado %}
+                        <div class="product-price product-price--old">
+                            Parcelado: R$ {{ "%.2f"|format(produto.preco_parcelado) }}
+                        </div>
+                        {% endif %}
+                        <div class="product-price product-price--main">
+                            no Pix: <strong>R$ {{ "%.2f"|format(produto.preco_pix) }}</strong>
+                        </div>
+                    </div>
+                    
+                    <form class="add-to-cart-form" onsubmit="return addToCart(event, {{ produto.id }})">
+                        <input type="hidden" name="produto_id" value="{{ produto.id }}">
+                        <input type="hidden" name="quantidade" value="1">
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="fas fa-shopping-cart"></i> Adicionar ao Carrinho
+                        </button>
+                    </form>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<section class="products-section section-alt">
+    <div class="container">
+        <h2 class="section-title">Kits de Bateria com Painel Solar</h2>
+        
+        <div class="products-grid">
+            {% for kit in kits %}
+            <div class="product-card">
+                {% if kit.novidade %}
+                <span class="product-badge product-badge--new">Novidade</span>
+                {% endif %}
+                {% if kit.desconto_percentual > 0 %}
+                <span class="product-badge product-badge--discount">-{{ kit.desconto_percentual }}%</span>
+                {% endif %}
+                
+                <a href="{{ url_for('produto', slug=kit.slug) }}" class="product-card__image">
+                    <img src="{{ kit.imagem_principal }}" alt="{{ kit.nome }}">
+                </a>
+                
+                <div class="product-card__content">
+                    <h3 class="product-card__title">
+                        <a href="{{ url_for('produto', slug=kit.slug) }}">{{ kit.nome }}</a>
+                    </h3>
+                    
+                    <div class="product-card__prices">
+                        {% if kit.preco_original > kit.preco_parcelado %}
+                        <div class="product-price product-price--old">
+                            Parcelado: R$ {{ "%.2f"|format(kit.preco_parcelado) }}
+                        </div>
+                        {% endif %}
+                        <div class="product-price product-price--main">
+                            no Pix: <strong>R$ {{ "%.2f"|format(kit.preco_pix) }}</strong>
+                        </div>
+                    </div>
+                    
+                    <form class="add-to-cart-form" onsubmit="return addToCart(event, {{ kit.id }})">
+                        <input type="hidden" name="produto_id" value="{{ kit.id }}">
+                        <input type="hidden" name="quantidade" value="1">
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="fas fa-shopping-cart"></i> Adicionar ao Carrinho
+                        </button>
+                    </form>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+{% if noticias %}
+<section class="news-section">
+    <div class="container">
+        <h2 class="section-title">Últimas Notícias</h2>
+        
+        <div class="news-grid">
+            {% for noticia in noticias %}
+            <article class="news-card">
+                <a href="{{ url_for('noticia', slug=noticia.slug) }}" class="news-card__image">
+                    <img src="{{ noticia.imagem }}" alt="{{ noticia.titulo }}">
+                </a>
+                <div class="news-card__content">
+                    <h3 class="news-card__title">
+                        <a href="{{ url_for('noticia', slug=noticia.slug) }}">{{ noticia.titulo }}</a>
+                    </h3>
+                    <p class="news-card__excerpt">{{ noticia.conteudo[:150] }}...</p>
+                    <a href="{{ url_for('noticia', slug=noticia.slug) }}" class="btn btn-link">Ler mais</a>
+                </div>
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+{% endif %}
+{% endblock %}

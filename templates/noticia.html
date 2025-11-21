@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+
+{% block title %}{{ noticia.titulo }} - EcoSolar{% endblock %}
+
+{% block content %}
+<div class="breadcrumb">
+    <div class="container">
+        <a href="{{ url_for('index') }}">Início</a>
+        <span>/</span>
+        <a href="{{ url_for('noticias') }}">Blog</a>
+        <span>/</span>
+        <span>{{ noticia.titulo }}</span>
+    </div>
+</div>
+
+<article class="news-detail">
+    <div class="container">
+        <h1 class="news-detail__title">{{ noticia.titulo }}</h1>
+        
+        <div class="news-detail__image">
+            <img src="{{ noticia.imagem }}" alt="{{ noticia.titulo }}">
+        </div>
+        
+        <div class="news-detail__content">
+            <p>{{ noticia.conteudo }}</p>
+        </div>
+        
+        <div class="news-share">
+            <span>Compartilhar:</span>
+            <a href="#" class="share-btn"><i class="fab fa-facebook"></i></a>
+            <a href="#" class="share-btn"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="share-btn"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        
+        {% if noticias_recentes %}
+        <div class="related-news">
+            <h2 class="section-title">Mais Notícias</h2>
+            <div class="news-grid-small">
+                {% for related in noticias_recentes %}
+                <article class="news-card-small">
+                    <a href="{{ url_for('noticia', slug=related.slug) }}">
+                        <img src="{{ related.imagem }}" alt="{{ related.titulo }}">
+                        <h3>{{ related.titulo }}</h3>
+                    </a>
+                </article>
+                {% endfor %}
+            </div>
+        </div>
+        {% endif %}
+    </div>
+</article>
+{% endblock %}

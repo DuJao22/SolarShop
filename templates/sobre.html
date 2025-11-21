@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block title %}Sobre Nós - EcoSolar{% endblock %}
+
+{% block content %}
+<div class="breadcrumb">
+    <div class="container">
+        <a href="{{ url_for('index') }}">Início</a>
+        <span>/</span>
+        <span>Sobre Nós</span>
+    </div>
+</div>
+
+<section class="about-page">
+    <div class="container">
+        <h1 class="page-title">Sobre a EcoSolar</h1>
+        
+        <div class="about-content">
+            <div class="about-text">
+                <h2>Quem Somos</h2>
+                <p>A EcoSolar é a sua fonte confiável de energia solar e baterias portáteis inteligentes. Oferecemos soluções completas em energia sustentável para residências, empresas e aventuras ao ar livre.</p>
+                
+                <h2>Nossa Missão</h2>
+                <p>Proporcionar acesso facilitado à energia limpa e renovável através de produtos de alta qualidade e atendimento excepcional.</p>
+                
+                <h2>Por que escolher a EcoSolar?</h2>
+                <ul class="about-list">
+                    <li><i class="fas fa-check"></i> Produtos de alta qualidade e tecnologia avançada</li>
+                    <li><i class="fas fa-check"></i> Garantia de melhor preço</li>
+                    <li><i class="fas fa-check"></i> Atendimento personalizado</li>
+                    <li><i class="fas fa-check"></i> Entrega rápida para todo Brasil</li>
+                    <li><i class="fas fa-check"></i> Suporte técnico especializado</li>
+                </ul>
+                
+                <h2>Contato</h2>
+                <p>Telefone: (19) 3113-4300<br>
+                Email: vendas@ecosolar.com.br<br>
+                Localização: Indaiatuba, SP</p>
+            </div>
+            
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800" alt="Energia Solar">
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

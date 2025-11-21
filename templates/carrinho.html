@@ -1,0 +1,104 @@
+{% extends "base.html" %}
+
+{% block title %}Carrinho de Compras - EcoSolar{% endblock %}
+
+{% block content %}
+<div class="breadcrumb">
+    <div class="container">
+        <a href="{{ url_for('index') }}">Início</a>
+        <span>/</span>
+        <span>Carrinho</span>
+    </div>
+</div>
+
+<section class="cart-page">
+    <div class="container">
+        <h1 class="page-title">Carrinho de Compras</h1>
+        
+        {% if itens %}
+        <div class="cart-grid">
+            <div class="cart-items">
+                {% for item in itens %}
+                <div class="cart-item">
+                    <div class="cart-item__image">
+                        <img src="{{ item.imagem_principal }}" alt="{{ item.nome }}">
+                    </div>
+                    <div class="cart-item__info">
+                        <h3 class="cart-item__title">
+                            <a href="{{ url_for('produto', slug=item.slug) }}">{{ item.nome }}</a>
+                        </h3>
+                        <div class="cart-item__price">R$ {{ "%.2f"|format(item.preco_pix) }}</div>
+                    </div>
+                    <div class="cart-item__quantity">
+                        <div class="quantity-input">
+                            <button type="button" class="qty-btn" onclick="updateCartQty({{ item.id }}, {{ item.quantidade - 1 }})">-</button>
+                            <input type="number" value="{{ item.quantidade }}" min="1" readonly>
+                            <button type="button" class="qty-btn" onclick="updateCartQty({{ item.id }}, {{ item.quantidade + 1 }})">+</button>
+                        </div>
+                    </div>
+                    <div class="cart-item__subtotal">
+                        <strong>R$ {{ "%.2f"|format(item.subtotal) }}</strong>
+                    </div>
+                    <div class="cart-item__remove">
+                        <a href="{{ url_for('remover_carrinho', produto_id=item.id) }}" class="btn-remove" title="Remover">
+                            <i class="fas fa-trash"></i>
+                        </a>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+            
+            <div class="cart-summary">
+                <h2>Resumo do Pedido</h2>
+                <div class="summary-row">
+                    <span>Subtotal:</span>
+                    <strong>R$ {{ "%.2f"|format(total) }}</strong>
+                </div>
+                <div class="summary-row">
+                    <span>Frete:</span>
+                    <span>A calcular</span>
+                </div>
+                <div class="summary-total">
+                    <span>Total:</span>
+                    <strong>R$ {{ "%.2f"|format(total) }}</strong>
+                </div>
+                
+                <button class="btn btn-primary btn-large btn-block" onclick="alert('Funcionalidade de checkout será implementada em breve!')">
+                    Finalizar Compra
+                </button>
+                
+                <a href="{{ url_for('index') }}" class="btn btn-link btn-block">
+                    <i class="fas fa-arrow-left"></i> Continuar Comprando
+                </a>
+            </div>
+        </div>
+        {% else %}
+        <div class="empty-state">
+            <i class="fas fa-shopping-cart"></i>
+            <p>Seu carrinho está vazio</p>
+            <a href="{{ url_for('index') }}" class="btn btn-primary">Continuar Comprando</a>
+        </div>
+        {% endif %}
+    </div>
+</section>
+
+<script>
+function updateCartQty(produtoId, novaQtd) {
+    if (novaQtd < 1) return;
+    
+    fetch('{{ url_for("atualizar_carrinho") }}', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/x-www-form-urlencoded',
+        },
+        body: `produto_id=${produtoId}&quantidade=${novaQtd}`
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (data.success) {
+            location.reload();
+        }
+    });
+}
+</script>
+{% endblock %}

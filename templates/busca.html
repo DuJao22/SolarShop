@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+
+{% block title %}Busca: {{ query }} - EcoSolar{% endblock %}
+
+{% block content %}
+<div class="breadcrumb">
+    <div class="container">
+        <a href="{{ url_for('index') }}">Início</a>
+        <span>/</span>
+        <span>Busca</span>
+    </div>
+</div>
+
+<section class="search-page">
+    <div class="container">
+        <h1 class="page-title">Resultados da busca por "{{ query }}"</h1>
+        
+        {% if produtos %}
+        <p class="search-count">Encontramos {{ produtos|length }} produto(s)</p>
+        
+        <div class="products-grid">
+            {% for produto in produtos %}
+            <div class="product-card">
+                {% if produto.novidade %}
+                <span class="product-badge product-badge--new">Novidade</span>
+                {% endif %}
+                {% if produto.destaque %}
+                <span class="product-badge product-badge--featured">Destaque</span>
+                {% endif %}
+                
+                <a href="{{ url_for('produto', slug=produto.slug) }}" class="product-card__image">
+                    <img src="{{ produto.imagem_principal }}" alt="{{ produto.nome }}">
+                </a>
+                
+                <div class="product-card__content">
+                    <h3 class="product-card__title">
+                        <a href="{{ url_for('produto', slug=produto.slug) }}">{{ produto.nome }}</a>
+                    </h3>
+                    
+                    <div class="product-card__prices">
+                        <div class="product-price product-price--main">
+                            no Pix: <strong>R$ {{ "%.2f"|format(produto.preco_pix) }}</strong>
+                        </div>
+                    </div>
+                    
+                    <form class="add-to-cart-form" onsubmit="return addToCart(event, {{ produto.id }})">
+                        <input type="hidden" name="produto_id" value="{{ produto.id }}">
+                        <input type="hidden" name="quantidade" value="1">
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="fas fa-shopping-cart"></i> Adicionar ao Carrinho
+                        </button>
+                    </form>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+        {% else %}
+        <div class="empty-state">
+            <i class="fas fa-search"></i>
+            <p>Nenhum produto encontrado para "{{ query }}"</p>
+            <a href="{{ url_for('index') }}" class="btn btn-primary">Voltar para Início</a>
+        </div>
+        {% endif %}
+    </div>
+</section>
+{% endblock %}

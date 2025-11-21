@@ -1,0 +1,174 @@
+{% extends "base.html" %}
+
+{% block title %}{{ produto.nome }} - EcoSolar{% endblock %}
+{% block description %}{{ produto.descricao }}{% endblock %}
+
+{% block content %}
+<div class="breadcrumb">
+    <div class="container">
+        <a href="{{ url_for('index') }}">Início</a>
+        <span>/</span>
+        <a href="{{ url_for('categoria', slug=categorias[0].slug if categorias else 'produtos') }}">{{ produto.categoria_nome }}</a>
+        <span>/</span>
+        <span>{{ produto.nome }}</span>
+    </div>
+</div>
+
+<section class="product-detail">
+    <div class="container">
+        <div class="product-detail__grid">
+            <div class="product-detail__gallery">
+                <div class="product-gallery">
+                    <div class="product-gallery__main">
+                        <img src="{{ produto.imagem_principal }}" alt="{{ produto.nome }}" id="mainImage">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-detail__info">
+                <h1 class="product-detail__title">{{ produto.nome }}</h1>
+                
+                <div class="product-detail__category">
+                    Categoria: <a href="{{ url_for('categoria', slug=categorias[0].slug if categorias else 'produtos') }}">{{ produto.categoria_nome }}</a>
+                </div>
+                
+                <div class="product-detail__prices">
+                    {% if produto.preco_original > produto.preco_parcelado %}
+                    <div class="product-price product-price--old-detail">
+                        Parcelado: R$ {{ "%.2f"|format(produto.preco_parcelado) }}
+                    </div>
+                    {% endif %}
+                    <div class="product-price product-price--main-detail">
+                        no Pix: <strong>R$ {{ "%.2f"|format(produto.preco_pix) }}</strong>
+                    </div>
+                    {% if produto.parcelas > 0 %}
+                    <div class="product-installments">
+                        ou {{ produto.parcelas }}x de R$ {{ "%.2f"|format(produto.preco_parcelado / produto.parcelas) }} sem juros
+                    </div>
+                    {% endif %}
+                </div>
+                
+                {% if produto.frete_gratis %}
+                <div class="shipping-info">
+                    <i class="fas fa-truck"></i> <strong>Frete Grátis</strong> para todo Brasil
+                </div>
+                {% endif %}
+                
+                {% if produto.estoque > 0 %}
+                <div class="stock-info stock-available">
+                    <i class="fas fa-check-circle"></i> Produto disponível em estoque
+                </div>
+                {% else %}
+                <div class="stock-info stock-unavailable">
+                    <i class="fas fa-times-circle"></i> Produto indisponível
+                </div>
+                {% endif %}
+                
+                <form class="product-detail__form" onsubmit="return addToCart(event, {{ produto.id }})">
+                    <div class="quantity-selector">
+                        <label for="quantidade">Quantidade:</label>
+                        <div class="quantity-input">
+                            <button type="button" class="qty-btn" onclick="decreaseQty()">-</button>
+                            <input type="number" name="quantidade" id="quantidade" value="1" min="1" max="{{ produto.estoque }}">
+                            <button type="button" class="qty-btn" onclick="increaseQty()">+</button>
+                        </div>
+                    </div>
+                    
+                    <input type="hidden" name="produto_id" value="{{ produto.id }}">
+                    
+                    {% if produto.estoque > 0 %}
+                    <button type="submit" class="btn btn-primary btn-large btn-block">
+                        <i class="fas fa-shopping-cart"></i> Adicionar ao Carrinho
+                    </button>
+                    {% else %}
+                    <button type="button" class="btn btn-secondary btn-large btn-block" disabled>
+                        Produto Indisponível
+                    </button>
+                    {% endif %}
+                </form>
+                
+                <div class="product-share">
+                    <span>Compartilhar:</span>
+                    <a href="#" class="share-btn"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="share-btn"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="share-btn"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="product-tabs">
+            <div class="tabs">
+                <button class="tab-btn active" onclick="openTab(event, 'descricao')">Descrição</button>
+                <button class="tab-btn" onclick="openTab(event, 'especificacoes')">Especificações</button>
+            </div>
+            
+            <div id="descricao" class="tab-content active">
+                <h3>Descrição do Produto</h3>
+                <p>{{ produto.descricao }}</p>
+            </div>
+            
+            <div id="especificacoes" class="tab-content">
+                <h3>Especificações Técnicas</h3>
+                <p>{{ produto.especificacoes }}</p>
+            </div>
+        </div>
+        
+        {% if produtos_relacionados %}
+        <div class="related-products">
+            <h2 class="section-title">Produtos Relacionados</h2>
+            <div class="products-grid">
+                {% for related in produtos_relacionados %}
+                <div class="product-card">
+                    <a href="{{ url_for('produto', slug=related.slug) }}" class="product-card__image">
+                        <img src="{{ related.imagem_principal }}" alt="{{ related.nome }}">
+                    </a>
+                    <div class="product-card__content">
+                        <h3 class="product-card__title">
+                            <a href="{{ url_for('produto', slug=related.slug) }}">{{ related.nome }}</a>
+                        </h3>
+                        <div class="product-card__prices">
+                            <div class="product-price product-price--main">
+                                no Pix: <strong>R$ {{ "%.2f"|format(related.preco_pix) }}</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+        {% endif %}
+    </div>
+</section>
+
+<script>
+function increaseQty() {
+    const input = document.getElementById('quantidade');
+    const max = parseInt(input.getAttribute('max'));
+    if (parseInt(input.value) < max) {
+        input.value = parseInt(input.value) + 1;
+    }
+}
+
+function decreaseQty() {
+    const input = document.getElementById('quantidade');
+    if (parseInt(input.value) > 1) {
+        input.value = parseInt(input.value) - 1;
+    }
+}
+
+function openTab(evt, tabName) {
+    const tabContents = document.getElementsByClassName('tab-content');
+    for (let i = 0; i < tabContents.length; i++) {
+        tabContents[i].classList.remove('active');
+    }
+    
+    const tabBtns = document.getElementsByClassName('tab-btn');
+    for (let i = 0; i < tabBtns.length; i++) {
+        tabBtns[i].classList.remove('active');
+    }
+    
+    document.getElementById(tabName).classList.add('active');
+    evt.currentTarget.classList.add('active');
+}
+</script>
+{% endblock %}

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="theme-color" content="#ffffff">
+    <title>{% block title %}EcoSolar - Placas Solares e Energia Solar{% endblock %}</title>
+    <meta name="description" content="{% block description %}Encontre toda a linha de baterias inteligentes e painéis solares em nossa loja, com garantia de melhor preço e serviço.{% endblock %}">
+    
+    <link rel="shortcut icon" href="{{ url_for('static', filename='images/favicon.ico') }}" type="image/x-icon">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    {% block extra_css %}{% endblock %}
+</head>
+<body>
+    <header class="header">
+        <div class="header__line-1">
+            <div class="container">
+                <div class="header__top">
+                    <div class="header__contacts">
+                        <a href="tel:1931134300" class="header__contact">
+                            <i class="fas fa-phone"></i>
+                            <span>(19) 3113-4300</span>
+                        </a>
+                        <a href="mailto:vendas@ecosolar.com.br" class="header__contact">
+                            <i class="fas fa-envelope"></i>
+                            <span>vendas@ecosolar.com.br</span>
+                        </a>
+                    </div>
+                    <div class="header__links">
+                        <a href="{{ url_for('sobre') }}" class="header__link">Sobre</a>
+                        <a href="{{ url_for('noticias') }}" class="header__link">Blog</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="header__line-2">
+            <div class="container">
+                <div class="header__main">
+                    <a href="{{ url_for('index') }}" class="header__logo">
+                        <span class="logo-text">Eco<strong>Solar</strong></span>
+                    </a>
+                    
+                    <button class="menu-toggle" id="menuToggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    
+                    <form action="{{ url_for('buscar') }}" method="get" class="header__search">
+                        <input type="search" name="q" placeholder="Buscar produtos..." class="search-input" required>
+                        <button type="submit" class="search-button">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </form>
+                    
+                    <div class="header__actions">
+                        <a href="{{ url_for('carrinho') }}" class="header__cart">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count" id="cartCount">{{ get_cart_count() }}</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <nav class="header__nav" id="mainNav">
+            <div class="container">
+                <ul class="main-menu">
+                    {% for categoria in categorias %}
+                    <li class="main-menu__item">
+                        <a href="{{ url_for('categoria', slug=categoria.slug) }}" class="main-menu__link">
+                            {{ categoria.nome }}
+                        </a>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </div>
+        </nav>
+    </header>
+    
+    <main class="main-content">
+        {% block content %}{% endblock %}
+    </main>
+    
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__col">
+                    <h3 class="footer__title">EcoSolar</h3>
+                    <p class="footer__text">Sua fonte confiável de energia solar e baterias portáteis inteligentes.</p>
+                    <div class="footer__social">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer__col">
+                    <h4 class="footer__title">Categorias</h4>
+                    <ul class="footer__links">
+                        {% for categoria in categorias[:4] %}
+                        <li><a href="{{ url_for('categoria', slug=categoria.slug) }}">{{ categoria.nome }}</a></li>
+                        {% endfor %}
+                    </ul>
+                </div>
+                
+                <div class="footer__col">
+                    <h4 class="footer__title">Informações</h4>
+                    <ul class="footer__links">
+                        <li><a href="{{ url_for('sobre') }}">Sobre Nós</a></li>
+                        <li><a href="{{ url_for('noticias') }}">Blog</a></li>
+                        <li><a href="#">Política de Privacidade</a></li>
+                        <li><a href="#">Termos de Uso</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__col">
+                    <h4 class="footer__title">Contato</h4>
+                    <ul class="footer__contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Indaiatuba, SP</li>
+                        <li><i class="fas fa-phone"></i> (19) 3113-4300</li>
+                        <li><i class="fas fa-envelope"></i> vendas@ecosolar.com.br</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p>&copy; 2024 EcoSolar - Todos os direitos reservados</p>
+            </div>
+        </div>
+    </footer>
+    
+    <div class="whatsapp-float">
+        <a href="https://wa.me/551931134300" target="_blank" title="Fale conosco no WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+    
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+    {% block extra_js %}{% endblock %}
+</body>
+</html>
