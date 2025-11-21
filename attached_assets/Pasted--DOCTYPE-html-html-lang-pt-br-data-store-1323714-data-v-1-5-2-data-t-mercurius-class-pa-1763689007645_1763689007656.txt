@@ -1,0 +1,2987 @@
+
+<!DOCTYPE html>
+<html lang="pt-br" data-store="1323714" data-v="1.5.2" data-t="mercurius" class="page page--product no-js">
+	<head>
+		<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+
+		
+								<title>KIT - Ecoflow DELTA PRO + Painel 220W - Ecoflow AVLight - Revenda autorizadas de produtos Ecoflow</title>
+								<meta http-equiv="content-language" content="pt-br"/>
+								<meta name="author" content="Tray Tecnologia"/>
+								<meta name="copyright" content="Tray Tecnologia"/>
+								<meta name="robots" content="FOLLOW,INDEX,ALL"/>
+								<meta name="MSSmartTagsPreventParsing" content="true"/>
+								<meta name="description" content="-" />
+								<meta name="keywords" content="tray" >
+								<meta http-equiv='expires' content='Thu, 27 Nov 2025 00:00:00 GMT'>
+								<meta property="og:url" content="https://www.ecoflow-br.com.br/kits-ecoflow-placa-solar/ecoflow-delta-pro-painel-220w" />
+								<link rel="canonical" href="https://www.ecoflow-br.com.br/kits-ecoflow-placa-solar/ecoflow-delta-pro-painel-220w"/>
+								<base id="tag_base" href="https://www.ecoflow-br.com.br/loja/"/>
+								<meta name="SKYPE_TOOLBAR" content="SKYPE_TOOLBAR_PARSER_COMPATIBLE"/>
+								<meta property="og:title" content="KIT - Ecoflow DELTA PRO + Painel 220W - Ecoflow AVLight - Revenda autorizadas de produtos Ecoflow" />
+								<meta property="og:description" content="-" />
+								<meta property="og:phone_number" content="(19) 3113-4300" />
+								<meta property="og:street-address" content="Alameda Mercúrio" />
+								<meta property="og:locality" content="Indaiatuba" />
+								<meta property="og:region" content="SP" />
+								<meta property="og:email" content="vendas@ecoflow-br.com.br" />
+								<meta property="og:type" content="website" />
+								<meta property="og:image" content="https://images.tcdn.com.br/img/img_prod/1323714/ecoflow_delta_pro_painel_220w_75_1_8c47cb1c56726484f90f14a33a1228de.jpg" />
+								<link rel="shortcut icon" href="https://images.tcdn.com.br/img/img_prod/1323714/1719009782_avlight.ico?691fc21bad573" type="image/x-icon"/><meta setting='keep_buying' content='1' /></meta><meta setting='liveshop_alert_position' content='0' /></meta><meta name="facebook-domain-verification" content="fflso2wpg5f9qe35zg96tc5snzd3ak" /><meta name="google-site-verification" content="vDKtRtoDT0aRnyJcz1g9tVMlS4OI9fZh5F4yZlCFV8Y" />
+								<link rel="preconnect" href="//images.tcdn.com.br" />
+								
+								<link rel="preconnect" href="//ssl.google-analytics.com" />
+								<style>
+								:root{
+									--JCarouselNextHorizontalBgImage: url('https://images.tcdn.com.br/commerce/assets/store/img/next-horizontal.png');
+									--JCarouselPrevHorizontalBgImage: url('https://images.tcdn.com.br/commerce/assets/store/img/prev-horizontal.png');
+									--JCarouselNextHorizontalBg: transparent url('https://images.tcdn.com.br/commerce/assets/store/img/next-horizontal.png') no-repeat 0 0;
+									--JCarouselPrevHorizontalBg: transparent url('https://images.tcdn.com.br/commerce/assets/store/img/prev-horizontal.png') no-repeat 0 0;
+									--JCarouselPrevVerticalBg: transparent url('https://images.tcdn.com.br/commerce/assets/store/img/prev-vertical.png') no-repeat 0 0;
+									--JCarouselNextVerticalBg: transparent url('https://images.tcdn.com.br/commerce/assets/store/img/next-vertical.png') no-repeat 0 0;
+								} </style>
+		
+		<!-- [if IE]<meta http-equiv="X-UA-Compatible" content="IE=edge"><![endif]-->
+
+										<meta name="theme-color" content="#ffffff">
+						<meta name="msapplication-navbutton-color" content="#ffffff">
+						<meta name="apple-mobile-web-app-capable" content="yes">
+			<meta name="apple-mobile-web-app-status-bar-style" content="#ffffff">
+				
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+
+				
+<link rel="preload" href="https://images.tcdn.com.br/files/1323714/themes/37/css/critical.min.css?157099c09b67d6845b1af06d216981b7" as="style">
+<link rel="prefetch" href="https://images.tcdn.com.br/files/1323714/themes/37/css/theme.min.css?157099c09b67d6845b1af06d216981b7" as="style">
+<link rel="prefetch" href="https://images.tcdn.com.br/files/1323714/themes/37/css/page-home.min.css?157099c09b67d6845b1af06d216981b7" as="style">
+<link rel="preload" href="https://images.tcdn.com.br/files/1323714/themes/37/css/page-product.min.css?157099c09b67d6845b1af06d216981b7" as="style">
+<link rel="prefetch" href="https://images.tcdn.com.br/files/1323714/themes/37/css/page-catalog.min.css?157099c09b67d6845b1af06d216981b7" as="style">
+<link rel="prefetch" href="https://images.tcdn.com.br/files/1323714/themes/37/css/extra-pages.min.css?157099c09b67d6845b1af06d216981b7" as="style">
+	<link rel="preload" href="https://images.tcdn.com.br/files/1323714/themes/37/css/theme-gallery.min.css?157099c09b67d6845b1af06d216981b7" as="style">
+
+<link rel="preload" href="https://images.tcdn.com.br/files/1323714/themes/37/js/min/slick.min.js?157099c09b67d6845b1af06d216981b7" as="script">
+<link rel="preload" href="https://images.tcdn.com.br/files/1323714/themes/37/js/min/theme.min.js?157099c09b67d6845b1af06d216981b7" as="script">
+<link rel="preload" href="https://images.tcdn.com.br/files/1323714/themes/37/js/min/page-product.min.js?157099c09b67d6845b1af06d216981b7" as="script">
+<link rel="preload" href="https://images.tcdn.com.br/files/1323714/themes/37/js/min/jquery.fitvids.min.js?157099c09b67d6845b1af06d216981b7" as="script">	
+<link rel="preload" href="https://images.tcdn.com.br/files/1323714/themes/37/js/min/jquery.tabs.min.js?157099c09b67d6845b1af06d216981b7" as="script">
+<link rel="preload" href="https://images.tcdn.com.br/files/1323714/themes/37/js/min/jquery-accessible-accordion-aria.min.js?157099c09b67d6845b1af06d216981b7" as="script">
+	<link rel="preload" href="https://images.tcdn.com.br/files/1323714/themes/37/js/min/imagesloaded.pkgd.min.js?157099c09b67d6845b1af06d216981b7" as="script">
+	<link rel="preload" href="https://images.tcdn.com.br/files/1323714/themes/37/js/min/theme-gallery.min.js?157099c09b67d6845b1af06d216981b7" as="script">
+	<link rel="preload" href="https://images.tcdn.com.br/files/1323714/themes/37/js/min/photoswipe.min.js?157099c09b67d6845b1af06d216981b7" as="script">
+	<link rel="preload" href="https://images.tcdn.com.br/files/1323714/themes/37/js/min/photoswipe-ui-default.min.js?157099c09b67d6845b1af06d216981b7" as="script">
+
+
+	<link rel="preload" href="https://images.tcdn.com.br/files/1323714/themes/37/js/min/lazy-load-secondary-image.min.js?157099c09b67d6845b1af06d216981b7" as="script">
+
+
+
+
+
+	<link rel="prefetch" href="https://images.tcdn.com.br/files/1323714/themes/37/css/noticias.min.css?157099c09b67d6845b1af06d216981b7" as="style">
+
+
+
+
+
+
+
+
+
+			<link rel="prefetch" href="https://images.tcdn.com.br/files/1323714/themes/37/js/min/floating-buy-button.min.js?157099c09b67d6845b1af06d216981b7" as="script">
+	
+
+
+			
+	<link rel="preload" href="https://images.tcdn.com.br/files/1323714/themes/37/css/fonts/bai-jamjuree-bold-webfont.woff2?157099c09b67d6845b1af06d216981b7" as="font" type="font/woff2" crossorigin="anonymous">
+
+<style>
+			
+		@font-face {
+			font-display: fallback;
+			font-family: 'Bai Jamjuree';
+			font-style: normal;
+			font-weight: 700;
+			src: local('Bai Jamjuree Bold'),
+				url(https://images.tcdn.com.br/files/1323714/themes/37/css/fonts/bai-jamjuree-bold-webfont.woff2?157099c09b67d6845b1af06d216981b7) format('woff2'),
+				url(https://images.tcdn.com.br/files/1323714/themes/37/css/fonts/bai-jamjuree-bold-webfont.woff?157099c09b67d6845b1af06d216981b7) format('woff');
+		}
+				
+</style>
+
+	
+									<link type="text/css" rel="stylesheet" href="//images.tcdn.com.br/commerce/assets/store/css/dist/cart_preview.min.css?02c3f90aa79309a630bbe2313db3bf02" media="all"  />
+										<link type="text/css" rel="stylesheet" href="//images.tcdn.com.br/commerce/assets/store/css/dist/bootstrap-modal.min.css?02c3f90aa79309a630bbe2313db3bf02" media="all"  />
+																	<link type="text/css" rel="stylesheet" href="//images.tcdn.com.br/commerce/assets/store/css/comentarios.css?02c3f90aa79309a630bbe2313db3bf02" media="all"  />
+										<link type="text/css" rel="stylesheet" href="//images.tcdn.com.br/commerce/assets/store/css/imagemSelect.css?02c3f90aa79309a630bbe2313db3bf02" media="all"  />
+										
+			
+<link rel="stylesheet" href="https://images.tcdn.com.br/files/1323714/themes/37/css/critical.min.css?157099c09b67d6845b1af06d216981b7">
+
+
+
+
+
+	<link rel="stylesheet" href="https://images.tcdn.com.br/files/1323714/themes/37/css/page-product.min.css?157099c09b67d6845b1af06d216981b7">
+			<link rel="stylesheet" href="https://images.tcdn.com.br/files/1323714/themes/37/css/theme-gallery.min.css?157099c09b67d6845b1af06d216981b7">
+	
+
+
+<link rel="stylesheet" href="https://images.tcdn.com.br/files/1323714/themes/37/css/theme.min.css?157099c09b67d6845b1af06d216981b7">
+
+<style>
+:root {
+				--fonte-especial: Bai Jamjuree, Tahoma, sans-serif;
+	
+	
+				--primaria: #008eb6;
+	
+			--fundo: #ffffff;
+	
+			--fundo-imagens: #ffffff;
+	
+			--texto: #292929;
+		--tom-1: #29292925;
+		--tom-2: #2929291F;
+		--tom-3: #29292933;
+		--tom-4: #2929294D;
+		--tom-5: #29292999;
+	
+				--price-color: #008eb6;
+	
+		
+	
+				--discount-tag-color: #000000;
+	
+			--discount-tag-background-color: #ff5555;
+		
+				--button-color: #000000;
+	
+			--button-background-color: #008eb6;
+	
+	
+			--button-hover-background-color: #a9cdd9;
+	
+				--secondary-button-color: #000000;
+	
+			--secondary-button-background-color: #008eb6;
+	
+	
+			--secondary-button-hover-background-color: #a9cdd9;
+	
+				--forward-button-color: #000000;
+	
+			--forward-button-background-color: #008eb6;
+	
+	
+			--forward-button-hover-background-color: #a9cdd9;
+	
+		
+	
+	
+	
+	
+			--new-label-color: #ffffff;
+	
+			--new-label-background-color: #343434;
+	
+	
+	
+			--free-shipping-label-color: #ffffff;
+	
+			--free-shipping-label-background-color: #30d158;
+	
+			--additional-label-color: #ffffff;
+	
+			--additional-label-background-color: #343434;
+	
+	
+				--general-border-radius: 1.42857rem;
+	
+		
+	
+	
+	
+			--header-line-1-background-color: #000000;
+	
+			--header-line-1-icon-color: #ffffff;
+	
+			--header-line-2-background-color: #000000;
+	
+	
+		
+			--category-list-background-color: #000000;
+	
+					--product-image-proportion: 100%;
+	}
+
+
+
+
+
+
+	.header__line-1,
+	.contact-info--header .contact-info__item {
+		--texto: #ffffff;
+		--fundo-cinza: #ffffff1F;
+		--texto-cinza: #ffffff99;
+	}
+
+	.header__line-2 {
+		--texto: #ffffff;
+		--fundo-cinza: #ffffff1F;
+		--texto-cinza: #ffffff99;
+		--secondary-button-background-color: #ffffff;
+		--secondary-button-hover-background-color: #ffffff;
+	}
+
+	.header__line-2 {
+		--secondary-button-color: #000000;
+		--secondary-button-hover-color: #000000;
+	}
+
+	.dropdown:not(.search-form),
+	.suggestion {
+		--texto: #292929;
+		--tom-2: #2929291F;
+		--tom-5: #29292999;
+		--fundo-inverso: #292929;
+		--texto-cinza: #29292999;
+		--fundo-cinza: #2929291F;
+	}
+
+		@media screen and (max-width: 768px) {
+		.search-form__wrapper {
+			--texto: #292929;
+			--tom-2: #2929291F;
+			--tom-5: #29292999;
+			--fundo-inverso: #292929;
+			--texto-cinza: #29292999;
+			--fundo-cinza: #2929291F;
+		}
+	}
+
+	@media screen and (min-width: 769px) {
+		.main-menu__level-1__link {
+			--texto: #ffffff;
+			--fundo-cinza: #ffffff1F;
+			--texto-cinza: #ffffff99;
+		}
+	}
+
+			.showcase-1 {
+			
+						
+			
+					}
+				.showcase-2 {
+			
+						
+			
+					}
+		</style>
+	<style>
+		.product__price--old {
+    text-decoration: none !important; /* Remove o risco */
+    font-size: inherit !important; /* Mantém o tamanho do texto original */
+}
+
+/* Remove completamente o "De:" nas listagens */
+.product__price--old .product__price__label {
+    display: none; /* Remove o elemento, eliminando o espaçamento */
+}
+
+/* Adiciona "Parcelado:" no lugar de De, nas listagens */
+.product__price--old::before {
+    content: "Parcelado:";
+    font-weight: normal; /* Ajuste conforme necessário */
+    display: inline-block;
+    margin-right: 5px; /* Ajuste o espaçamento entre o texto e o preço */
+}
+
+/* Remove o "Por:" original */
+.product__price--special .product__price__label {
+    display: none;
+}
+
+/* Adiciona "No PIX:" antes do preço principal com estilo mais suave */
+.product__price--special::before {
+    content: "no Pix:";
+    font-weight: normal; /* Remove o bold */
+    font-size: 0.8em; /* Deixa um pouco menor (ajuste conforme necessário) */
+    color: inherit; /* Mantém a cor original */
+    display: inline-block;
+    margin-right: 5px; /* Ajusta o espaçamento */
+    opacity: 0.8; /* Deixa a cor um pouco mais suave */
+}
+
+/* Remove o texto falando do desconto na pag produto*/
+#economize {
+    display: none !important;
+}
+
+/* Remove a risca de preço no detalhe do produto*/
+#precoDe {
+    text-decoration: none !important; /* Remove o risco */
+    font-size: inherit !important; /* Mantém o tamanho original do texto */
+    color: inherit !important; /* Mantém a cor do texto conforme o padrão do tema */
+}
+
+/* adiciona o no Pix no detalhe do produto*/
+.PrecoPrincipal::before {
+    content: "no Pix ";
+    font-size: 0.9em; /* Ajuste o tamanho conforme necessário */
+    color: inherit; /* Mantém a mesma cor do tema */
+    margin-right: 5px; /* Adiciona espaço entre "no Pix" e "R$" */
+}
+
+/* remove o 10% de desconto*/
+.product__label--sale {
+    display: none !important;
+}
+
+	</style>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+            <script async src="https://www.googletagmanager.com/gtag/js?id=G-5KB62HDC6T&l=dataLayerGa4"></script>
+            <script>
+                window.dataLayerGa4 = window.dataLayerGa4 || [];
+                function gtag(){dataLayerGa4.push(arguments);}
+                gtag('js', new Date());
+            
+                gtag('config', 'G-5KB62HDC6T',{cookie_flags: 'max-age=7200;secure;samesite=none'});
+                gtag('event', 'view_promotion', {"items":[{"item_id":"75","item_name":"KIT - Ecoflow DELTA PRO + Painel 220W","item_brand":"","price":17999,"discount":2260,"item_category":"KITs e Combos"}]});
+gtag('event', 'view_item', {"currency":"BRL","value":20259,"items":[{"item_id":"75","item_name":"KIT - Ecoflow DELTA PRO + Painel 220W","item_brand":"","price":20259,"item_category":"KITs e Combos"}]});
+
+            </script>
+
+<!-- Inicio bloco header --><script>dataLayer = [{"pageTitle":"KIT - Ecoflow DELTA PRO + Painel 220W - Ecoflow AVLight - Revenda autorizadas de produtos Ecoflow","pageCategory":"Produto","event":"","siteSearchFrom":"","idProduct":"75","nameProduct":"KIT - Ecoflow DELTA PRO + Painel 220W","category":"KITs e Combos","idCategory":"17","priceSell":"17999.00","promotion":"YES","price":"20259.00","brand":"","reference":"","model":"","availability":"YES","availabilityDetails":"Dispon\u00edvel em 7 dias \u00fateis","urlImage":"https:\/\/images.tcdn.com.br\/img\/img_prod\/1323714\/ecoflow_delta_pro_painel_220w_75_1_8c47cb1c56726484f90f14a33a1228de.jpg","urlProduct":"http:\/\/www.ecoflow-br.com.br\/kits-ecoflow-placa-solar\/ecoflow-delta-pro-painel-220w","listSku":[],"characteristcs":[],"priceSellDetails":"","EAN":"","breadcrumbDetails":[{"id":17,"name":"KITs e Combos","level":1}],"freeShipping":"NO","hot":"NO","additionalButton":"NO","release":"NO","rating":{"count":0,"average":0},"breadcrumb":"P\u00e1gina Inicial > KITs e Combos"}]</script>
+                <script>
+                    document.documentElement.addEventListener("tray-session-loaded", function() {
+                        var gtmTray = document.createElement("script");
+                        gtmTray.src = "/mvc/store/1323714/google_tag_manager/updateGTM.js?" + Date.now();
+                        gtmTray.setAttribute("async", "true");
+                        document.querySelector("head").appendChild(gtmTray);
+                    });
+                </script>
+                
+        <!-- Google Tag Manager -->
+        <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;setTimeout(function(){f.parentNode.insertBefore(j,f)}, 1000);
+        })(window,document,'script','dataLayer','GTM-TSLKVF7S');</script>
+        <!-- End Google Tag Manager -->
+    
+        <!-- Fim bloco header -->
+
+<link rel="preload" href="https://images.tcdn.com.br/files/1323714/themes/37/js/min/vue.min.js?157099c09b67d6845b1af06d216981b7" as="script">
+
+<script>
+	//===============
+	//  VARIAVEIS GLOBAIS
+	//  Declaradas como propriedades de objeto para
+	//  dar namespace
+	//===============
+	const themeData = {};
+
+	// Objeto de acoes para serem executadas apos carregar o jQuery
+	themeData.actions = {};
+
+	//===============
+	//  BREAKPOINTS UTILIZADOS
+	//  Muda-los aqui implica em muda-los no
+	//  /template/scss/_variaveis.scss
+	//===============
+	themeData.bp = {
+		xs: 0,
+		sm: 425,
+		md: 768,
+		lg: 1024,
+		xl: 1200
+	};
+
+	// Objeto de configuracoes do customizador
+	themeData.settings = {"show_product_stock":1,"purchase_limit_show_quantity":"1","multi_variant":"","show_shipping_simulator":"1","compare":"","without_stock_sale":"","show_reference":"","show_release_date":"","product_values_position":"0","new_release_title":"Data de Lan\u00e7amento","customers_waiting":1,"international_shipping":"","hide_warranty":"","show_related_product":1,"show_product_warranty":1,"variant_layout":"2","price_info_variant":1,"show_unavailable_product_price":"","show_variant_price":"","payment_method_option":1,"mandatory_variant":1,"show_product_brand":1,"zoom_width":"300","zoom_height":"300","vertical_zoom":"0","horizontal_zoom":"0","zoom_position":"right","default_image_zoom_height":"2000","default_image_zoom_width":"2000","layout_custom":"opencode","currency":"R$","history_position":1,"hottags_position":1,"primary_color":"#008eb6","bg_color":"#ffffff","text_color":"#292929","img_bg_color":"#ffffff","price_color":"#008eb6","primary_button_background_color":"#008eb6","primary_button_hover_background_color":"#a9cdd9","primary_button_color":"#000000","primary_button_hover_color":"","secondary_button_background_color":"#008eb6","secondary_button_hover_background_color":"#a9cdd9","secondary_button_color":"#000000","secondary_button_hover_color":"","forward_button_background_color":"#008eb6","forward_button_hover_background_color":"#a9cdd9","forward_button_color":"#000000","forward_button_hover_color":"","special_font_family":"Bai Jamjuree, Tahoma, sans-serif","two_products_on_mobile":"on","general_border_radius":"20","show_schema_for_individual_offers":"on","image_width":"1","image_height":"1","header_layout_style":"fullwidth_layout","header_line_1_model":"1","header_line_2_model":"1","categories_aligmnent":"spaced","header_line_1_background_color":"#000000","header_line_1_color":"#ffffff","header_line_1_icon_color":"#ffffff","header_line_2_background_color":"#000000","header_line_2_color":"#ffffff","cart_icon_background_color":"","cart_icon_color":"","is_header_line_2_transparent":"on","category_list_background_color":"#000000","category_list_color":"#ffffff","is_header_line_3_transparent":"on","main_logo":"img\/settings\/logo.png","main_logo_2x":"","mobile_logo":"img\/settings\/logooo.png","mobile_logo_2x":"img\/settings\/logooo.png","is_top_menu_enabled":"on","top_link_text_1":"Sobre","top_link_url_1":"\/empresa","top_link_text_2":"BLOG","top_link_url_2":"\/noticias","top_link_text_3":"","top_link_url_3":"","top_link_text_4":"","top_link_url_4":"","top_link_text_5":"","top_link_url_5":"","is_header_contacts_enabled":"on","is_header_social_enabled":"on","tracking_instructions":"","tracking_url_prefix":"","tracking_url_suffix":"","categories_limit":"8","more_categories_icon":"img\/settings\/5.png","show_featured_product":"on","featured_product_filter":"promotion","featured_product_order":"top_seller","is_header_fixed":"on","footer_layout_style":"fullwidth_layout","footer_line_1_model":"2","footer_line_2_model":"1","newsletter_background_color":"","newsletter_color":"","newsletter_button_background_color":"","newsletter_button_hover_background_color":"","newsletter_button_color":"","newsletter_button_hover_color":"","footer_background_color":"","footer_color":"","footer_link_color":"","footer_icon_color":"","footer_background_color_2":"","footer_color_2":"","is_newsletter_enabled":"on","newsletter_cta_text":"","newsletter_button_text":"","telephone_number_1":"(19)  3113-4300","telephone_number_2":"","whatsapp_number":"1931134300","country_code":"55","is_floating_whatsapp_enabled":"on","floating_whatsapp_position":"right","email_1":"vendas@ecoflow-br.com.br","email_2":"","address_street":"Alameda Merc\u00fario","address_number":"","address_additional":"","address_borough":"","address_city":"Indaiatuba ","address_state":"SP","address_state_ext":"","address_postal_code":"13347662","address_map_url":"https:\/\/www.google.com\/maps\/place\/AVlight+Brasil\/@-23.140426,-47.2346925,17z\/data=!3m1!4b1!4m6!3m5!1s0x94cf4d4fa6680b83:0xf5773344c7295162!8m2!3d-23.140431!4d-47.2321176!16s%2Fg%2F11twq5z0b_?entry=ttu","opening_hours_text":"Segunda a Sexta das 8h at\u00e9 17h","footer_message":"","social_facebook_url":"","social_pinterest_url":"","social_twitter_url":"","social_youtube_url":"","social_instagram_url":"","excluded_pages":"","newsletter_modal_background_color":"","newsletter_modal_color":"","newsletter_modal_button_background_color":"","newsletter_modal_button_hover_background_color":"","newsletter_modal_button_color":"","newsletter_modal_button_hover_color":"","privacy_policy_text":"","privacy_policy_link_text":"","privacy_policy_link_url":"","privacy_policy_btn_text":"","privacy_policy_version":"1.0","privacy_policy_version_update":"","banner_layout_style":"fullwidth_layout","html_banners_interval":"0.5","html_banners_speed":"10","html_banners_transition":"fade","pause_html_banners_on_hover":"on","show_html_banners_dots":"on","show_html_banners_arrows":"on","banner_title_1":"","banner_text_1":"","banner_link_1":"","banner_link_text_1":"","banner_background_color_1":"","banner_color_1":"","banner_title_color_1":"","custom_banner_button_background_color_1":"","custom_banner_button_hover_background_color_1":"","custom_banner_button_color_1":"","custom_banner_button_hover_color_1":"","banner_title_2":"","banner_text_2":"","banner_link_2":"","banner_link_text_2":"","banner_background_color_2":"","banner_color_2":"","banner_title_color_2":"","custom_banner_button_background_color_2":"","custom_banner_button_hover_background_color_2":"","custom_banner_button_color_2":"","custom_banner_button_hover_color_2":"","banner_title_3":"","banner_text_3":"","banner_link_3":"","banner_link_text_3":"","banner_background_color_3":"","banner_color_3":"","banner_title_color_3":"","custom_banner_button_background_color_3":"","custom_banner_button_hover_background_color_3":"","custom_banner_button_color_3":"","custom_banner_button_hover_color_3":"","banner_title_4":"","banner_text_4":"","banner_link_4":"","banner_link_text_4":"","banner_background_color_4":"","banner_color_4":"","banner_title_color_4":"","custom_banner_button_background_color_4":"","custom_banner_button_hover_background_color_4":"","custom_banner_button_color_4":"","custom_banner_button_hover_color_4":"","banner_title_5":"","banner_text_5":"","banner_link_5":"","banner_link_text_5":"","banner_background_color_5":"","banner_color_5":"","banner_title_color_5":"","custom_banner_button_background_color_5":"","custom_banner_button_hover_background_color_5":"","custom_banner_button_color_5":"","custom_banner_button_hover_color_5":"","banner_title_6":"","banner_text_6":"","banner_link_6":"","banner_link_text_6":"","banner_background_color_6":"","banner_color_6":"","banner_title_color_6":"","custom_banner_button_background_color_6":"","custom_banner_button_hover_background_color_6":"","custom_banner_button_color_6":"","custom_banner_button_hover_color_6":"","banner_count":"0","feature_title_1":"","feature_text_1":"","feature_title_2":"","feature_text_2":"","feature_title_3":"","feature_text_3":"","feature_title_4":"","feature_text_4":"","feature_icon_count":"0","is_featured_category_enabled":"on","featured_category_image_1":"img\/settings\/Slide1.JPG","featured_category_id_1":"1","featured_category_text_1":"","featured_category_image_2":"img\/settings\/Slide2.JPG","featured_category_id_2":"7","featured_category_text_2":"","featured_category_image_3":"img\/settings\/Slide3.JPG","featured_category_id_3":"9","featured_category_text_3":"","featured_category_image_4":"img\/settings\/Slide4.JPG","featured_category_id_4":"11","featured_category_text_4":"","featured_category_image_5":"img\/settings\/Slide5.JPG","featured_category_id_5":"17","featured_category_text_5":"","featured_category_image_6":"img\/settings\/Slide6.JPG","featured_category_id_6":"15","featured_category_text_6":"","featured_category_count":"6","is_showcase_1_enabled":"on","showcase_1_title":"Destaques","showcase_1_description":"","showcase_1_text_position":"top","is_showcase_1_link_enabled":"on","showcase_1_custom_link_text":"","showcase_1_custom_link":"","custom_showcase_button_background_color_1":"","custom_showcase_button_hover_background_color_1":"","custom_showcase_button_color_1":"","custom_showcase_button_hover_color_1":"","showcase_1_limit_products":"8","showcase_1_filter":"featured","showcase_1_order":"new","showcase_1_category":"","showcase_1_brand":"","is_showcase_1_slider":"on","showcase_1_primary_color":"","showcase_1_background_color":"","showcase_1_color":"","showcase_1_background_position":"top left","showcase_1_background_repeat":"no-repeat","is_showcase_2_enabled":"on","showcase_2_title":"Kits de Bateria com Painel Solar","showcase_2_description":"","showcase_2_text_position":"top","showcase_2_custom_link_text":"","showcase_2_custom_link":"","showcase_2_button_style":"primary","custom_showcase_button_background_color_2":"","custom_showcase_button_hover_background_color_2":"","custom_showcase_button_color_2":"","custom_showcase_button_hover_color_2":"","showcase_2_limit_products":"8","showcase_2_filter":"any","showcase_2_order":"new","showcase_2_category":"17","showcase_2_brand":"","is_showcase_2_slider":"on","showcase_2_primary_color":"","showcase_2_background_color":"","showcase_2_color":"","showcase_2_background_position":"top left","showcase_2_background_repeat":"no-repeat","showcase_3_title":"Ofertas Promocionais","showcase_3_description":"","showcase_3_text_position":"top","showcase_3_custom_link_text":"","showcase_3_custom_link":"","custom_showcase_button_background_color_3":"","custom_showcase_button_hover_background_color_3":"","custom_showcase_button_color_3":"","custom_showcase_button_hover_color_3":"","showcase_3_limit_products":"","showcase_3_filter":"featured","showcase_3_order":"random","showcase_3_category":"","showcase_3_brand":"","showcase_3_primary_color":"","showcase_3_background_color":"","showcase_3_color":"","showcase_3_background_position":"top left","showcase_3_background_repeat":"no-repeat","is_brands_desktop_enabled":"on","brands_title":"Marcas","brand_name_1":"","brand_slug_1":"","brand_name_2":"","brand_slug_2":"","brand_name_3":"","brand_slug_3":"","brand_name_4":"","brand_slug_4":"","brand_name_5":"","brand_slug_5":"","brand_name_6":"","brand_slug_6":"","brand_name_7":"","brand_slug_7":"","brand_name_8":"","brand_slug_8":"","brand_name_9":"","brand_slug_9":"","brand_name_10":"","brand_slug_10":"","brand_name_11":"","brand_slug_11":"","brand_name_12":"","brand_slug_12":"","brand_name_13":"","brand_slug_13":"","brand_name_14":"","brand_slug_14":"","brand_name_15":"","brand_slug_15":"","brand_name_16":"","brand_slug_16":"","brands_count":"0","instagram_title":"","instagram_user":"","instagram_plugin_code":"","is_news_enabled":"on","is_news_ajax_enabled":"on","show_new_filters":"on","is_filter_collapsible":"on","is_filter_limited":"on","new_label_text":"Novidade","new_label_color":"#ffffff","new_label_background_color":"#343434","free_shipping_label_text":"Frete Gratis","free_shipping_label_color":"#ffffff","free_shipping_label_background_color":"#30d158","featured_label_text":"Destaque","featured_label_color":"","featured_label_background_color":"","additional_label_text":"Adicional","additional_label_color":"#ffffff","additional_label_background_color":"#343434","sale_label_background_color":"","sale_label_color":"","is_category_description_truncated":"on","show_secondary_image":"on","show_product_button":"on","product_gallery_type":"theme","progressive_discount_desktop":"banner","progressive_discount_mobile":"html","progressive_discount_background_color":"#ff5555","progressive_discount_color":"#000000","product_whatsapp_button":"on","is_floating_buy_button_enabled":"on","custom_css":".product__price--old {\r\n    text-decoration: none !important; \/* Remove o risco *\/\r\n    font-size: inherit !important; \/* Mant\u00e9m o tamanho do texto original *\/\r\n}\r\n\r\n\/* Remove completamente o \"De:\" nas listagens *\/\r\n.product__price--old .product__price__label {\r\n    display: none; \/* Remove o elemento, eliminando o espa\u00e7amento *\/\r\n}\r\n\r\n\/* Adiciona \"Parcelado:\" no lugar de De, nas listagens *\/\r\n.product__price--old::before {\r\n    content: \"Parcelado:\";\r\n    font-weight: normal; \/* Ajuste conforme necess\u00e1rio *\/\r\n    display: inline-block;\r\n    margin-right: 5px; \/* Ajuste o espa\u00e7amento entre o texto e o pre\u00e7o *\/\r\n}\r\n\r\n\/* Remove o \"Por:\" original *\/\r\n.product__price--special .product__price__label {\r\n    display: none;\r\n}\r\n\r\n\/* Adiciona \"No PIX:\" antes do pre\u00e7o principal com estilo mais suave *\/\r\n.product__price--special::before {\r\n    content: \"no Pix:\";\r\n    font-weight: normal; \/* Remove o bold *\/\r\n    font-size: 0.8em; \/* Deixa um pouco menor (ajuste conforme necess\u00e1rio) *\/\r\n    color: inherit; \/* Mant\u00e9m a cor original *\/\r\n    display: inline-block;\r\n    margin-right: 5px; \/* Ajusta o espa\u00e7amento *\/\r\n    opacity: 0.8; \/* Deixa a cor um pouco mais suave *\/\r\n}\r\n\r\n\/* Remove o texto falando do desconto na pag produto*\/\r\n#economize {\r\n    display: none !important;\r\n}\r\n\r\n\/* Remove a risca de pre\u00e7o no detalhe do produto*\/\r\n#precoDe {\r\n    text-decoration: none !important; \/* Remove o risco *\/\r\n    font-size: inherit !important; \/* Mant\u00e9m o tamanho original do texto *\/\r\n    color: inherit !important; \/* Mant\u00e9m a cor do texto conforme o padr\u00e3o do tema *\/\r\n}\r\n\r\n\/* adiciona o no Pix no detalhe do produto*\/\r\n.PrecoPrincipal::before {\r\n    content: \"no Pix \";\r\n    font-size: 0.9em; \/* Ajuste o tamanho conforme necess\u00e1rio *\/\r\n    color: inherit; \/* Mant\u00e9m a mesma cor do tema *\/\r\n    margin-right: 5px; \/* Adiciona espa\u00e7o entre \"no Pix\" e \"R$\" *\/\r\n}\r\n\r\n\/* remove o 10% de desconto*\/\r\n.product__label--sale {\r\n    display: none !important;\r\n}\r\n","custom_js":"document.addEventListener(\"DOMContentLoaded\", function () {\r\n    let precoDe = document.querySelector(\"#precoDe\");\r\n    if (precoDe) {\r\n        precoDe.childNodes.forEach(node => {\r\n            if (node.nodeType === 3 && node.nodeValue.includes(\"De\")) {\r\n                node.nodeValue = node.nodeValue.replace(\"De\", \"Parcelado:\").trim();\r\n            }\r\n        });\r\n    }\r\n});\r\n","theme_id":"3085961","currency_abbr":"BRL","lay":"2","store_id":"1323714","economize_tag":"h5","has_separator":false};
+	themeData.settings.store_id = 1323714;
+	themeData.settings.is_https = true;
+
+			themeData.settings.tracking_url_prefix = 'https://app.melhorrastreio.com.br/';
+					themeData.settings.privacy_policy_version_update = 'Nossa Pol&iacute;tica de privacidade foi atualizada';
+	
+	// Indica se JS esta ativado
+	(function(H){H.className=H.className.replace(/\bno-js\b/,'js')})(document.documentElement);
+</script>	</head>
+	<body>
+				<svg aria-hidden="true" style="position: absolute; width: 0; height: 0; overflow: hidden;" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><symbol id="icon-playlist-add-check" viewBox="0 0 24 24"><path d="M21.516 11.484l1.5 1.5-6.984 7.031-4.547-4.5 1.5-1.5 3.047 3zM2.016 15.984v-1.969h7.969v1.969h-7.969zM14.016 6v2.016h-12v-2.016h12zM14.016 9.984v2.016h-12v-2.016h12z"></path></symbol><symbol id="icon-pinterest" viewBox="0 0 24 24"><path d="M12 0.603c-6.294 0-11.397 5.102-11.397 11.397 0 4.83 3.006 8.951 7.245 10.61-0.098-0.899-0.19-2.287 0.041-3.268 0.206-0.889 1.336-5.662 1.336-5.662s-0.339-0.683-0.339-1.69c0-1.583 0.92-2.77 2.060-2.77 0.971 0 1.444 0.73 1.444 1.603 0 0.976-0.622 2.441-0.945 3.792-0.272 1.136 0.565 2.060 1.685 2.060 2.024 0 3.581-2.138 3.581-5.22 0-2.728-1.963-4.635-4.758-4.635-3.242 0-5.143 2.43-5.143 4.948 0 0.981 0.375 2.030 0.848 2.6 0.092 0.113 0.108 0.211 0.077 0.329-0.087 0.36-0.277 1.136-0.319 1.295-0.051 0.211-0.164 0.252-0.38 0.154-1.423-0.663-2.312-2.744-2.312-4.414 0-3.597 2.61-6.896 7.528-6.896 3.951 0 7.024 2.816 7.024 6.582 0 3.926-2.477 7.091-5.914 7.091-1.156 0-2.24-0.601-2.61-1.31 0 0-0.57 2.173-0.709 2.708-0.257 0.992-0.951 2.23-1.418 2.985 1.069 0.329 2.199 0.509 3.376 0.509 6.294 0 11.397-5.102 11.397-11.397 0-6.299-5.102-11.402-11.397-11.402z"></path></symbol><symbol id="icon-youtube" viewBox="0 0 24 24"><path d="M23.761 7.2c0 0-0.234-1.655-0.956-2.381-0.914-0.956-1.936-0.961-2.405-1.017-3.356-0.244-8.395-0.244-8.395-0.244h-0.009c0 0-5.039 0-8.395 0.244-0.469 0.056-1.491 0.061-2.405 1.017-0.722 0.727-0.952 2.381-0.952 2.381s-0.239 1.941-0.239 3.886v1.819c0 1.941 0.239 3.886 0.239 3.886s0.234 1.655 0.952 2.381c0.914 0.956 2.114 0.923 2.648 1.027 1.922 0.183 8.161 0.239 8.161 0.239s5.044-0.009 8.4-0.248c0.469-0.056 1.491-0.061 2.405-1.017 0.722-0.727 0.956-2.381 0.956-2.381s0.239-1.941 0.239-3.886v-1.819c-0.005-1.941-0.244-3.886-0.244-3.886zM9.52 15.112v-6.745l6.483 3.384-6.483 3.361z"></path></symbol><symbol id="icon-twitter" viewBox="0 0 24 24"><path d="M8 2H1L9.26086 13.0145L1.44995 21.9999H4.09998L10.4883 14.651L16 22H23L14.3917 10.5223L21.8001 2H19.1501L13.1643 8.88578L8 2ZM17 20L5 4H7L19 20H17Z"></path></symbol><symbol id="icon-instagram" viewBox="0 0 24 24"><path d="M12 2.571c3.073 0 3.437 0.013 4.645 0.067 1.123 0.049 1.729 0.238 2.134 0.395 0.535 0.207 0.921 0.458 1.321 0.858 0.404 0.404 0.651 0.786 0.862 1.321 0.157 0.404 0.346 1.015 0.395 2.134 0.054 1.213 0.067 1.577 0.067 4.645s-0.013 3.437-0.067 4.645c-0.049 1.123-0.238 1.729-0.395 2.134-0.207 0.535-0.458 0.921-0.858 1.321-0.404 0.404-0.786 0.651-1.321 0.862-0.404 0.157-1.015 0.346-2.134 0.395-1.213 0.054-1.577 0.067-4.645 0.067s-3.437-0.013-4.645-0.067c-1.123-0.049-1.729-0.238-2.134-0.395-0.535-0.207-0.921-0.458-1.321-0.858-0.404-0.404-0.651-0.786-0.862-1.321-0.157-0.404-0.346-1.015-0.395-2.134-0.054-1.213-0.067-1.577-0.067-4.645s0.013-3.437 0.067-4.645c0.049-1.123 0.238-1.729 0.395-2.134 0.207-0.535 0.458-0.921 0.858-1.321 0.404-0.404 0.786-0.651 1.321-0.862 0.404-0.157 1.015-0.346 2.134-0.395 1.208-0.054 1.572-0.067 4.645-0.067zM12 0.5c-3.122 0-3.513 0.013-4.739 0.067-1.222 0.054-2.062 0.252-2.79 0.535-0.759 0.296-1.402 0.687-2.039 1.33-0.642 0.638-1.033 1.28-1.33 2.035-0.283 0.732-0.481 1.568-0.535 2.79-0.054 1.231-0.067 1.622-0.067 4.744s0.013 3.513 0.067 4.739c0.054 1.222 0.252 2.062 0.535 2.79 0.296 0.759 0.687 1.402 1.33 2.039 0.638 0.638 1.28 1.033 2.035 1.325 0.732 0.283 1.568 0.481 2.79 0.535 1.226 0.054 1.617 0.067 4.739 0.067s3.513-0.013 4.739-0.067c1.222-0.054 2.062-0.252 2.79-0.535 0.755-0.292 1.397-0.687 2.035-1.325s1.033-1.28 1.325-2.035c0.283-0.732 0.481-1.568 0.535-2.79 0.054-1.226 0.067-1.617 0.067-4.739s-0.013-3.513-0.067-4.739c-0.054-1.222-0.252-2.062-0.535-2.79-0.283-0.764-0.674-1.406-1.316-2.044-0.638-0.638-1.28-1.033-2.035-1.325-0.732-0.283-1.568-0.481-2.79-0.535-1.231-0.058-1.622-0.072-4.744-0.072v0z"></path><path d="M12 6.093c-3.261 0-5.907 2.646-5.907 5.907s2.646 5.907 5.907 5.907 5.907-2.646 5.907-5.907c0-3.261-2.646-5.907-5.907-5.907zM12 15.832c-2.116 0-3.832-1.716-3.832-3.832s1.716-3.832 3.832-3.832c2.116 0 3.832 1.716 3.832 3.832s-1.716 3.832-3.832 3.832z"></path><path d="M19.52 5.859c0 0.762-0.617 1.379-1.379 1.379s-1.379-0.617-1.379-1.379c0-0.762 0.617-1.379 1.379-1.379s1.379 0.617 1.379 1.379z"></path></symbol><symbol id="icon-whatsapp" viewBox="0 0 24 24"><path d="M20.108 3.842c-2.152-2.156-5.013-3.342-8.063-3.342-6.28 0-11.392 5.112-11.392 11.397 0 2.008 0.526 3.971 1.523 5.696l-1.617 5.907 6.042-1.586c1.667 0.907 3.54 1.388 5.445 1.388h0.005c0 0 0 0 0 0 6.28 0 11.397-5.112 11.397-11.397 0-3.046-1.186-5.907-3.338-8.063zM12.049 21.38v0c-1.703 0-3.369-0.458-4.825-1.321l-0.346-0.207-3.585 0.939 0.957-3.495-0.225-0.359c-0.952-1.505-1.451-3.248-1.451-5.040 0-5.224 4.25-9.474 9.479-9.474 2.529 0 4.91 0.988 6.698 2.776 1.788 1.792 2.772 4.169 2.772 6.702-0.005 5.229-4.254 9.479-9.474 9.479zM17.242 14.282c-0.283-0.144-1.685-0.831-1.945-0.925s-0.449-0.144-0.642 0.144c-0.189 0.283-0.737 0.925-0.903 1.119-0.166 0.189-0.332 0.216-0.615 0.072s-1.204-0.445-2.291-1.415c-0.845-0.755-1.42-1.689-1.586-1.972s-0.018-0.44 0.126-0.579c0.13-0.126 0.283-0.332 0.427-0.499s0.189-0.283 0.283-0.476c0.094-0.189 0.049-0.355-0.022-0.499s-0.642-1.545-0.876-2.116c-0.229-0.557-0.467-0.481-0.642-0.49-0.166-0.009-0.355-0.009-0.544-0.009s-0.499 0.072-0.759 0.355c-0.261 0.283-0.997 0.975-0.997 2.376s1.020 2.754 1.163 2.947c0.144 0.189 2.008 3.068 4.865 4.299 0.678 0.292 1.208 0.467 1.622 0.602 0.683 0.216 1.303 0.184 1.792 0.112 0.548-0.081 1.685-0.687 1.923-1.352s0.238-1.235 0.166-1.352c-0.067-0.126-0.256-0.198-0.544-0.341z"></path></symbol><symbol id="icon-video" viewBox="0 0 24 24"><path d="M17.016 10.5l3.984-3.984v10.969l-3.984-3.984v3.516q0 0.422-0.305 0.703t-0.727 0.281h-12q-0.422 0-0.703-0.281t-0.281-0.703v-10.031q0-0.422 0.281-0.703t0.703-0.281h12q0.422 0 0.727 0.281t0.305 0.703v3.516z"></path></symbol><symbol id="icon-phone" viewBox="0 0 24 24"><path d="M20.016 15.375q0.422 0 0.703 0.281t0.281 0.703v3.469q0 1.172-0.984 1.172-6.984 0-12-5.016t-5.016-12q0-0.984 1.172-0.984h3.469q0.422 0 0.703 0.281t0.281 0.703q0 1.828 0.563 3.516 0.188 0.609-0.234 1.031l-1.922 1.688q2.156 4.5 6.891 6.797l1.547-1.969q0.281-0.281 0.703-0.281 0.234 0 0.328 0.047 1.688 0.563 3.516 0.563z"></path></symbol><symbol id="icon-map-pin" viewBox="0 0 24 24"><path d="M12 11.484q1.031 0 1.758-0.727t0.727-1.758-0.727-1.758-1.758-0.727-1.758 0.727-0.727 1.758 0.727 1.758 1.758 0.727zM12 2.016q2.906 0 4.945 2.039t2.039 4.945q0 1.453-0.727 3.328t-1.758 3.516-2.039 3.070-1.711 2.273l-0.75 0.797q-0.281-0.328-0.75-0.867t-1.688-2.156-2.133-3.141-1.664-3.445-0.75-3.375q0-2.906 2.039-4.945t4.945-2.039z"></path></symbol><symbol id="icon-envelope" viewBox="0 0 24 24"><path d="M12 11.016l8.016-5.016h-16.031zM20.016 18v-9.984l-8.016 4.969-8.016-4.969v9.984h16.031zM20.016 3.984q0.797 0 1.383 0.609t0.586 1.406v12q0 0.797-0.586 1.406t-1.383 0.609h-16.031q-0.797 0-1.383-0.609t-0.586-1.406v-12q0-0.797 0.586-1.406t1.383-0.609h16.031z"></path></symbol><symbol id="icon-plus" viewBox="0 0 24 24"><path d="M18.984 12.984h-6v6h-1.969v-6h-6v-1.969h6v-6h1.969v6h6v1.969z"></path></symbol><symbol id="icon-x" viewBox="0 0 24 24"><path d="M18.984 6.422l-5.578 5.578 5.578 5.578-1.406 1.406-5.578-5.578-5.578 5.578-1.406-1.406 5.578-5.578-5.578-5.578 1.406-1.406 5.578 5.578 5.578-5.578z"></path></symbol><symbol id="icon-clock" viewBox="0 0 24 24"><path d="M12.516 6.984v5.25l4.5 2.672-0.75 1.266-5.25-3.188v-6h1.5zM12 20.016q3.281 0 5.648-2.367t2.367-5.648-2.367-5.648-5.648-2.367-5.648 2.367-2.367 5.648 2.367 5.648 5.648 2.367zM12 2.016q4.125 0 7.055 2.93t2.93 7.055-2.93 7.055-7.055 2.93-7.055-2.93-2.93-7.055 2.93-7.055 7.055-2.93z"></path></symbol><symbol id="icon-image" viewBox="0 0 24 24"><path d="M8.484 13.5l-3.469 4.5h13.969l-4.5-6-3.469 4.5zM21 18.984q0 0.797-0.609 1.406t-1.406 0.609h-13.969q-0.797 0-1.406-0.609t-0.609-1.406v-13.969q0-0.797 0.609-1.406t1.406-0.609h13.969q0.797 0 1.406 0.609t0.609 1.406v13.969z"></path></symbol><symbol id="icon-chevron-down" viewBox="0 0 24 24"><path d="M7.406 8.578l4.594 4.594 4.594-4.594 1.406 1.406-6 6-6-6z"></path></symbol><symbol id="icon-chevron-left" viewBox="0 0 24 24"><path d="M15.422 16.594l-1.406 1.406-6-6 6-6 1.406 1.406-4.594 4.594z"></path></symbol><symbol id="icon-chevron-right" viewBox="0 0 24 24"><path d="M8.578 16.594l4.594-4.594-4.594-4.594 1.406-1.406 6 6-6 6z"></path></symbol><symbol id="icon-chevron-up" viewBox="0 0 24 24"><path d="M7.406 15.422l-1.406-1.406 6-6 6 6-1.406 1.406-4.594-4.594z"></path></symbol><symbol id="icon-camera" viewBox="0 0 24 24"><path d="M12 17.016q2.063 0 3.539-1.477t1.477-3.539-1.477-3.539-3.539-1.477-3.539 1.477-1.477 3.539 1.477 3.539 3.539 1.477zM9 2.016h6l1.828 1.969h3.188q0.797 0 1.383 0.609t0.586 1.406v12q0 0.797-0.586 1.406t-1.383 0.609h-16.031q-0.797 0-1.383-0.609t-0.586-1.406v-12q0-0.797 0.586-1.406t1.383-0.609h3.188zM8.813 12q0-1.313 0.938-2.25t2.25-0.938 2.25 0.938 0.938 2.25-0.938 2.25-2.25 0.938-2.25-0.938-0.938-2.25z"></path></symbol><symbol id="icon-cart" viewBox="0 0 24 24"><path d="M17.016 18q0.797 0 1.383 0.609t0.586 1.406-0.586 1.383-1.383 0.586-1.406-0.586-0.609-1.383 0.609-1.406 1.406-0.609zM0.984 2.016h3.281l0.938 1.969h14.813q0.422 0 0.703 0.305t0.281 0.727q0 0.047-0.141 0.469l-3.563 6.469q-0.563 1.031-1.734 1.031h-7.453l-0.891 1.641-0.047 0.141q0 0.234 0.234 0.234h11.578v2.016h-12q-0.797 0-1.383-0.609t-0.586-1.406q0-0.469 0.234-0.938l1.359-2.484-3.609-7.594h-2.016v-1.969zM6.984 18q0.797 0 1.406 0.609t0.609 1.406-0.609 1.383-1.406 0.586-1.383-0.586-0.586-1.383 0.586-1.406 1.383-0.609z"></path></symbol><symbol id="icon-tracking" viewBox="0 0 24 24"><path d="M18 18.516q0.656 0 1.078-0.445t0.422-1.055-0.422-1.055-1.078-0.445-1.078 0.445-0.422 1.055 0.422 1.055 1.078 0.445zM19.5 9.516h-2.484v2.484h4.453zM6 18.516q0.656 0 1.078-0.445t0.422-1.055-0.422-1.055-1.078-0.445-1.078 0.445-0.422 1.055 0.422 1.055 1.078 0.445zM20.016 8.016l3 3.984v5.016h-2.016q0 1.219-0.891 2.109t-2.109 0.891-2.109-0.891-0.891-2.109h-6q0 1.219-0.891 2.109t-2.109 0.891-2.109-0.891-0.891-2.109h-2.016v-11.016q0-0.797 0.609-1.406t1.406-0.609h14.016v4.031h3z"></path></symbol><symbol id="icon-menu" viewBox="0 0 24 24"><path d="M3 6h18v2.016h-18v-2.016zM3 12.984v-1.969h18v1.969h-18zM3 18v-2.016h18v2.016h-18z"></path></symbol><symbol id="icon-account" viewBox="0 0 24 24"><path d="M12 14.016q2.531 0 5.273 1.102t2.742 2.883v2.016h-16.031v-2.016q0-1.781 2.742-2.883t5.273-1.102zM12 12q-1.641 0-2.813-1.172t-1.172-2.813 1.172-2.836 2.813-1.195 2.813 1.195 1.172 2.836-1.172 2.813-2.813 1.172z"></path></symbol><symbol id="icon-thumb-down" viewBox="0 0 24 24"><path d="M2.156 11.109l2.672-6.141q0.609-0.984 1.734-0.984h8.109q0.984 0 1.664 0.68t0.68 1.664v7.828q0 0.844-0.609 1.453l-6.422 6.375-0.422-0.469q-0.563-0.563-0.891-1.219-0.141-0.328-0.094-0.656l0.938-4.641h-5.531q-0.797 0-1.383-0.609t-0.586-1.406v-1.078q0-0.469 0.141-0.797zM21.984 3.984v11.016h-1.969q-0.422 0-0.727-0.281t-0.305-0.703v-9q0-0.422 0.305-0.727t0.727-0.305h1.969z"></path></symbol><symbol id="icon-thumb-up" viewBox="0 0 24 24"><path d="M21.844 12.891l-2.672 6.141q-0.609 0.984-1.734 0.984h-8.109q-0.938 0-1.641-0.703t-0.703-1.641v-7.828q0-0.844 0.609-1.453l6.422-6.375 0.422 0.469q0.563 0.563 0.891 1.219 0.141 0.328 0.094 0.656l-0.938 4.641h5.531q0.797 0 1.383 0.609t0.586 1.406v1.078q0 0.422-0.141 0.797zM2.016 20.016v-11.016h1.969q0.422 0 0.727 0.281t0.305 0.703v9q0 0.422-0.305 0.727t-0.727 0.305h-1.969z"></path></symbol><symbol id="icon-check-square" viewBox="0 0 24 24"><path d="M9.984 17.016l9-9-1.406-1.453-7.594 7.594-3.563-3.563-1.406 1.406zM18.984 3q0.844 0 1.43 0.586t0.586 1.43v13.969q0 0.844-0.586 1.43t-1.43 0.586h-13.969q-0.844 0-1.43-0.586t-0.586-1.43v-13.969q0-0.844 0.586-1.43t1.43-0.586h13.969z"></path></symbol><symbol id="icon-square" viewBox="0 0 24 24"><path d="M18.984 3q0.797 0 1.406 0.609t0.609 1.406v13.969q0 0.797-0.609 1.406t-1.406 0.609h-13.969q-0.797 0-1.406-0.609t-0.609-1.406v-13.969q0-0.797 0.609-1.406t1.406-0.609h13.969zM18.984 5.016h-13.969v13.969h13.969v-13.969z"></path></symbol><symbol id="icon-star" viewBox="0 0 24 24"><path d="M12 17.25l-6.188 3.75 1.641-7.031-5.438-4.734 7.172-0.609 2.813-6.609 2.813 6.609 7.172 0.609-5.438 4.734 1.641 7.031z"></path></symbol><symbol id="icon-star-o" viewBox="0 0 24 24"><path d="M12 15.422l3.75 2.25-0.984-4.266 3.328-2.906-4.406-0.375-1.688-4.031-1.688 4.031-4.406 0.375 3.328 2.906-0.984 4.266zM21.984 9.234l-5.438 4.734 1.641 7.031-6.188-3.75-6.188 3.75 1.641-7.031-5.438-4.734 7.172-0.609 2.813-6.609 2.813 6.609z"></path></symbol><symbol id="icon-trash" viewBox="0 0 24 24"><path d="M18.984 3.984v2.016h-13.969v-2.016h3.469l1.031-0.984h4.969l1.031 0.984h3.469zM6 18.984v-12h12v12q0 0.797-0.609 1.406t-1.406 0.609h-7.969q-0.797 0-1.406-0.609t-0.609-1.406z"></path></symbol><symbol id="icon-favorite" viewBox="0 0 24 24"><path d="M12 21.328l-1.453-1.313q-2.484-2.25-3.609-3.328t-2.508-2.672-1.898-2.883-0.516-2.648q0-2.297 1.57-3.891t3.914-1.594q2.719 0 4.5 2.109 1.781-2.109 4.5-2.109 2.344 0 3.914 1.594t1.57 3.891q0 1.828-1.219 3.797t-2.648 3.422-4.664 4.359z"></path></symbol><symbol id="icon-favorite-o" viewBox="0 0 24 24"><path d="M12.094 18.563q2.25-2.016 3.328-3.047t2.344-2.438 1.758-2.484 0.492-2.109q0-1.5-1.008-2.484t-2.508-0.984q-1.172 0-2.18 0.656t-1.383 1.688h-1.875q-0.375-1.031-1.383-1.688t-2.18-0.656q-1.5 0-2.508 0.984t-1.008 2.484q0 1.031 0.492 2.109t1.758 2.484 2.344 2.438 3.328 3.047l0.094 0.094zM16.5 3q2.344 0 3.914 1.594t1.57 3.891q0 1.359-0.516 2.648t-1.898 2.883-2.508 2.672-3.609 3.328l-1.453 1.313-1.453-1.266q-3.234-2.906-4.664-4.359t-2.648-3.422-1.219-3.797q0-2.297 1.57-3.891t3.914-1.594q2.719 0 4.5 2.109 1.781-2.109 4.5-2.109z"></path></symbol><symbol id="icon-external-link" viewBox="0 0 24 24"><path d="M14.016 3h6.984v6.984h-2.016v-3.563l-9.797 9.797-1.406-1.406 9.797-9.797h-3.563v-2.016zM18.984 18.984v-6.984h2.016v6.984q0 0.797-0.609 1.406t-1.406 0.609h-13.969q-0.844 0-1.43-0.586t-0.586-1.43v-13.969q0-0.844 0.586-1.43t1.43-0.586h6.984v2.016h-6.984v13.969h13.969z"></path></symbol><symbol id="icon-list" viewBox="0 0 24 24"><path d="M6.984 6.984h14.016v2.016h-14.016v-2.016zM6.984 17.016v-2.016h14.016v2.016h-14.016zM6.984 12.984v-1.969h14.016v1.969h-14.016zM3 9v-2.016h2.016v2.016h-2.016zM3 17.016v-2.016h2.016v2.016h-2.016zM3 12.984v-1.969h2.016v1.969h-2.016z"></path></symbol><symbol id="icon-search" viewBox="0 0 24 24"><path d="M9.516 14.016q1.875 0 3.188-1.313t1.313-3.188-1.313-3.188-3.188-1.313-3.188 1.313-1.313 3.188 1.313 3.188 3.188 1.313zM15.516 14.016l4.969 4.969-1.5 1.5-4.969-4.969v-0.797l-0.281-0.281q-1.781 1.547-4.219 1.547-2.719 0-4.617-1.875t-1.898-4.594 1.898-4.617 4.617-1.898 4.594 1.898 1.875 4.617q0 0.984-0.469 2.227t-1.078 1.992l0.281 0.281h0.797z"></path></symbol><symbol id="icon-today" viewBox="0 0 24 24"><path d="M6.984 9.984h5.016v5.016h-5.016v-5.016zM18.984 18.984v-10.969h-13.969v10.969h13.969zM18.984 3q0.797 0 1.406 0.609t0.609 1.406v13.969q0 0.797-0.609 1.406t-1.406 0.609h-13.969q-0.844 0-1.43-0.586t-0.586-1.43v-13.969q0-0.797 0.586-1.406t1.43-0.609h0.984v-2.016h2.016v2.016h7.969v-2.016h2.016v2.016h0.984z"></path></symbol><symbol id="icon-filter" viewBox="0 0 24 24"><path d="M4.266 5.672q-0.281-0.328-0.281-0.656 0-0.422 0.305-0.727t0.727-0.305h13.969q0.422 0 0.727 0.305t0.305 0.727q0.047 0.281-0.234 0.609l-5.766 7.359v6q0 0.422-0.281 0.727t-0.703 0.305h-2.016q-0.422 0-0.727-0.305t-0.305-0.727v-6q-5.625-7.172-5.719-7.313z"></path></symbol><symbol id="icon-grid" viewBox="0 0 24 24"><path d="M18.984 18.984v-3.984h-3.984v3.984h3.984zM12.984 12.984h8.016v8.016h-8.016v-8.016zM18.984 9v-3.984h-3.984v3.984h3.984zM12.984 3h8.016v8.016h-8.016v-8.016zM9 18.984v-3.984h-3.984v3.984h3.984zM3 12.984h8.016v8.016h-8.016v-8.016zM9 9v-3.984h-3.984v3.984h3.984zM3 3h8.016v8.016h-8.016v-8.016z"></path></symbol><symbol id="icon-camera-off" viewBox="0 0 24 24"><path d="M10.922 8.109l-3.422-3.469 1.5-1.641h6l1.828 2.016h3.188q0.797 0 1.383 0.586t0.586 1.383v12.188l-5.109-5.109q0.141-0.516 0.141-1.078 0-1.359-0.68-2.508t-1.828-1.805-2.508-0.656q-0.516 0-1.078 0.094zM20.484 23.297l-2.297-2.297h-14.203q-0.797 0-1.383-0.586t-0.586-1.43v-12q0-0.422 0.188-0.82t0.469-0.633l-1.969-2.016 1.406-1.406 19.781 19.781zM14.484 17.297l-1.5-1.5q-0.234 0.094-0.469 0.141t-0.516 0.047q-0.844 0-1.523-0.398t-1.078-1.078-0.398-1.523q0-0.234 0.047-0.492t0.141-0.492l-1.5-1.5q-0.703 1.172-0.703 2.484 0 1.406 0.68 2.531t1.828 1.805 2.508 0.68q0.703 0 1.313-0.188t1.172-0.516z"></path></symbol><symbol id="icon-facebook" viewBox="0 0 24 24"><path d="M23.488 12q0-2.373-0.89-4.45t-2.481-3.667-3.667-2.481-4.45-0.89-4.45 0.89-3.667 2.481-2.481 3.667-0.89 4.45q0 2.103 0.674 3.964t1.942 3.371 2.939 2.535 3.614 1.402v-7.82h-2.265v-3.452h2.265v-2.859q0-1.133 0.566-2.049t1.456-1.456 2.023-0.539h2.859v3.452h-2.265q-0.485 0-0.836 0.351t-0.351 0.782v2.319h3.452v3.452h-3.452v7.982q2.211-0.216 4.099-1.187t3.29-2.508 2.184-3.506 0.782-4.234z"></path></symbol></defs></svg>
+		<!-- Inicio bloco top -->
+        <!-- Google Tag Manager (noscript) -->
+        <noscript><iframe src='https://www.googletagmanager.com/ns.html?id=GTM-TSLKVF7S'
+        height='0' width='0' style='display:none;visibility:hidden'></iframe></noscript>
+        <!-- End Google Tag Manager (noscript) -->
+    <!-- Fim bloco top -->
+		
+		<header
+	class="
+		header
+		
+		header--fixed
+		
+		
+	"
+>
+	<div
+		class="
+			header__centralizado
+			
+		"
+	>
+
+				<a
+			href="//www.ecoflow-br.com.br/kits-ecoflow-placa-solar/ecoflow-delta-pro-painel-220w?parceiro=1&gad_source=4&gad_campaignid=21698542727&gbraid=0AAAAA-NHHTK89YJfjz3aa7Skjh7PF6S3y&gclid=CjwKCAiAlfvIBhA6EiwAcErpyT2LxTaIGD7C39iThGNE5cn1yn6VpSE99cwDKjKCLFm1jJ4XG_i_ZBoCox8QAvD_BwE#conteudo-principal"
+			title="Pular navega&ccedil;&atilde;o"
+			accesskey="s"
+			class="visuallyhidden focusable skip-link"
+			tabindex="1"
+		>
+			Pular Navega&ccedil;&atilde;o (s)
+		</a>
+
+					<div
+				class="
+					header__line-1
+					header__line-1--model-1
+					
+				"
+			>
+				<div class="header__line-1__centralizado centralizado">
+											<nav class="top-menu" aria-label="Menu de topo">
+	<ul class="top-menu__list">
+									<li class="top-menu__item">
+										<a
+						class="top-menu__link"
+						href="/empresa"
+						title="Sobre"
+						target="_self"
+											>
+						Sobre
+					</a>
+				</li>
+												<li class="top-menu__item">
+										<a
+						class="top-menu__link"
+						href="/noticias"
+						title="BLOG"
+						target="_self"
+											>
+						BLOG
+					</a>
+				</li>
+																					</ul>
+</nav>					
+											<div class="header__contacts">
+															
+				
+<aside class="contact-info  contact-info--header">
+	<h4 class="visuallyhidden">
+		Contato
+	</h4>
+	
+							
+									
+					<a href="tel:1931134300" class="contact-info__item">
+				<svg class="icon icon-phone contact-info__icon"><use xlink:href="#icon-phone"></use></svg>
+				<span class="contact-info__text">(19)  3113-4300</span>
+			</a>
+		
+				
+			
+
+											<a
+					href="https://api.whatsapp.com/send?phone=551931134300"
+					class="contact-info__item"
+					target="_blank"
+					rel="noopener noreferrer external"
+				>
+							<svg class="icon icon-whatsapp contact-info__icon"><use xlink:href="#icon-whatsapp"></use></svg>
+				<span class="contact-info__text">1931134300</span>
+							</a>
+						
+	</aside>							
+															
+				
+
+													</div>
+									</div>
+			</div>
+		
+		<div
+			class="
+				header__line-2
+				header__line-2--model-1
+				header__line-2--transparent
+			"
+		>
+			<div class="header__line-2__centralizado centralizado">
+				<a
+					class="header__logo"
+					href="/"
+					title="AVlight Brasil"
+					accesskey="h"
+				>
+																
+					<strong class="header__logo__level">
+																					<img
+									src="https://images.tcdn.com.br/files/1323714/themes/37/img/settings/logo.png?157099c09b67d6845b1af06d216981b7"
+																		class="header__logo__image hidden-xs hidden-sm"
+									alt="AVlight Brasil"
+									title="AVlight Brasil"
+								>
+																						<img
+									src="https://images.tcdn.com.br/files/1323714/themes/37/img/settings/logooo.png?157099c09b67d6845b1af06d216981b7"
+																			srcset="https://images.tcdn.com.br/files/1323714/themes/37/img/settings/logooo.png?157099c09b67d6845b1af06d216981b7 1x, https://images.tcdn.com.br/files/1323714/themes/37/img/settings/logooo.png?157099c09b67d6845b1af06d216981b7 2x"
+																		class="header__logo__image hidden-md hidden-lg hidden-xl"
+									alt="AVlight Brasil"
+									title="AVlight Brasil"
+								>
+																		</strong>
+				</a>
+
+				<div class="header__search__wrapper ">
+					<nav class="search-form__container" aria-label="Formul&aacute;rio de Busca">
+	<button
+		class="dropdown__toggle search-form__toggle"
+		aria-controls="search-form"
+		aria-label="Clique para abrir a busca"
+		data-expanded="false"
+	>
+		<svg class="icon icon-search dropdown__toggle__icon search-form__toggle__icon"><use xlink:href="#icon-search"></use></svg>
+	</button>
+
+	<div class="dropdown__backdrop search-form__backdrop"></div>
+	
+	<form
+		id="search-form"
+		class="dropdown search-form"
+		action="/loja/busca.php?loja=1323714"
+		data-search="suggestion"
+	>
+		<input type="hidden" name="loja" value="1323714">
+	
+		<div class="search-form__wrapper">
+			<label for="search_input" class="visuallyhidden">Termo de Busca</label>
+
+			<input
+				class="search-form__input"
+				id="search_input"
+				type="search"
+				aria-label="Termo de Busca"
+				placeholder="Busca"
+				name="palavra_busca"
+				data-input="suggestion"
+				data-focus-button="#search-form-button"
+			>
+			
+			<button 
+				class="search-form__button"
+				id="search-form-button"
+				aria-label="Buscar"
+			>
+				<svg class="icon icon-search search-form__button__icon"><use xlink:href="#icon-search"></use></svg>
+			</button>
+		</div>
+	</form>
+</nav>				</div>
+
+				
+				<div class="header__account__wrapper">
+					<div class="user-account">
+	<button
+		class="dropdown__toggle user-account__toggle"
+		aria-controls="user-account"
+		data-expanded="false"
+	>
+		<svg class="icon icon-account dropdown__toggle__icon"><use xlink:href="#icon-account"></use></svg>
+		<span class="dropdown__toggle__text">Minha Conta</span>
+	</button>
+
+	<div class="dropdown__backdrop user-account__backdrop"></div>
+
+	<nav
+		id="user-account"
+		class="dropdown"
+		aria-label="Minha Conta"
+	>
+		<div class="dropdown__content align-center">
+			<p class="dropdown__title user-account__title">
+				Seja bem-vindo!
+			</p>
+
+			<div class="dropdown__text">
+				<span class="tray-hide" data-logged-user="true">
+					<div class="user-account__welcome-message">
+						<span class="user-account__name" data-customer="name">
+						</span>
+					</div>
+				</span>
+				
+				<span class="tray-hide" data-logged-user="false">
+					<div class="user-account__welcome-message">
+						Fa&ccedil;a Login ou Cadastre-se
+					</div>
+				</span>
+			</div>
+
+			<div
+				class="tray-hide"
+				data-logged-user="true"
+			>
+				<ul	class="user-account__list">
+					<li
+						class="user-account__item tray-hide"
+						data-logged-user="true"
+					>
+						<a href="/central-do-cliente" class="user-account__link">
+							Minha Conta
+						</a>
+					</li>
+
+					<li
+						class="user-account__item tray-hide"
+						data-logged-user="true"
+					>
+						<a href="/loja/central_anteriores.php?loja=1323714" class="user-account__link">
+							Meus Pedidos
+						</a>
+					</li>
+
+					<li class="user-account__item">
+						<a href="/loja/redirect_cart_service.php?loja=1323714" class="user-account__link">
+							Meu Carrinho
+						</a>
+					</li>
+				</ul>				
+			</div>
+		</div>
+		
+		<div
+			class="user-account__footer dropdown__footer align-center tray-hide"
+			data-logged-user="false"
+		>
+			<a href="/cadastro" class="user-account__bt bt bt--secondary">
+				Cadastre-se
+			</a>
+			<a href="/my-account/login" class="user-account__bt bt">
+				Login
+			</a>
+		</div>
+
+		<div
+			class="user-account__footer dropdown__footer align-center tray-hide"
+			data-logged-user="true"
+		>
+			<a href="/loja/logout.php?loja=1323714" class="user-account__bt bt bt--secondary">
+				Sair
+			</a>
+		</div>
+	</nav>
+</div>				</div>
+
+				<div class="header__cart__wrapper">
+					<div class="cart">
+	<button 
+		class="dropdown__toggle cart__toggle"
+		aria-label="Meu Carrinho"
+		aria-controls="cart"
+		data-expanded="false"
+	>
+		<svg class="icon icon-cart dropdown__toggle__icon"><use xlink:href="#icon-cart"></use></svg>
+		
+		<span class="dropdown__toggle__text cart__icon-qtd js-qtd-cart" data-cart="amount"></span>
+	</button>
+
+	<div class="dropdown__backdrop cart__backdrop"></div>
+	
+	<section
+		id="cart"
+		class="dropdown cart__dropdown"
+		aria-label="Carrinho"
+	>
+		<div class="cart__vue js-vue-cart">
+			<div class="dropdown__content">
+				<template v-if="!products.length">
+					<div class="cart__empty">
+						<p>
+							Seu carrinho est&aacute; vazio.
+						</p>
+					</div>
+				</template>
+
+				<template v-else-if="true === loading">
+					<div class="cart__empty">
+						<img
+							src="https://images.tcdn.com.br/files/1323714/themes/37/img/loading.gif?157099c09b67d6845b1af06d216981b7"
+							width="24"
+							alt="Carregando informa&ccedil;&otilde;es"
+							title="Carregando informa&ccedil;&otilde;es"
+						>
+					</div>
+				</template>
+
+				<template v-else>
+					<div
+						id="cart_products"
+						role="region"
+						aria-live="assertive"
+						aria-relevant="additions removals"
+						class="cart__products"
+					>
+						<div class="cart__product" v-for="product in products">
+							<div class="cart__product__image-container">
+																									
+								<a
+									v-bind:href="product.productDetails.url.https"
+									class="cart__product__link"
+								>
+									<template v-if="Object.keys(product.productImage).length > 0">
+										<img
+											class="cart__product__image"
+											v-bind:src="product.productImage.thumbs[90].https"
+											v-bind:title="product.productDetails.name"
+											v-bind:alt="product.productDetails.name"
+										>							
+									</template>
+
+									<template v-else>
+										<svg class="icon cart__product__no-photo icon-camera-off"><use xlink:href="#icon-camera-off"></use></svg>
+									</template>
+								</a>
+							</div>
+							
+							<div class="cart__product__details">
+								<a
+									v-bind:href="product.productDetails.url.https"
+									class="cart__product__name"
+									v-text="product.productDetails.name"
+								></a>
+
+								<span
+									class="cart__product__qtd"
+									v-text="product.quantity"
+								></span>
+								
+								<template v-if="product.productVariant">
+									<ul class="cart__product__list">
+										<template v-for="variant in product.productVariant.Sku">
+											<li
+												class="cart__product__item"
+												v-text="variant.type + ': ' + variant.value"
+											></li>
+										</template>
+									</ul>
+								</template>
+
+								<span
+									class="cart__product__price"
+									v-text="'R$ ' + (product.cartPrice).toLocaleString('pt-BR', {minimumFractionDigits: 2})"
+								></span>
+
+								<button
+									class="cart__remove"
+									v-on:click="deleteProduct(product.cart.product_id,product.cart.variant_id,product.productDetails.name,product.cart.additional_information)"
+									aria-label="Remover"
+								>
+									<svg class="icon icon-x cart__remove__icon"><use xlink:href="#icon-x"></use></svg>
+								</button>
+							</div>
+						</div>
+					</div>
+				</template>
+			</div>
+
+			<footer v-if="products.length" class="dropdown__footer cart__footer">
+				<div class="cart__options">
+					<button
+						class="cart__remove-all"
+						v-on:click="deleteAll()"
+						aria-controls="cart_products"
+					>
+						<svg class="icon icon-x cart__remove-all__icon">
+							<use xlink:href="#icon-x"></use>
+						</svg>
+						<span class="cart__remove-all__text">Remover tudo</span>
+					</button>
+				</div>
+
+				<span class="cart__total-price">
+					Total:
+					<span
+						class="cart__total-price__value"
+						v-text="'R$ ' + (totalPrice).toLocaleString('pt-BR', {minimumFractionDigits: 2})"
+					></span>
+				</span>
+
+				<a
+					href="/loja/redirect_cart_service.php?loja=1323714"
+					class="cart__bt bt bt--forward"
+				>
+					Avan&ccedil;ar
+				</a>
+			</footer>
+			<div v-else class="dropdown__footer align-center">
+				<p>Adicione produtos ao carrinho e eles aparecer&atilde;o aqui.</p>
+			</div>
+		</div>
+	</section>
+</div>				</div>
+
+				<div class="header__menu-toggle__wrapper">
+					<button
+						class="dropdown__toggle main-menu__toggle"
+						aria-controls="main_menu"
+						data-expanded="false"
+					>
+						<svg class="icon icon-menu dropdown__toggle__icon"><use xlink:href="#icon-menu"></use></svg>
+					</button>
+					<div class="dropdown__backdrop main-menu__backdrop"></div>
+				</div>
+			</div>		
+		</div>
+
+		<div
+			class="
+				header__line-3
+				header__line-3--transparent
+			"
+		>
+			<div class="centralizado">
+				<nav
+	class="main-menu"
+	aria-label="Menu Principal"
+	id="main_menu"
+>
+		
+				
+	<ul
+		class="
+			main-menu__level-1
+			
+			main-menu__level-1--spaced
+		"
+		role="menubar"
+	>
+									<li
+					class="
+						main-menu__level-1__item
+											"
+					role="menuitem"
+									>
+					<a
+						class="main-menu__level-1__link"
+						href="https://www.ecoflow-br.com.br/ecoflow-river"
+					>
+						
+						<span class="main-menu__level-1__text">
+							Linha River
+							
+													</span>
+					</a>
+					
+														</li>
+												<li
+					class="
+						main-menu__level-1__item
+											"
+					role="menuitem"
+									>
+					<a
+						class="main-menu__level-1__link"
+						href="https://www.ecoflow-br.com.br/ecoflow-delta"
+					>
+						
+						<span class="main-menu__level-1__text">
+							Linha Delta
+							
+													</span>
+					</a>
+					
+														</li>
+												<li
+					class="
+						main-menu__level-1__item
+											"
+					role="menuitem"
+									>
+					<a
+						class="main-menu__level-1__link"
+						href="https://www.ecoflow-br.com.br/baterias-extra-para-ecoflow"
+					>
+						
+						<span class="main-menu__level-1__text">
+							Baterias Extra Delta
+							
+													</span>
+					</a>
+					
+														</li>
+												<li
+					class="
+						main-menu__level-1__item
+											"
+					role="menuitem"
+									>
+					<a
+						class="main-menu__level-1__link"
+						href="https://www.ecoflow-br.com.br/paineis-solares-portatil"
+					>
+						
+						<span class="main-menu__level-1__text">
+							Painéis Solares
+							
+													</span>
+					</a>
+					
+														</li>
+												<li
+					class="
+						main-menu__level-1__item
+											"
+					role="menuitem"
+									>
+					<a
+						class="main-menu__level-1__link"
+						href="https://www.ecoflow-br.com.br/kit-ecoflow-e-painel-solar"
+					>
+						
+						<span class="main-menu__level-1__text">
+							KITs e Combos
+							
+													</span>
+					</a>
+					
+														</li>
+												<li
+					class="
+						main-menu__level-1__item
+											"
+					role="menuitem"
+									>
+					<a
+						class="main-menu__level-1__link"
+						href="https://www.ecoflow-br.com.br/acessorios-ecoflow"
+					>
+						
+						<span class="main-menu__level-1__text">
+							Acessórios
+							
+													</span>
+					</a>
+					
+														</li>
+					
+			</ul>
+</nav>			</div>
+		</div>
+
+	</div>
+</header>
+							
+				
+											
+													
+											
+							
+		<div
+			class="
+				body-wrapper
+				body-wrapper--padded
+				
+			"
+			id="corpo"
+		>
+			<main id="conteudo-principal" class="main">
+				
+				<div class="centralizado main__centralizado">
+					
+					
+
+
+
+<div class="clearfix">
+	<div class="hidden-xs hidden-sm">
+		
+<div
+	class="breadcrumb"
+	itemscope
+	itemtype="http://schema.org/BreadcrumbList"
+>
+	<span class="breadcrumb__text">
+		Voc&ecirc; est&aacute; em:
+	</span>
+	<span
+		class="breadcrumb__item"
+		itemprop="itemListElement"
+		itemscope
+		itemtype="http://schema.org/ListItem"
+	>
+		<a
+			href="/"
+			itemprop="item"
+			typeof="WebPage"
+			class="breadcrumb__link"
+		>
+			<span itemprop="name" class="breadcrumb__label">Home</span>
+		</a>
+
+		<meta itemprop="position" content="1">
+	</span>
+	
+	<svg class="icon icon-chevron-right breadcrumb__separator"><use xlink:href="#icon-chevron-right"></use></svg>
+
+		
+												<span
+				class="breadcrumb__item"
+				itemprop="itemListElement"
+				itemscope itemtype="http://schema.org/ListItem"
+			>
+				<a
+					href="/kit-ecoflow-e-painel-solar"
+					title="KITs e Combos"
+					itemprop="item"
+					typeof="WebPage"
+					class="breadcrumb__link"
+				>
+					<span itemprop="name" class="breadcrumb__label">KITs e Combos</span>
+				</a>
+
+				<meta itemprop="position" content="2">
+			</span>
+			
+			<svg class="icon icon-chevron-right breadcrumb__separator"><use xlink:href="#icon-chevron-right"></use></svg>
+
+																
+	<span
+		class="breadcrumb__item"
+		itemprop="itemListElement"
+		itemscope itemtype="http://schema.org/ListItem"
+	>
+		<a
+			href="//www.ecoflow-br.com.br/kits-ecoflow-placa-solar/ecoflow-delta-pro-painel-220w?parceiro=1&gad_source=4&gad_campaignid=21698542727&gbraid=0AAAAA-NHHTK89YJfjz3aa7Skjh7PF6S3y&gclid=CjwKCAiAlfvIBhA6EiwAcErpyT2LxTaIGD7C39iThGNE5cn1yn6VpSE99cwDKjKCLFm1jJ4XG_i_ZBoCox8QAvD_BwE"
+			itemprop="item"
+			typeof="WebPage"
+			class="breadcrumb__current"
+		>
+			<span itemprop="name" class="breadcrumb__label">
+				KIT - Ecoflow DELTA PRO + Painel 220W
+				
+				
+				
+				
+				
+
+																																																																															</span>
+		</a>
+
+		<meta itemprop="position" content="3">
+	</span>
+</div>	</div>
+</div>
+
+<!-- CHAT GPT Banner personalizado entre breadcrumb e produto -->
+<div class="banner-produto" style="text-align: center; margin: 20px 0;">
+    <a href="https://api.whatsapp.com/send?phone=551931134300" target="_blank">
+        <!-- Banner desktop -->
+        <img class="hidden-xs hidden-sm" src="https://images.tcdn.com.br/img/img_prod/1323714/1746657464_banner-ecoflow-brinde.jpeg" alt="Ganhe Brinde EcoFlow" style="width: 100%; max-width: 1200px; display: block; margin: 0 auto;">
+        
+        <!-- Banner mobile -->
+        <img class="hidden-md hidden-lg hidden-xl" src="https://images.tcdn.com.br/img/img_prod/1323714/1746664678_banner-ecoflow-brinde-mobile.jpeg" alt="Ganhe Brinde EcoFlow Mobile" style="width: 100%; max-width: 100%; display: block; margin: 0 auto;">
+    </a>
+</div>
+<!-- CHAT GPT fim da customização -->
+<div
+	id="product-container"
+	class="product-details 
+	"
+>
+	<div class="product-details__flex">
+		<span id="span_erro_carrinho"></span>
+
+		<div id="loading-product-container">
+			<img src='https://images.tcdn.com.br/commerce/assets/store/img//big-loading.svg' alt="Carregando" />
+		</div>
+
+		<div class="product-details__left">
+							<script>
+	var firstImageProduct = "https:\/\/images.tcdn.com.br\/img\/img_prod\/1323714\/ecoflow_delta_pro_painel_220w_75_1_8c47cb1c56726484f90f14a33a1228de.jpg";
+
+	var link = document.createElement('link');
+	link.rel = 'preload';
+	link.href = firstImageProduct;
+	link.as = 'image';
+	document.head.appendChild(link);
+</script>
+
+<div class="theme-gallery">
+			<div class="theme-gallery__controls">
+							<button
+					class="theme-gallery__control is-active"
+					data-target="images_wrapper"
+					aria-hidden="true"
+				>
+					<svg class="theme-gallery__icon icon icon-image"><use xlink:href="#icon-image"></use></svg>
+					Fotos
+				</button>
+			
+					</div>
+		<div class="theme-gallery__media">
+							<div
+					class="theme-gallery__images is-active"
+					id="images_wrapper"
+				>
+					<div class="theme-gallery__big-images">
+													<a
+								href="javascript:void(0);"
+								class="theme-gallery__image-link"
+								data-zoom-image="https://images.tcdn.com.br/img/img_prod/1323714/ecoflow_delta_pro_painel_220w_75_1_8c47cb1c56726484f90f14a33a1228de.jpg"
+								data-index="0"
+							>
+								<img
+									src="https://images.tcdn.com.br/img/img_prod/1323714/ecoflow_delta_pro_painel_220w_75_1_8c47cb1c56726484f90f14a33a1228de.jpg"
+									class="theme-gallery__image"
+									alt="KIT - Ecoflow DELTA PRO + Painel 220W - Foto 0"
+									id="img_0"
+									width="486"
+									height="486"
+								>
+							</a>
+													<a
+								href="javascript:void(0);"
+								class="theme-gallery__image-link"
+								data-zoom-image="https://images.tcdn.com.br/img/img_prod/1323714/ecoflow_delta_pro_painel_220w_75_2_5a06e871f650a1a9c729d06ad79ac162.jpg"
+								data-index="1"
+							>
+								<img
+									src="https://images.tcdn.com.br/img/img_prod/1323714/ecoflow_delta_pro_painel_220w_75_2_5a06e871f650a1a9c729d06ad79ac162.jpg"
+									class="theme-gallery__image"
+									alt="KIT - Ecoflow DELTA PRO + Painel 220W - Foto 1"
+									id="img_1"
+									width="486"
+									height="486"
+								>
+							</a>
+													<a
+								href="javascript:void(0);"
+								class="theme-gallery__image-link"
+								data-zoom-image="https://images.tcdn.com.br/img/img_prod/1323714/ecoflow_delta_pro_painel_220w_75_3_5271d6366d5cd8746a70341cba79c115.jpg"
+								data-index="2"
+							>
+								<img
+									src="https://images.tcdn.com.br/img/img_prod/1323714/ecoflow_delta_pro_painel_220w_75_3_5271d6366d5cd8746a70341cba79c115.jpg"
+									class="theme-gallery__image"
+									alt="KIT - Ecoflow DELTA PRO + Painel 220W - Foto 2"
+									id="img_2"
+									width="486"
+									height="486"
+								>
+							</a>
+													<a
+								href="javascript:void(0);"
+								class="theme-gallery__image-link"
+								data-zoom-image="https://images.tcdn.com.br/img/img_prod/1323714/ecoflow_delta_pro_painel_220w_75_4_2986a04f087cf4a6ff36a942a5840d40.jpg"
+								data-index="3"
+							>
+								<img
+									src="https://images.tcdn.com.br/img/img_prod/1323714/ecoflow_delta_pro_painel_220w_75_4_2986a04f087cf4a6ff36a942a5840d40.jpg"
+									class="theme-gallery__image"
+									alt="KIT - Ecoflow DELTA PRO + Painel 220W - Foto 3"
+									id="img_3"
+									width="486"
+									height="486"
+								>
+							</a>
+													<a
+								href="javascript:void(0);"
+								class="theme-gallery__image-link"
+								data-zoom-image="https://images.tcdn.com.br/img/img_prod/1323714/ecoflow_delta_pro_painel_220w_75_5_4e8a808c1f46f0ec1f65384767f36c4a.jpg"
+								data-index="4"
+							>
+								<img
+									src="https://images.tcdn.com.br/img/img_prod/1323714/ecoflow_delta_pro_painel_220w_75_5_4e8a808c1f46f0ec1f65384767f36c4a.jpg"
+									class="theme-gallery__image"
+									alt="KIT - Ecoflow DELTA PRO + Painel 220W - Foto 4"
+									id="img_4"
+									width="486"
+									height="486"
+								>
+							</a>
+												
+					</div>
+
+											<div class="theme-gallery__thumbnails">
+															<button
+									type="button"
+									class="theme-gallery__thumbnail-container"
+								>
+									<img
+										src="https://images.tcdn.com.br/img/img_prod/1323714/90_ecoflow_delta_pro_painel_220w_75_1_8c47cb1c56726484f90f14a33a1228de.jpg"
+										class="theme-gallery__thumbnail"
+										alt="KIT - Ecoflow DELTA PRO + Painel 220W - Foto 0"
+										id="thumb_0"
+									>
+								</button>
+															<button
+									type="button"
+									class="theme-gallery__thumbnail-container"
+								>
+									<img
+										src="https://images.tcdn.com.br/img/img_prod/1323714/90_ecoflow_delta_pro_painel_220w_75_2_5a06e871f650a1a9c729d06ad79ac162.jpg"
+										class="theme-gallery__thumbnail"
+										alt="KIT - Ecoflow DELTA PRO + Painel 220W - Foto 1"
+										id="thumb_1"
+									>
+								</button>
+															<button
+									type="button"
+									class="theme-gallery__thumbnail-container"
+								>
+									<img
+										src="https://images.tcdn.com.br/img/img_prod/1323714/90_ecoflow_delta_pro_painel_220w_75_3_5271d6366d5cd8746a70341cba79c115.jpg"
+										class="theme-gallery__thumbnail"
+										alt="KIT - Ecoflow DELTA PRO + Painel 220W - Foto 2"
+										id="thumb_2"
+									>
+								</button>
+															<button
+									type="button"
+									class="theme-gallery__thumbnail-container"
+								>
+									<img
+										src="https://images.tcdn.com.br/img/img_prod/1323714/90_ecoflow_delta_pro_painel_220w_75_4_2986a04f087cf4a6ff36a942a5840d40.jpg"
+										class="theme-gallery__thumbnail"
+										alt="KIT - Ecoflow DELTA PRO + Painel 220W - Foto 3"
+										id="thumb_3"
+									>
+								</button>
+															<button
+									type="button"
+									class="theme-gallery__thumbnail-container"
+								>
+									<img
+										src="https://images.tcdn.com.br/img/img_prod/1323714/90_ecoflow_delta_pro_painel_220w_75_5_4e8a808c1f46f0ec1f65384767f36c4a.jpg"
+										class="theme-gallery__thumbnail"
+										alt="KIT - Ecoflow DELTA PRO + Painel 220W - Foto 4"
+										id="thumb_4"
+									>
+								</button>
+											
+						</div>
+						
+						<div class="theme-gallery__arrows">
+						</div>
+									</div>
+			
+					</div>
+					
+</div>						
+										<div class="product-details__social align-center">
+					
+				</div>
+					
+		</div>
+
+		<div class="product-details__right">
+			
+			<h1 class="product-details__name">
+				KIT - Ecoflow DELTA PRO + Painel 220W
+			</h1>
+
+			<div class="product-details__labels-container">
+					<div class="product__labels product__labels--details">
+		
+		
+		
+			</div>   
+
+									
+
+
+	<a class="product-details__whatsapp"
+		href="https://api.whatsapp.com/send?phone=551931134300&text=Ol%C3%A1%2C+gostaria+de+saber+mais+informa%C3%A7%C3%B5es+sobre+este+produto: *KIT%20-%20Ecoflow%20DELTA%20PRO%20%2B%20Painel%20220W*. Aqui esta o link: https://www.ecoflow-br.com.br/kits-ecoflow-placa-solar/ecoflow-delta-pro-painel-220w"
+		target="_blank"
+		rel="noopener noreferrer external"
+		aria-label="Chamar no Whatsapp: 1931134300"
+	>
+		<svg class="product-details__whatsapp__icon icon icon-whatsapp"><use xlink:href="#icon-whatsapp"></use></svg>
+		Tire suas d&uacute;vidas
+	</a>
+							</div>
+
+						
+						
+									
+						<div class="product-details__icons">
+				        
+			</div>
+
+			        <span class='produto-bonus bonus_produto'></span>
+
+			<form
+				id="form_comprar"
+				method="post"
+				data-app="product.buy-form"
+				action="/loja/cartService.php?loja=1323714&acao=incluir&IdProd=75"
+				class="product-details__form"
+			>
+
+											
+	
+	<span class="product__label product__label--sale product__label--details">
+					-11%
+			<span aria-hidden="true">Off</span>
+			<span class="visuallyhidden">de desconto</span>
+			</span>
+
+
+<div data-url-pricebox="/mvc/store/product/variant_price/?loja=1323714" id="product-priceBox">
+
+    <div data-app="product.price-box" class="produto-preco bg-tone-5 border-tone-5">
+        <input type="hidden" id="variacao" value="0" /><input type="hidden" id="preco_atual" value="17999" />
+
+        <div id="coupon-badge" data-product-id="75"></div>
+
+        
+
+        
+<div id="preco" align="left"><br />
+    <div id='produto_preco'>
+        <div class="precode" id="precoDe">
+    De
+    <abbr class="currency" title="BRL"> R$ </abbr>
+    20.259,00
+</div>
+
+<span class="color-tone-2 txt-por">Por:</span>
+<br />
+
+<span class='PrecoPrincipal color-tone-2'>
+    <abbr class="currency" title="BRL"> R$ </abbr> 
+            <span data-app="product.price" id="variacaoPreco" data-tray-tst="price_product">17.999,00</span>
+        <input type="hidden" value="17999.00" id="preco_atual" />
+    </span>
+
+<br />
+
+        
+        
+        <h5 id="economize" class="produto-economize">
+<span> Economize</span>&nbsp;
+<abbr class="currency" title="BRL"> R$  </abbr>
+2.260,00 </h5>
+        
+        <span id='info_preco'>
+    
+</span>
+        
+        <div id='detalhes_formas'>
+            
+        </div>
+    </div>
+    <div id='produto_nao_disp'>
+        
+        <input type="hidden" name="verifica_variacao" id="verifica_variacao" value="" />
+        <input type="hidden" name="verifica_clientes_aguardando" id="verifica_clientes_aguardando" value="1" />
+        <input type="hidden" name="verifica_estoque_venda" id="verifica_estoque_venda" value="" />
+        <input type="hidden" name="verifica_variacao_dupla_valor" id="verifica_variacao_dupla_valor" value="0" />
+        <input type="hidden" name="layout_variacao" id="layout_variacao" value="2" />
+        <input type="hidden" name="define_radio_select" id="define_radio_select" value="" />
+        <input type="hidden" name="variant_selected" id="variant_selected" value="0" />
+    </div>
+</div>
+
+        
+        <div id="info" class="produto-formas-pagamento" align="left">
+	<a href="https://www.ecoflow-br.com.br/kits-ecoflow-placa-solar/ecoflow-delta-pro-painel-220w#formaPagto" rel="nofollow" id="showPaymentMethods" class="color" data-cache="cache">+ Ver todas as formas de pagamentos</a>
+</div>
+
+    </div>
+</div>
+				
+				
+				
+
+				
+    <div class="tray-kit">
+        <div class="tray-kit-title">
+            <i></i>
+            <h3>Produtos do kit</h3>
+        </div>
+
+        <ul class="tray-kit-list" data-main-product-price="20259.00" data-calculated-price="17999" data-minimum-price-raw="">
+                    
+                                        
+            
+            <li class="tray-kit-item" data-price="16046.90" data-tray-tst="kit.item" data-has-variant >
+
+                <input data-id="price-itens-kit" type="hidden" name="price_itens_kit[]" value="16046.90"/>
+
+                <div>
+                    <div class="tray-kit-image" data-image-full="https://images.tcdn.com.br/img/img_prod/1323714/estacao_de_energia_portatil_ecoflow_delta_pro_3600wh_13_1_5a06e871f650a1a9c729d06ad79ac162.jpg" data-image="https://images.tcdn.com.br/img/img_prod/1323714/180_estacao_de_energia_portatil_ecoflow_delta_pro_3600wh_13_1_5a06e871f650a1a9c729d06ad79ac162.jpg" data-tray-tst="kit.image">
+                                                    <img src="https://images.tcdn.com.br/img/img_prod/1323714/180_estacao_de_energia_portatil_ecoflow_delta_pro_3600wh_13_1_5a06e871f650a1a9c729d06ad79ac162.jpg" border="0" max-width="50" max-height="50"/>
+                                            </div>
+
+                    <div class="tray-kit-info" data-tray-tst="kit.info">
+                        <h3 class="tray-kit-name" data-tray-tst="kit.name">
+                            <a href="https://www.ecoflow-br.com.br/estacao-de-energia-portatil-ecoflow-delta-pro-3600wh" target="_blank" style="cursor: pointer;">
+                                EcoFlow DELTA PRO - Estação De Energia Portátil de 3600Wh
+                            </a>
+                        </h3>
+
+                        
+                        <div class="tray-kit-variation" data-tray-tst="kit.variation">
+                            <input type="hidden" id="variantSelectedType" value="">
+<input type="hidden" id="variantSelectedValue" value="">
+
+<div data-id="menuVars" data-tray-tst="it_has_variation" align="left" data-product-id="75" data-product-kit-id="883" data-url="/mvc/store/product/loadNextVariantDropDown/?loja=1323714" data-url-gallery="/mvc/store/product/variant_gallery/?loja=1323714" data-mandatory="1" data-multi-variant="0">
+    <div class="cor_variacao passo show_size_and_color_type" data-id="show_size_and_color_main_type">
+        <input type="hidden" name="variants_kit[]" data-id="selectedVariant">
+
+                                    <div class="texto_variacao"><h2>Escolha Voltagem</h2> <span id="cor_nome"></span></div>
+            
+            <ul data-id="lista_cor_variacao">
+                                                        
+                                                                                        
+                                                            <li data-variant-type="Voltagem" data-variant-value="110v" style="cursor:pointer;" data-id="29-13-883" data-image="https://images.tcdn.com.br/img/img_prod/1323714/180_estacao_de_energia_portatil_ecoflow_delta_pro_3600wh_13_1_5a06e871f650a1a9c729d06ad79ac162.jpg" data-image-full="https://images.tcdn.com.br/img/img_prod/1323714/estacao_de_energia_portatil_ecoflow_delta_pro_3600wh_13_1_5a06e871f650a1a9c729d06ad79ac162.jpg" data-price="16046.90" data-double-variant="0">
+                                                    <div id="cor_29" alt="110v" title="110v" class="" data-tray-tst="variation_first_color_0">110v</div>
+                                                <span style="display:none">110v</span>
+                    </li>
+
+                                                        
+                                                                                        
+                                                            <li data-variant-type="Voltagem" data-variant-value="220v" style="cursor:pointer;" data-id="31-13-883" data-image="https://images.tcdn.com.br/img/img_prod/1323714/180_estacao_de_energia_portatil_ecoflow_delta_pro_3600wh_13_1_5a06e871f650a1a9c729d06ad79ac162.jpg" data-image-full="https://images.tcdn.com.br/img/img_prod/1323714/estacao_de_energia_portatil_ecoflow_delta_pro_3600wh_13_1_5a06e871f650a1a9c729d06ad79ac162.jpg" data-price="16046.90" data-double-variant="0">
+                                                    <div id="cor_31" alt="220v" title="220v" class="" data-tray-tst="variation_first_color_1">220v</div>
+                                                <span style="display:none">220v</span>
+                    </li>
+
+                
+            </ul>
+
+            </div>
+
+    <div style="clear:both;">&nbsp;</div>
+
+    </div>
+
+                        </div>
+
+                        <div class="tray-kit-additional-info" data-tray-tst="kit.additional_info">
+                            
+                        </div>
+                    </div>
+
+                    <div class="tray-kit-unity" data-tray-tst="kit.unity">
+                        1 unidade
+                    </div>
+                </div>
+            </li>
+                    
+            
+            
+            <li class="tray-kit-item" data-price="1952.10" data-tray-tst="kit.item"  >
+
+                <input data-id="price-itens-kit" type="hidden" name="price_itens_kit[]" value="1952.10"/>
+
+                <div>
+                    <div class="tray-kit-image" data-image-full="https://images.tcdn.com.br/img/img_prod/1323714/ecoflow_painel_solar_portatil_220w_25_1_0384b3e963a85971b793af8757100cdd.jpg" data-image="https://images.tcdn.com.br/img/img_prod/1323714/180_ecoflow_painel_solar_portatil_220w_25_1_0384b3e963a85971b793af8757100cdd.jpg" data-tray-tst="kit.image">
+                                                    <img src="https://images.tcdn.com.br/img/img_prod/1323714/180_ecoflow_painel_solar_portatil_220w_25_1_0384b3e963a85971b793af8757100cdd.jpg" border="0" max-width="50" max-height="50"/>
+                                            </div>
+
+                    <div class="tray-kit-info" data-tray-tst="kit.info">
+                        <h3 class="tray-kit-name" data-tray-tst="kit.name">
+                            <a href="https://www.ecoflow-br.com.br/paineis-solares-portatil/ecoflow-painel-solar-portatil-220w" target="_blank" style="cursor: pointer;">
+                                Ecoflow Painel Solar Portátil 220W
+                            </a>
+                        </h3>
+
+                        
+                        <div class="tray-kit-variation" data-tray-tst="kit.variation">
+                            
+                        </div>
+
+                        <div class="tray-kit-additional-info" data-tray-tst="kit.additional_info">
+                                    <script language="javascript" type="text/javascript">
+            window.addEventListener('load', function() {
+                InformacaoAdicional.params = {"loja":"1323714","produto":"75","pagamento":"","calcularPontos":"ponto","bonusValor":""};
+                InformacaoAdicional.dados = [];
+                jQuery(".container").css("z-index","1");
+            }, false );
+        </script>
+                        </div>
+                    </div>
+
+                    <div class="tray-kit-unity" data-tray-tst="kit.unity">
+                        1 unidade
+                    </div>
+                </div>
+            </li>
+                </ul>
+    </div>
+    <a href="javascript:void(0);" data-id="show-all-products-kit" class="tray-kit-show-all" data-tray-tst="kit.show_all_products">
+        Ver todos os produtos do kit
+    </a>
+
+            <span id="span_erro_carrinho_kit" class="blocoAlerta" style="display: none;" data-tray-tst="kit.cart_error">
+            Selecione uma opção para cada variação do kit
+        </span>
+    
+
+
+
+				
+
+								
+
+				<span id="span_erro_carrinho" class="blocoAlerta" style="display:none;">Selecione uma opção para variação do produto</span>
+<span id="product-form-box" data-url-form="/mvc/store/product/variant_form/?loja=1323714" class="passo">
+            <div data-app="product.quantity" id="quantidade">
+                            <label class="color">
+                    Quantidade: 
+                    <input id="quant" name="quant" class="text" size="1" type="text" value="1" maxlength="5" onkeyup="mascara(this,numeros,event);">
+                </label>
+            
+                                                <span id="estoque_variacao"> / 45</span>
+                                    </div>
+                <div data-app="product.buy-button" id="bt_comprar" class="remove-bg" align="left">
+            <button  class='botao-commerce botao-comprar'  id='button-buy'  type='submit'  data-tray-tst='button_buy_product' ><span class="botao-commerce-img">Comprar</span></button>
+            <div id="loading_btn" align='left' style="display:none">
+                <img src="https://images.tcdn.com.br/commerce/assets/store/img/loading.gif" />Calculando ...
+            </div>
+        </div>
+    </span>
+
+				<div data-app="product.zip-box" class="produto-calcular-frete bg-tone-5 border-tone-5">
+    <div id="cepbox" class="cepbox">
+        <h6 class="cepbox-text color-tone-1">Simulador de Frete</h6>
+        <label for="cep1">CEP:</label>
+        <input data-app="product.zip1" name="cep1" autocomplete="zip-code" type="tel" class="text" id="cep1" value="" size="5" maxlength="5" onkeypress="ChecarTAB();" onkeyup="Mostra(this, 5); mascara(this,numeros,event);" onfocus="PararTAB(this);"> -
+        <input data-app="product.zip2" name="cep2" autocomplete="zip-code" type="tel" class="text" id="cep2" value="" size="3" maxlength="3" onkeyup="mascara(this,numeros,event);">
+        <a  class='botao-commerce botao-simular-frete'  href='#'  id='shippingSimulatorButton'  data-app='product.shipping-calculate'  data-url='/mvc/store/product/shipping/?nocache=691fc21b68fcb&loja=1323714&simular=ok&cep1=%s&cep2=%s&quantidade=%s&variacao=%s&id_produto=75&use_api=&additional_information='  data-title='KIT - Ecoflow DELTA PRO + Painel 220W'  data-modal-width='80%' >Calcular frete</a>
+    </div>
+    <span id="span_erro_cep" class="blocoAlerta" style="display:none;">Digite o seu CEP, por favor.</span>
+    <span id="span_erro_variacao" class="blocoAlerta" style="display:none;">Selecione uma opção para variação do produto</span>
+</div>
+
+				<div class="shipping-result" aria-live="polite"></div>
+				
+													
+								
+									
+<script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Product","description": " 
+
+
+	Capacidade de 3600 Wh e fornece uma potência de 3600 W na saída CA e no modo X-Boost até 7200 W.
+	Pode alimentar simultaneamente 5 tomadas CA e 6 saídas USB.
+	Recarregue com facilidade com o incrível Multi-Charge de 6.500 W, proporcionando um carregamento CA em apenas 2,7 horas.
+	Possibilidade de usar 4 maneiras de carregamento: AC, carro (12V), solar e USB-C.
+	Bateria LFP de longa duração de 10 anos. A química da bateria LFP fornece 3.000 ciclos até diminuir para 80% da capacidade. Isso representa 6 vezes mais ciclos do que a média do setor e é mais econômico.
+	Ideal para utilização como backup residencial, em Motorhomes e uso diário em ambientes rurais com muita queda de energia ou com falta dela.
+	Amplie a capacidade de 3,6 a 25 kWh com a bateria DELTA Pro Smart Extra.
+	Maximize a captação de energia com uma eficiência impressionante de 99% do MPPT, otimizando a geração solar a qualquer momento.
+	Gerencie sua energia de forma personalizada através do aplicativo, priorizando o carregamento solar ou CA, e visualize dados como energia de entrada e saída, níveis da bateria, entre outros.
+	Oferecemos uma garantia de 2 anos para garantir sua confiança no produto.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Compatível com as baterias Ecoflow River 2 Max, River 2 Pro e toda a linha Delta 2
+
+
+	Acelere o carregamento com a potente entrada solar de 220 W.
+	Alcance uma taxa de conversão notável de até 23%.
+	Construído com materiais duráveis e multicamadas para garantir resistência.
+	Estrutura autoportante com ângulo ajustável para máxima eficiência.
+	Bifacial, consegue absorver energia solar de seus 2 lados.
+	Design dobrável em peça única, proporcionando praticidade e facilidade de transporte.
+	Certificação à prova d'água IP68 para durabilidade em ambientes desafiadores.
+
+
+
+
+
+
+
+
+
+
+ ",
+        "name": "KIT - Ecoflow DELTA PRO + Painel 220W",
+        "image": "https://images.tcdn.com.br/img/img_prod/1323714/180_ecoflow_delta_pro_painel_220w_75_1_8c47cb1c56726484f90f14a33a1228de.jpg",
+        "url": "https://www.ecoflow-br.com.br/kits-ecoflow-placa-solar/ecoflow-delta-pro-painel-220w",
+        "gtin14": "",
+        "model": "",
+        "productID": "75",
+        "sku": "75",
+        "offers":
+            {
+            "@type": "Offer",
+            "url": "https://www.ecoflow-br.com.br/kits-ecoflow-placa-solar/ecoflow-delta-pro-painel-220w",
+            "availability": "https://schema.org/InStock",
+            "price": "17999.00",
+            "priceCurrency": "BRL",
+            "priceValidUntil": "2025-12-31"
+            }}
+</script>							</form>
+
+							<div
+	id="floating_buy_container"
+	class="product-details__floating-buy"
+	aria-hidden="true"
+>
+	<div class="product-details__floating-buy__image-container">
+					<img
+				class="product-details__floating-buy__image"
+				src="https://images.tcdn.com.br/img/img_prod/1323714/90_ecoflow_delta_pro_painel_220w_75_1_8c47cb1c56726484f90f14a33a1228de.jpg"
+				alt="KIT - Ecoflow DELTA PRO + Painel 220W"
+			>
+			</div>
+
+	<strong class="product-details__floating-buy__name">
+		KIT - Ecoflow DELTA PRO + Painel 220W
+	</strong>
+
+	<button
+		class="product-details__floating-buy__button bt bt--forward"
+		id="floating_buy_button"
+	>
+		<svg class="bt__icon icon icon-cart"><use xlink:href="#icon-cart"></use></svg>
+		<span class="bt__text">Comprar</span>
+	</button>					
+</div>						
+								</div>
+	</div>
+
+	<hr>
+
+		<div class="product-details__tabs">
+		<div
+			class="tabs"
+			
+		>
+											<h2
+					class="tab__header"
+					data-accordion-opened="true"
+				>
+					Descrição Geral
+				</h2>
+		
+				<div class="tab__body">
+																<div class="board_htm" itemprop="description">
+							<p> </p>
+
+<ul>
+	<li>Capacidade de 3600 Wh e fornece uma potência de 3600 W na saída CA e no modo X-Boost até 7200 W.</li>
+	<li>Pode alimentar simultaneamente 5 tomadas CA e 6 saídas USB.</li>
+	<li>Recarregue com facilidade com o incrível Multi-Charge de 6.500 W, proporcionando um carregamento CA em apenas 2,7 horas.</li>
+	<li>Possibilidade de usar 4 maneiras de carregamento: AC, carro (12V), solar e USB-C.</li>
+	<li>Bateria LFP de longa duração de 10 anos. A química da bateria LFP fornece 3.000 ciclos até diminuir para 80% da capacidade. Isso representa 6 vezes mais ciclos do que a média do setor e é mais econômico.</li>
+	<li>Ideal para utilização como backup residencial, em Motorhomes e uso diário em ambientes rurais com muita queda de energia ou com falta dela.</li>
+	<li>Amplie a capacidade de 3,6 a 25 kWh com a bateria DELTA Pro Smart Extra.</li>
+	<li>Maximize a captação de energia com uma eficiência impressionante de 99% do MPPT, otimizando a geração solar a qualquer momento.</li>
+	<li>Gerencie sua energia de forma personalizada através do aplicativo, priorizando o carregamento solar ou CA, e visualize dados como energia de entrada e saída, níveis da bateria, entre outros.</li>
+	<li>Oferecemos uma garantia de 2 anos para garantir sua confiança no produto.</li>
+</ul>
+
+<p><img alt="A Bateria Ecoflow Delta 2 Pro é a melhor solução para backup de energia" src="https://images.tcdn.com.br/img/editor/up/1323714/delta2proa.jpg" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+
+<p><img alt="O Delta 2 Pro pode energizar toda a sua casa" src="https://images.tcdn.com.br/img/editor/up/1323714/delta2prob.jpg" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+
+<p><img alt="Delta 2 Pro tem excelente estilo e desempenho" src="https://images.tcdn.com.br/img/editor/up/1323714/delta2proc.jpg" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+
+<p><img alt="aplicações do Ecoflow Delta 2 Pro" src="https://images.tcdn.com.br/img/editor/up/1323714/delta2prod.jpg" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+
+<p><img alt="recarga super rápida do Ecoflow Delta 2 Pro" src="https://images.tcdn.com.br/img/editor/up/1323714/delta2proe.jpg" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+
+<p><img alt="aplicações do Ecoflow Delta 2 Pro" src="https://images.tcdn.com.br/img/editor/up/1323714/delta2prof.jpg" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+
+<p><img alt="controle total do Ecoflow Delta 2 pro com o APP Ecoflow" src="https://images.tcdn.com.br/img/editor/up/1323714/delta2prog.jpg" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+
+<p><img alt="conteúdo da caixo do Ecoflow Delta 2 Pro" src="https://images.tcdn.com.br/img/editor/up/1323714/delta2proh.jpg" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+
+<hr />
+<p><strong>Compatível com as baterias Ecoflow River 2 Max, River 2 Pro e toda a linha Delta 2</strong></p>
+
+<ul>
+	<li>Acelere o carregamento com a potente entrada solar de 220 W.</li>
+	<li>Alcance uma taxa de conversão notável de até 23%.</li>
+	<li>Construído com materiais duráveis e multicamadas para garantir resistência.</li>
+	<li>Estrutura autoportante com ângulo ajustável para máxima eficiência.</li>
+	<li>Bifacial, consegue absorver energia solar de seus 2 lados.</li>
+	<li>Design dobrável em peça única, proporcionando praticidade e facilidade de transporte.</li>
+	<li>Certificação à prova d'água IP68 para durabilidade em ambientes desafiadores.</li>
+</ul>
+
+<p><img alt="A placa solar Ecoflow 220W tem função bifacial e é fácil de usar" src="https://images.tcdn.com.br/img/editor/up/1323714/placasolar220a.jpg" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+
+<p><img alt="painel solar Ecoflow 220W é bifacil e consegue maximizar a absorção de energia solar" src="https://images.tcdn.com.br/img/editor/up/1323714/placasolar220b.jpg" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+
+<p><img alt="Ecoflow painel solar 220W acompanha case" src="https://images.tcdn.com.br/img/editor/up/1323714/placasolar220c.jpg" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+
+<p><img alt="O painel solar Ecoflow 220W bifacial foi construido para durar" src="https://images.tcdn.com.br/img/editor/up/1323714/placasolar220d.jpg" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+
+<p> </p>
+						</div>
+									</div>
+											<h2
+					class="tab__header"
+					
+				>
+					Formas de Pagamento
+				</h2>
+		
+				<div class="tab__body">
+																						<a href="#" class="hidden" data-tab-container-id="#formasPagto" data-tab-url="/mvc/store/product/payment_options?loja=1323714&IdProd=75&IdVariacao=%s">Formas de Pagamento</a>
+						<div data-app="product.payment-methods" id="formasPagto" class="prodBox"></div>
+									</div>
+					</div>
+
+					<div class="product-details__details">
+				<h2 class="product-details__details__title">Detalhes</h2>
+
+				
+
+    <span class="dados-campo infoDisponibilidade" >Disponibilidade:</span> 
+    <strong class="dados-valor">
+        <span class="availability">
+            <span class="value-title" title="in_stock"></span> Disponível em 7 dias úteis
+        </span>
+    </strong>
+
+
+
+			</div>
+				
+				<div style="display:none"></div>
+		
+		<script>
+			themeData.actions['product-tabs'] = function () {
+				jQuery( function ($) {
+					var formasPagtoLink = document.querySelector('[data-tab-container-id="#formasPagto"]');
+
+					// Inclui conteudos por ajax nas abas de garantia e metodos de pagamento
+					$('#warranty_holder').load('');
+					$('#formasPagto').load($(formasPagtoLink).data('tab-url'));
+					$('#downloads_holder').load('');
+			
+					// Transpoe conteudo das abas personalizadas para seus destinos
+					$('.prodBox').each( function () {
+						var content = $(this).find('.board').html();
+						var target_id = $(this).attr('id');
+			
+						$('[data-target="'+target_id+'"]').html( content );
+					})
+
+					// Observer para recarregar as formas de pagamento quando uma variante e selecionada
+					if (formasPagtoLink) {
+						var observer = new MutationObserver(function(mutations) {
+							mutations.forEach(function(mutation) {
+								if (mutation.type == "attributes") {
+									$('#formasPagto').load(mutation.target.dataset.tabUrl);
+								}
+							});
+						});
+
+						observer.observe(formasPagtoLink, {
+							attributes: true,
+							attributeFilter: ['data-tab-url'],
+							characterData: true
+						});
+					}
+				});
+			};
+		</script>
+	</div>
+</div>
+
+
+
+	<hr>
+	
+	<div class="products-related">
+					
+							
+	
+	<div
+		id="showcase-wrapper-1559706039"
+		class="
+			showcase
+			showcase-
+			showcase---columns
+			
+			showcase--2-columns-mobile
+		"
+	>
+
+			<div
+			id="showcase__inner_1559706039"
+			class="
+				showcase__inner
+				showcase__inner--text-
+			"
+		>
+							<div class="showcase__box">
+											<h2 class="showcase__title">
+							Produtos Relacionados
+						</h2>
+					
+					
+									</div>
+			
+			<div class="showcase__slider" id="showcase-1559706039">
+									<div class="showcase__slide">
+						
+
+
+
+
+	
+<div
+	class="product
+		has-secondary-image
+		
+		
+	"
+	data-ga4-id="129"
+                data-ga4-name="KIT - Ecoflow DELTA 2 + Painel 220W"
+                data-ga4-price="8724.00"
+                data-ga4-brand=""
+                data-ga4-category="KITs e Combos;"
+                
+			id="product-137880199"
+	>
+
+								
+	
+	<span class="product__label product__label--sale product__label--showcase">
+					-4%
+			<span aria-hidden="true">Off</span>
+			<span class="visuallyhidden">de desconto</span>
+			</span>
+			
+	<div class="product__image-outline">
+		<a class="product__image-container product__image-container--with-button"	href="https://www.ecoflow-br.com.br/kits-e-combos/kit-ecoflow-delta-2-painel-220w-novo">
+			
+													
+							<img 
+																		class="product__image product__image--first img-responsive lazy"
+							data-original="https://images.tcdn.com.br/img/img_prod/1323714/180_kit_ecoflow_delta_2_painel_220w_novo_129_1_ddeb4975eb918c2224c16773e97b7487.jpg"
+							src="https://images.tcdn.com.br/files/1323714/themes/37/img/loading.gif?157099c09b67d6845b1af06d216981b7"
+																alt="KIT - Ecoflow DELTA 2 + Painel 220W"
+					height="285"
+					width="285"
+				>
+									<img 
+						class="product__image product__image--sec img-responsive lazy"
+						alt="KIT - Ecoflow DELTA 2 + Painel 220W"
+						width="283"
+						height="283"
+						data-src="https://images.tcdn.com.br/img/img_prod/1323714/180_kit_ecoflow_delta_2_painel_220w_novo_129_2_296abc92a381a7ec09066e8aab00c477.jpg"
+					>
+							
+		</a>
+	</div>
+
+				<div class="product__labels product__labels--showcase">
+		
+									<span class="product__label product__label--featured">Destaque</span>
+					
+		
+			</div>   
+	
+	<div class="product__info">
+		<h3
+			class="product__name"
+			title="KIT - Ecoflow DELTA 2 + Painel 220W"
+		>
+			<a
+				class="product__link"
+				href="https://www.ecoflow-br.com.br/kits-e-combos/kit-ecoflow-delta-2-painel-220w-novo"
+			>
+				KIT - Ecoflow DELTA 2 + Painel 220W
+			</a>
+		</h3>
+
+		
+		
+					<div class="product__offer">
+														
+													
+					<span class="product__price product__price--old">
+						<span class="product__price__label">De:</span>
+						R$
+						<span class="product__price__value">8.724,00</span>
+					</span>
+								
+												
+				<span class="product__price product__price--special" >
+																<span class="product__price__label">Por:</span>
+										R$
+					<span class="product__price__value">
+						<span content="8349.00">
+							8.349,00
+						</span>
+					</span>
+				</span>
+
+										</div>		
+		
+	</div>
+	
+	
+	
+		
+</div>					</div>
+									<div class="showcase__slide">
+						
+
+
+
+
+	
+<div
+	class="product
+		has-secondary-image
+		
+		
+	"
+	data-ga4-id="71"
+                data-ga4-name="KIT - Ecoflow DELTA 2 MAX + Painel 220W"
+                data-ga4-price="13412.00"
+                data-ga4-brand=""
+                data-ga4-category="KITs e Combos;"
+                
+			id="product-1451423703"
+	>
+
+								
+	
+	<span class="product__label product__label--sale product__label--showcase">
+					-10%
+			<span aria-hidden="true">Off</span>
+			<span class="visuallyhidden">de desconto</span>
+			</span>
+			
+	<div class="product__image-outline">
+		<a class="product__image-container product__image-container--with-button"	href="https://www.ecoflow-br.com.br/kits-ecoflow-placa-solar/ecoflow-delta-2-max-painel-220w">
+			
+													
+							<img 
+																		class="product__image product__image--first img-responsive lazy"
+							data-original="https://images.tcdn.com.br/img/img_prod/1323714/180_ecoflow_delta_2_max_painel_220w_71_1_cc8f1eee6ec2ad11c895ab0be3d2de0c.jpg"
+							src="https://images.tcdn.com.br/files/1323714/themes/37/img/loading.gif?157099c09b67d6845b1af06d216981b7"
+																alt="KIT - Ecoflow DELTA 2 MAX + Painel 220W"
+					height="285"
+					width="285"
+				>
+									<img 
+						class="product__image product__image--sec img-responsive lazy"
+						alt="KIT - Ecoflow DELTA 2 MAX + Painel 220W"
+						width="283"
+						height="283"
+						data-src="https://images.tcdn.com.br/img/img_prod/1323714/180_ecoflow_delta_2_max_painel_220w_71_2_85f0dcac79827038e1afb5b995adc2d8.jpg"
+					>
+							
+		</a>
+	</div>
+
+				<div class="product__labels product__labels--showcase">
+		
+		
+		
+			</div>   
+	
+	<div class="product__info">
+		<h3
+			class="product__name"
+			title="KIT - Ecoflow DELTA 2 MAX + Painel 220W"
+		>
+			<a
+				class="product__link"
+				href="https://www.ecoflow-br.com.br/kits-ecoflow-placa-solar/ecoflow-delta-2-max-painel-220w"
+			>
+				KIT - Ecoflow DELTA 2 MAX + Painel 220W
+			</a>
+		</h3>
+
+		
+		
+					<div class="product__offer">
+														
+													
+					<span class="product__price product__price--old">
+						<span class="product__price__label">De:</span>
+						R$
+						<span class="product__price__value">13.412,00</span>
+					</span>
+								
+												
+				<span class="product__price product__price--special" >
+																<span class="product__price__label">Por:</span>
+										R$
+					<span class="product__price__value">
+						<span content="11969.00">
+							11.969,00
+						</span>
+					</span>
+				</span>
+
+										</div>		
+		
+	</div>
+	
+	
+	
+		
+</div>					</div>
+									<div class="showcase__slide">
+						
+
+
+
+
+	
+<div
+	class="product
+		has-secondary-image
+		
+		
+	"
+	data-ga4-id="77"
+                data-ga4-name="KIT - Ecoflow DELTA PRO + Painel 400W"
+                data-ga4-price="24998.00"
+                data-ga4-brand=""
+                data-ga4-category="KITs e Combos;"
+                
+			id="product-1660908972"
+	>
+
+		
+	<div class="product__image-outline">
+		<a class="product__image-container product__image-container--with-button"	href="https://www.ecoflow-br.com.br/kits-ecoflow-placa-solar/ecoflow-delta-pro-painel-400w">
+			
+													
+							<img 
+																		class="product__image product__image--first img-responsive lazy"
+							data-original="https://images.tcdn.com.br/img/img_prod/1323714/180_ecoflow_delta_pro_painel_400w_77_1_5e7abb3728845879044e529f6597bf9e.jpg"
+							src="https://images.tcdn.com.br/files/1323714/themes/37/img/loading.gif?157099c09b67d6845b1af06d216981b7"
+																alt="KIT - Ecoflow DELTA PRO + Painel 400W"
+					height="285"
+					width="285"
+				>
+									<img 
+						class="product__image product__image--sec img-responsive lazy"
+						alt="KIT - Ecoflow DELTA PRO + Painel 400W"
+						width="283"
+						height="283"
+						data-src="https://images.tcdn.com.br/img/img_prod/1323714/180_ecoflow_delta_pro_painel_400w_77_2_5a06e871f650a1a9c729d06ad79ac162.jpg"
+					>
+							
+		</a>
+	</div>
+
+				<div class="product__labels product__labels--showcase">
+		
+		
+		
+			</div>   
+	
+	<div class="product__info">
+		<h3
+			class="product__name"
+			title="KIT - Ecoflow DELTA PRO + Painel 400W"
+		>
+			<a
+				class="product__link"
+				href="https://www.ecoflow-br.com.br/kits-ecoflow-placa-solar/ecoflow-delta-pro-painel-400w"
+			>
+				KIT - Ecoflow DELTA PRO + Painel 400W
+			</a>
+		</h3>
+
+		
+		
+					<div class="product__offer">
+						<p class="product__status product__status--out-of-stock">Esgotado!</p>
+			</div>		
+		
+	</div>
+	
+	
+	
+		
+</div>					</div>
+									<div class="showcase__slide">
+						
+
+
+
+
+	
+<div
+	class="product
+		has-secondary-image
+		
+		
+	"
+	data-ga4-id="137"
+                data-ga4-name="KIT - Ecoflow River 2 PRO + Painel Solar 220W"
+                data-ga4-price="5797.00"
+                data-ga4-brand=""
+                data-ga4-category="KITs e Combos;"
+                
+			id="product-329709973"
+	>
+
+								
+	
+	<span class="product__label product__label--sale product__label--showcase">
+					-12%
+			<span aria-hidden="true">Off</span>
+			<span class="visuallyhidden">de desconto</span>
+			</span>
+			
+	<div class="product__image-outline">
+		<a class="product__image-container product__image-container--with-button"	href="https://www.ecoflow-br.com.br/kits-e-combos/kit-ecoflow-river-2-pro-painel-220w">
+			
+													
+							<img 
+																		class="product__image product__image--first img-responsive lazy"
+							data-original="https://images.tcdn.com.br/img/img_prod/1323714/180_kit_ecoflow_river_2_pro_painel_220w_137_1_a0095d3bbc699dc805f0a000c557a76a.jpg"
+							src="https://images.tcdn.com.br/files/1323714/themes/37/img/loading.gif?157099c09b67d6845b1af06d216981b7"
+																alt="KIT - Ecoflow River 2 PRO + Painel Solar 220W"
+					height="285"
+					width="285"
+				>
+									<img 
+						class="product__image product__image--sec img-responsive lazy"
+						alt="KIT - Ecoflow River 2 PRO + Painel Solar 220W"
+						width="283"
+						height="283"
+						data-src="https://images.tcdn.com.br/img/img_prod/1323714/180_kit_ecoflow_river_2_pro_painel_220w_137_2_447c872ebe8bbbd92376bbb26629121f.jpg"
+					>
+							
+		</a>
+	</div>
+
+				<div class="product__labels product__labels--showcase">
+		
+		
+		
+			</div>   
+	
+	<div class="product__info">
+		<h3
+			class="product__name"
+			title="KIT - Ecoflow River 2 PRO + Painel Solar 220W"
+		>
+			<a
+				class="product__link"
+				href="https://www.ecoflow-br.com.br/kits-e-combos/kit-ecoflow-river-2-pro-painel-220w"
+			>
+				KIT - Ecoflow River 2 PRO + Painel Solar 220W
+			</a>
+		</h3>
+
+		
+		
+					<div class="product__offer">
+														
+													
+					<span class="product__price product__price--old">
+						<span class="product__price__label">De:</span>
+						R$
+						<span class="product__price__value">5.797,00</span>
+					</span>
+								
+												
+				<span class="product__price product__price--special" >
+																<span class="product__price__label">Por:</span>
+										R$
+					<span class="product__price__value">
+						<span content="5057.00">
+							5.057,00
+						</span>
+					</span>
+				</span>
+
+										</div>		
+		
+	</div>
+	
+	
+	
+		
+</div>					</div>
+							</div>
+
+					</div>
+	</div>
+	</div>
+
+
+											
+																
+									</div>
+				
+									<div class="centralizado">
+																			
+													
+		
+	<div class="
+		banner__container
+		banner--bottom__container
+		
+		
+	">
+							<div class="banner banner--bottom">
+									<img
+													src="https://images.tcdn.com.br/files/1323714/themes/37/img/loading.gif?157099c09b67d6845b1af06d216981b7"
+							data-original="https://images.tcdn.com.br/img/img_prod/1323714/1722005609_banner_baixo.png"
+												alt=""
+						title=""
+						width="1200"
+						height="200"
+						class="banner__image lazy"
+					>
+							</div>
+			</div>
+											</div>
+							</main>
+			
+			<footer
+	class="
+		footer
+		
+	"
+>
+	
+			<div
+			class="
+				footer__line-1
+				footer__line-1--model-2
+			"
+		>
+			<div class="centralizado">
+				<form class="newsletter-form" action="/mvc/store/newsletter/?loja=1323714" method="POST">
+	<input type="hidden" name="loja" value="1323714">
+	
+	<h4 class="visuallyhidden">Newsletter</h4>
+	
+	<p class="newsletter-form__cta">
+					Assine nossa Newsletter!
+			</p>
+
+	<label for="newsletter_name" class="visuallyhidden">Nome</label>
+
+	<input
+		class="newsletter-form__input"
+		id="newsletter_name"
+		name="name"
+		type="text"
+		aria-label="Nome"
+		placeholder="Digite seu nome"
+		required
+	>      
+
+	<label for="newsletter_email" class="visuallyhidden">E-mail</label>
+
+	<input
+		class="newsletter-form__input"
+		id="newsletter_email"
+		name="email"
+		type="email"
+		aria-label="E-mail"
+		placeholder="Digite seu e-mail"
+		required
+	>
+
+	<input
+		type="text"
+		name="phone"
+		id="phone"
+		autocomplete="off"
+		aria-label="N&atilde;o preencha este campo; mantenha-o vazio para o formul&aacute;rio ser devidamente enviado."
+		class="newsletter-form__pot"
+		tabindex="-1"
+	>
+
+	<button class="newsletter-form__button bt">
+					Assinar
+			</button>
+</form>			</div>
+		</div>
+			
+	<div
+		class="
+			footer__line-2
+			footer__line-2--model-1
+		"
+	>
+		<div class="centralizado footer__line-2__centralizado">
+																
+								
+			<div class="footer__line-2__column">
+				<nav class="pages-menu" aria-label="Institucional">
+	
+	<ul class="pages-menu__list">
+						
+					
+					
+					
+					
+					
+					
+					
+					
+		
+																																																																																																		
+																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																												
+																<li class="pages-menu__item">
+						<a
+							class="pages-menu__link"
+							href="/empresa"
+							title="Sobre a empresa AVlight Brasil"
+						>
+							Sobre a empresa AVlight Brasil
+						</a>
+						
+													
+					</li>					
+																<li class="pages-menu__item">
+						<a
+							class="pages-menu__link"
+							href="/como-comprar"
+							title="Como comprar"
+						>
+							Como comprar
+						</a>
+						
+													
+					</li>					
+																<li class="pages-menu__item">
+						<a
+							class="pages-menu__link"
+							href="/seguranca"
+							title="Seguranca"
+						>
+							Seguranca
+						</a>
+						
+													
+					</li>					
+																<li class="pages-menu__item">
+						<a
+							class="pages-menu__link"
+							href="/envio"
+							title="Envio"
+						>
+							Envio
+						</a>
+						
+													
+					</li>					
+																<li class="pages-menu__item">
+						<a
+							class="pages-menu__link"
+							href="/pagamento"
+							title="Pagamento"
+						>
+							Pagamento
+						</a>
+						
+													
+					</li>					
+																<li class="pages-menu__item">
+						<a
+							class="pages-menu__link"
+							href="/politica-de-garantia"
+							title="Política de Garantia"
+						>
+							Política de Garantia
+						</a>
+						
+													
+					</li>					
+																<li class="pages-menu__item">
+						<a
+							class="pages-menu__link"
+							href="/privacidade"
+							title="Política de Privacidade"
+						>
+							Política de Privacidade
+						</a>
+						
+													
+					</li>					
+																<li class="pages-menu__item">
+						<a
+							class="pages-menu__link"
+							href="/trocas-e-devolucoes"
+							title="Trocas e devoluções"
+						>
+							Trocas e devoluções
+						</a>
+						
+													
+					</li>					
+										
+							<li class="pages-menu__item">
+					<a
+						class="pages-menu__link"
+						href="/contato"
+						title="Contato"
+					>
+						Contato
+					</a>
+				</li>
+						</ul>
+</nav>			</div>
+	
+			<div class="footer__line-2__column">
+				
+
+<aside class="contact-info ">
+	<h4 class="visuallyhidden">
+		Contato
+	</h4>
+	
+			<div class="contact-info__group">
+							
+									
+					<a href="tel:1931134300" class="contact-info__item">
+				<svg class="icon icon-phone contact-info__icon"><use xlink:href="#icon-phone"></use></svg>
+				<span class="contact-info__text">(19)  3113-4300</span>
+			</a>
+		
+				
+			
+
+											<a
+					href="https://api.whatsapp.com/send?phone=551931134300"
+					class="contact-info__item"
+					target="_blank"
+					rel="noopener noreferrer external"
+				>
+							<svg class="icon icon-whatsapp contact-info__icon"><use xlink:href="#icon-whatsapp"></use></svg>
+				<span class="contact-info__text">1931134300</span>
+							</a>
+								</div>
+	
+			<div class="contact-info__group">
+													
+							<a href="mailto:vendas@ecoflow-br.com.br" class="contact-info__item">
+					<svg class="icon icon-envelope contact-info__icon"><use xlink:href="#icon-envelope"></use></svg>
+					<span class="contact-info__text">vendas@ecoflow-br.com.br</span>
+				</a>
+			
+						
+				
+		</div>
+	</aside>				
+
+
+			</div>
+	
+			<div class="footer__line-2__column">
+						
+	<aside class="opening-hours" aria-label="Atendimento">
+		<svg class="icon icon-clock opening-hours__icon"><use xlink:href="#icon-clock"></use></svg>
+		<div class="opening-hours__text">
+			Segunda a Sexta das 8h até 17h
+		</div>			
+	</aside>
+					<aside class="address-info" aria-label="Localiza&ccedil;&atilde;o">
+		<svg class="icon icon-map-pin address-info__icon"><use xlink:href="#icon-map-pin"></use></svg>
+		
+		<div class="address-info__text">
+			<span>Alameda Mercúrio</span><span></span><span></span><span></span><span>, Indaiatuba </span><span>, SP</span><span>, 13347662</span><a
+					href="https://www.google.com/maps/place/AVlight+Brasil/@-23.140426,-47.2346925,17z/data=!3m1!4b1!4m6!3m5!1s0x94cf4d4fa6680b83:0xf5773344c7295162!8m2!3d-23.140431!4d-47.2321176!16s%2Fg%2F11twq5z0b_?entry=ttu"
+					target="_blank"
+					rel="noopener noreferrer external"
+					class="address-info__map-link"
+					aria-label="Ver no Mapa"
+					title="Ver no Mapa"
+				><svg class="icon icon-external-link address-info__map-link__icon"><use xlink:href="#icon-external-link"></use></svg></a>		</div>			
+	</aside>
+
+			</div>
+			
+			<div class="footer__line-2__column">
+					<aside class="payment-methods" aria-label="Formas de Pagamento">
+					<div class="payment-methods__block">
+				<h5 class="payment-methods__type">
+											&Agrave; Vista
+										
+				</h5>
+
+				<ul class="payment-methods__options">
+											<li class="payment-methods__option">
+							<img
+								class="payment-methods__icon lazy"
+								src="https://images.tcdn.com.br/files/1323714/themes/37/img/loading.gif?157099c09b67d6845b1af06d216981b7"
+								data-original="https://images.tcdn.com.br/commerce/assets/store/img/icons/formas_pagamento/pag_peqboletotraycheckout.png?02c3f90aa79309a630bbe2313db3bf02"
+								alt="Boleto - Vindi"
+								title="Boleto - Vindi"
+								width="33"
+								height="27"
+							>
+						</li>
+											<li class="payment-methods__option">
+							<img
+								class="payment-methods__icon lazy"
+								src="https://images.tcdn.com.br/files/1323714/themes/37/img/loading.gif?157099c09b67d6845b1af06d216981b7"
+								data-original="https://images.tcdn.com.br/commerce/assets/store/img/icons/formas_pagamento/pag_peqtransfbradescotraycheckout.png?02c3f90aa79309a630bbe2313db3bf02"
+								alt="Transf. Bradesco"
+								title="Transf. Bradesco"
+								width="33"
+								height="27"
+							>
+						</li>
+											<li class="payment-methods__option">
+							<img
+								class="payment-methods__icon lazy"
+								src="https://images.tcdn.com.br/files/1323714/themes/37/img/loading.gif?157099c09b67d6845b1af06d216981b7"
+								data-original="https://images.tcdn.com.br/commerce/assets/store/img/icons/formas_pagamento/pag_peqtransfbbtraycheckout.png?02c3f90aa79309a630bbe2313db3bf02"
+								alt="Transf. Banco do Brasil"
+								title="Transf. Banco do Brasil"
+								width="33"
+								height="27"
+							>
+						</li>
+											<li class="payment-methods__option">
+							<img
+								class="payment-methods__icon lazy"
+								src="https://images.tcdn.com.br/files/1323714/themes/37/img/loading.gif?157099c09b67d6845b1af06d216981b7"
+								data-original="https://images.tcdn.com.br/commerce/assets/store/img/icons/formas_pagamento/pag_peqpix.png?02c3f90aa79309a630bbe2313db3bf02"
+								alt="Pix - Vindi"
+								title="Pix - Vindi"
+								width="33"
+								height="27"
+							>
+						</li>
+										
+				</ul>
+			</div>
+					<div class="payment-methods__block">
+				<h5 class="payment-methods__type">
+											Parcelado
+										
+				</h5>
+
+				<ul class="payment-methods__options">
+											<li class="payment-methods__option">
+							<img
+								class="payment-methods__icon lazy"
+								src="https://images.tcdn.com.br/files/1323714/themes/37/img/loading.gif?157099c09b67d6845b1af06d216981b7"
+								data-original="https://images.tcdn.com.br/commerce/assets/store/img/icons/formas_pagamento/pag_peqcartavisatraycheckout.png?02c3f90aa79309a630bbe2313db3bf02"
+								alt="Cartão Visa - Vindi"
+								title="Cartão Visa - Vindi"
+								width="33"
+								height="27"
+							>
+						</li>
+											<li class="payment-methods__option">
+							<img
+								class="payment-methods__icon lazy"
+								src="https://images.tcdn.com.br/files/1323714/themes/37/img/loading.gif?157099c09b67d6845b1af06d216981b7"
+								data-original="https://images.tcdn.com.br/commerce/assets/store/img/icons/formas_pagamento/pag_peqmastercardtraycheckout.png?02c3f90aa79309a630bbe2313db3bf02"
+								alt="Cartão MasterCard - Vindi"
+								title="Cartão MasterCard - Vindi"
+								width="33"
+								height="27"
+							>
+						</li>
+											<li class="payment-methods__option">
+							<img
+								class="payment-methods__icon lazy"
+								src="https://images.tcdn.com.br/files/1323714/themes/37/img/loading.gif?157099c09b67d6845b1af06d216981b7"
+								data-original="https://images.tcdn.com.br/commerce/assets/store/img/icons/formas_pagamento/pag_peqdinerstraycheckout.png?02c3f90aa79309a630bbe2313db3bf02"
+								alt="Cartão Diners - Vindi"
+								title="Cartão Diners - Vindi"
+								width="33"
+								height="27"
+							>
+						</li>
+											<li class="payment-methods__option">
+							<img
+								class="payment-methods__icon lazy"
+								src="https://images.tcdn.com.br/files/1323714/themes/37/img/loading.gif?157099c09b67d6845b1af06d216981b7"
+								data-original="https://images.tcdn.com.br/commerce/assets/store/img/icons/formas_pagamento/pag_peqamextraycheckout.png?02c3f90aa79309a630bbe2313db3bf02"
+								alt="Cartão Amex - Vindi"
+								title="Cartão Amex - Vindi"
+								width="33"
+								height="27"
+							>
+						</li>
+											<li class="payment-methods__option">
+							<img
+								class="payment-methods__icon lazy"
+								src="https://images.tcdn.com.br/files/1323714/themes/37/img/loading.gif?157099c09b67d6845b1af06d216981b7"
+								data-original="https://images.tcdn.com.br/commerce/assets/store/img/icons/formas_pagamento/pag_peqelotraycheckout.png?02c3f90aa79309a630bbe2313db3bf02"
+								alt="Cartão Elo - Vindi"
+								title="Cartão Elo - Vindi"
+								width="33"
+								height="27"
+							>
+						</li>
+										
+				</ul>
+			</div>
+				
+	</aside>
+
+					<aside class="security" aria-label="Seguran&ccedil;a">
+		<ul class="security__seals">
+						
+							<li class="security__seal">
+					<center>
+            <a href='https://www.lojaprotegida.com.br/1323714' target='_blank' rel='noopener'>
+                <img src="//images.tcdn.com.br/commerce/assets/store/img/selo_lojaprotegida.gif?02c3f90aa79309a630bbe2313db3bf02" alt="Loja Protegida" title="Loja Protegida" border="0" />
+
+            </a>
+        </center>
+				</li>
+					</ul>
+	</aside>
+			</div>
+		</div>		
+	</div>
+	
+						
+	<div class="footer__line-3">
+		<div class="centralizado footer__line-3__centralizado">
+			<div class="footer__message">
+									Razão Social: AvLight Brasil Tecnologia Led LTDA. CNPJ: 17.605.105/0001-77 - Alameda Mercúrio, 225 - American Park Empresarial Nr, Indaiatuba
+							</div>
+			
+			<a
+				href="https://www.strongway.com.br"
+				target="_blank"
+				rel="noopener noreferrer external"
+				class="strongway-signature"
+				aria-label="Autoria do Tema: Strongway Webstudio"
+			>
+				<img
+					src="https://images.tcdn.com.br/files/1323714/themes/37/img/logotipo-strongway-escuro.svg?157099c09b67d6845b1af06d216981b7"
+					class="strongway-signature__image"
+					alt="Strongway Webstudio"
+					width="73"
+					height="15"
+				>
+			</a>
+		</div>
+	</div>
+
+	<div class="footer__line-4">
+		<div data-tray-tst="logo_tray" id="NavLogoTray">
+                        <span class="logotray-message">Tecnologia <a href=http://www.tray.com.br/?utm_source=rodape&utm_medium=lojas&utm_campaign=1323714&utm_term=Varejo target="_blank" rel="nofollow">TrayCommerce</a></span>
+                <br/>
+    <span data-tray-tst="page_load_info" class="timelogotray">
+        Load time: 1.042 secs - 20-11-2025 22:36:28 - node: commerce-web28-generic-lw - store
+    </span>
+</div>
+	</div>
+	
+	
+	</footer>
+			<div class="tray-messages">
+		
+	</div>		</div>
+		
+				
+
+<div class="modal fade" id="modal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-center">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close" id="modal-close-button"><span aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title" id="myModalLabel1"></h4>
+            </div>
+
+            <div class="modal-body">
+                <img class="loader" src="https://images.tcdn.com.br/commerce/assets/store/img/loading.svg" alt="load" style="display:none" loading="lazy" width="48" height="48" />
+
+                <div id="modal-content"></div>
+            </div>
+
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+<div data-module="render" data-render="snippets/cart_preview"></div>
+
+<div class="modal fade" id="modal-form" tabindex="-1" role="dialog" aria-labelledby="myModalLabel2" aria-hidden="true" >
+    <div class="modal-dialog modal-dialog-center">
+        <div class="modal-content" data-tray-tst="modal">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close" id="modal-close-button"><span aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title" id="myModalLabel2"></h4>
+            </div>
+
+            <div class="modal-body">
+                <img class="loader" src="https://images.tcdn.com.br/commerce/assets/store/img/loading.svg" alt="load" style="display:none" loading="lazy" width="48" height="48" />
+
+                <div class="wrapper" id="wrapper" align="center">
+                    <div id="Body" align="left" style="min-width: 0;">
+                        <div id="div1bg" align="center" class=" background-no-color background-no-image background-pos-no background-no-repeat">
+                            <div id="div2bg" class="center" align="left" style="width: auto;">
+                                <div id="NavCentral" class="">
+                                    <div id="dive7rCenterTop"></div>
+                                    <div id="Page" class="font-default">
+
+                                        <div id="modal-form-content" style="padding-bottom:10px"></div>
+
+                                    </div>
+                                    <div id="dive7rCenterBottom"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="modal-footer">
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<iframe id="modal-form-iframe" height="0" width="0" frameborder="0" marginwidth="0" marginheight="0" style="display:none"></iframe>
+
+<!-- Inicio bloco bottom --><!-- Fim bloco bottom -->
+
+
+            <script type="text/javascript" src="https://images.tcdn.com.br/commerce/assets/store/js/dist/pageview.min.js?02c3f90aa79309a630bbe2313db3bf02" id="pageview-script" async defer="" data-store="1323714" data-product-id="137"></script>
+    
+
+
+		
+	
+		
+	
+
+
+	<div
+		class="
+			floating-whatsapp
+			floating-whatsapp--right
+					"
+		id="floating-whatsapp"
+	>
+		<a
+			href="https://api.whatsapp.com/send?phone=551931134300"
+			class="bt bt--whatsapp "
+			target="_blank"
+			rel="noopener noreferrer external"
+			aria-label="Chamar no Whatsapp: 1931134300"
+		>
+			<svg class="icon icon-whatsapp bt__icon"><use xlink:href="#icon-whatsapp"></use></svg>
+			<span class="bt__text hidden-xs hidden-sm">Atendimento</span>
+		</a>
+	</div>
+
+
+
+
+
+							<script type="text/javascript" src="//images.tcdn.com.br/commerce/assets/store/js/dist/jquery-3.6.0.min.js?02c3f90aa79309a630bbe2313db3bf02" rel="preload" ></script>
+			
+								<script type="text/javascript" src="//images.tcdn.com.br/commerce/assets/store/js/pag-lazy.js?02c3f90aa79309a630bbe2313db3bf02" ></script>
+			
+								<script type="text/javascript" src="//images.tcdn.com.br/commerce/assets/store/js/ga4.js?02c3f90aa79309a630bbe2313db3bf02" ></script>
+			
+								<script type="text/javascript" src="//images.tcdn.com.br/commerce/assets/store/js/dist/formas_pagamento.min.js?02c3f90aa79309a630bbe2313db3bf02" ></script>
+			
+								<script type="text/javascript" src="//images.tcdn.com.br/commerce/assets/store/js/dist/autocomplete.min.js?02c3f90aa79309a630bbe2313db3bf02" ></script>
+			
+								<script type="text/javascript" src="//images.tcdn.com.br/pmax/static/main.js?caid=ddqUCKvBl9IZELK6nJo-&ctid=16697990450&pmax=a1721dbafc07e898f1bcb06b2a6aa40c&d19d3cdb27e715b0cb2cc036a863ee2b&02c3f90aa79309a630bbe2313db3bf02&02c3f90aa79309a630bbe2313db3bf02" async="true" ></script>
+			
+								<script type="text/javascript" src="//images.tcdn.com.br/commerce/assets/store/js/dist/facebook-conversion.js?pixel=434990196071933&12722a535bd2cdb1c831ea0ca3bc3612=&02c3f90aa79309a630bbe2313db3bf02&02c3f90aa79309a630bbe2313db3bf02" async="true" ></script>
+			
+								<script type="text/javascript" src="//images.tcdn.com.br/commerce/assets/store/js/reCAPTCHA.js?02c3f90aa79309a630bbe2313db3bf02" ></script>
+			
+								<script type="text/javascript" src="//images.tcdn.com.br/commerce/assets/store/js/dist/jquery-migrate-3.3.2.min.js?02c3f90aa79309a630bbe2313db3bf02" ></script>
+			
+								<script type="text/javascript" src="//images.tcdn.com.br/commerce/assets/store/js/dist/bootstrap-3.4.1.min.js?02c3f90aa79309a630bbe2313db3bf02" ></script>
+			
+								<script type="text/javascript" src="//images.tcdn.com.br/commerce/assets/store/js/dist/logoTrayMessageOverride.min.js?02c3f90aa79309a630bbe2313db3bf02" defer="true" ></script>
+			
+								<script type="text/javascript" src="//images.tcdn.com.br/commerce/assets/store/js/vendors/jquery.lazyload.min.js?02c3f90aa79309a630bbe2313db3bf02" ></script>
+			
+								<script type="text/javascript" src="//images.tcdn.com.br/commerce/assets/store/js/dist/prototype.1.7.3.min.js?02c3f90aa79309a630bbe2313db3bf02" ></script>
+			
+								<script type="text/javascript" src="//images.tcdn.com.br/commerce/assets/store/js/msdropdown/js/jquery.dd.js?02c3f90aa79309a630bbe2313db3bf02" ></script>
+			
+								<script type="text/javascript" src="//images.tcdn.com.br/commerce/assets/store/js/dist/informacao_adicional.min.js?02c3f90aa79309a630bbe2313db3bf02" rel="preload" ></script>
+			
+								<script type="text/javascript" src="//images.tcdn.com.br/commerce/assets/store/js/dist/showSizeAndColor.min.js?02c3f90aa79309a630bbe2313db3bf02" ></script>
+			
+								<script type="text/javascript" src="//images.tcdn.com.br/commerce/assets/store/js/dist/additional_information.min.js?02c3f90aa79309a630bbe2313db3bf02" ></script>
+			
+						
+								<script type="text/javascript" src="//images.tcdn.com.br/commerce/assets/store/js/dist/LiveshopAlert.js?02c3f90aa79309a630bbe2313db3bf02" ></script>
+			
+								<script type="text/javascript" src="//images.tcdn.com.br/commerce/assets/store/js/dist/funcoes-2.0.min.js?02c3f90aa79309a630bbe2313db3bf02" ></script>
+			
+								
+			
+	
+<script src="https://images.tcdn.com.br/files/1323714/themes/37/js/min/vue.min.js?157099c09b67d6845b1af06d216981b7"></script>
+
+<script type="text/javascript" src="/mvc/store/js/dist/application-2.0.min.js?02c3f90aa79309a630bbe2313db3bf02"rel="preload"></script>
+
+<script src="https://images.tcdn.com.br/files/1323714/themes/37/js/min/slick.min.js?157099c09b67d6845b1af06d216981b7"></script>
+<script src="https://images.tcdn.com.br/files/1323714/themes/37/js/min/jquery.fitvids.min.js?157099c09b67d6845b1af06d216981b7"></script>	
+<script src="https://images.tcdn.com.br/files/1323714/themes/37/js/min/jquery.toggleitem.min.js?157099c09b67d6845b1af06d216981b7"></script>
+<script src="https://images.tcdn.com.br/files/1323714/themes/37/js/min/toastr.min.js?157099c09b67d6845b1af06d216981b7"></script>
+
+<script>
+	themeData.page = jQuery('html');
+
+	jQuery.each( themeData.actions, function (index, action) {
+		action();
+	});
+</script>
+
+<script src="https://images.tcdn.com.br/files/1323714/themes/37/js/min/theme.min.js?157099c09b67d6845b1af06d216981b7"></script>
+
+
+	<script src="https://images.tcdn.com.br/files/1323714/themes/37/js/min/lazy-load-secondary-image.min.js?157099c09b67d6845b1af06d216981b7"></script>
+
+
+
+
+
+
+
+
+
+
+			<script src="https://images.tcdn.com.br/files/1323714/themes/37/js/min/theme-gallery.min.js?157099c09b67d6845b1af06d216981b7"></script>
+		<script src="https://images.tcdn.com.br/files/1323714/themes/37/js/min/photoswipe.min.js?157099c09b67d6845b1af06d216981b7"></script>
+		<script src="https://images.tcdn.com.br/files/1323714/themes/37/js/min/photoswipe-ui-default.min.js?157099c09b67d6845b1af06d216981b7"></script>
+		<script src="https://images.tcdn.com.br/files/1323714/themes/37/js/min/imagesloaded.pkgd.min.js?157099c09b67d6845b1af06d216981b7"></script>
+	
+	<script src="https://images.tcdn.com.br/files/1323714/themes/37/js/min/jquery.tabs.min.js?157099c09b67d6845b1af06d216981b7"></script>
+	<script src="https://images.tcdn.com.br/files/1323714/themes/37/js/min/jquery-accessible-accordion-aria.min.js?157099c09b67d6845b1af06d216981b7"></script>
+	<script src="https://images.tcdn.com.br/files/1323714/themes/37/js/min/page-product.min.js?157099c09b67d6845b1af06d216981b7"></script>
+
+			<script src="https://images.tcdn.com.br/files/1323714/themes/37/js/min/floating-buy-button.min.js?157099c09b67d6845b1af06d216981b7"></script>
+	
+
+
+<!-- Começo script externo -->
+Boas -vindas a AVlight Brasil! Como nós podemos te ajudar hoje?
+<!-- Fim script externo -->
+
+
+	<!-- Root element of PhotoSwipe. Must have class pswp. -->
+<div class="pswp" tabindex="-1" role="dialog" aria-hidden="true">
+
+<!-- Background of PhotoSwipe. 
+ It's a separate element as animating opacity is faster than rgba(). -->
+<div class="pswp__bg"></div>
+
+<!-- Slides wrapper with overflow:hidden. -->
+<div class="pswp__scroll-wrap">
+
+<!-- Container that holds slides. 
+	PhotoSwipe keeps only 3 of them in the DOM to save memory.
+	Don't modify these 3 pswp__item elements, data is added later on. -->
+<div class="pswp__container">
+	<div class="pswp__item"></div>
+	<div class="pswp__item"></div>
+	<div class="pswp__item"></div>
+</div>
+
+<!-- Default (PhotoSwipeUI_Default) interface on top of sliding area. Can be changed. -->
+<div class="pswp__ui pswp__ui--hidden">
+
+	<div class="pswp__top-bar">
+
+		<!--  Controls are self-explanatory. Order can be changed. -->
+
+		<div class="pswp__counter"></div>
+
+		<button class="pswp__button pswp__button--close" title="Close (Esc)"></button>
+
+		<button class="pswp__button pswp__button--share" title="Share"></button>
+
+		<button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button>
+
+		<button class="pswp__button pswp__button--zoom" title="Zoom in/out"></button>
+
+		<!-- Preloader demo https://codepen.io/dimsemenov/pen/yyBWoR -->
+		<!-- element will get class pswp__preloader--active when preloader is running -->
+		<div class="pswp__preloader">
+			<div class="pswp__preloader__icn">
+			  <div class="pswp__preloader__cut">
+				<div class="pswp__preloader__donut"></div>
+			  </div>
+			</div>
+		</div>
+	</div>
+
+	<div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+		<div class="pswp__share-tooltip"></div> 
+	</div>
+
+	<button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)">
+	</button>
+
+	<button class="pswp__button pswp__button--arrow--right" title="Next (arrow right)">
+	</button>
+
+	<div class="pswp__caption">
+		<div class="pswp__caption__center"></div>
+	</div>
+
+</div>
+
+
+	<script>
+		document.addEventListener("DOMContentLoaded", function () {
+    let precoDe = document.querySelector("#precoDe");
+    if (precoDe) {
+        precoDe.childNodes.forEach(node => {
+            if (node.nodeType === 3 && node.nodeValue.includes("De")) {
+                node.nodeValue = node.nodeValue.replace("De", "Parcelado:").trim();
+            }
+        });
+    }
+});
+
+	</script>
+	
+            
+    </body>
+</html>
