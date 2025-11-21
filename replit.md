@@ -149,6 +149,8 @@ O workflow está configurado para executar automaticamente:
 
 - **SQLite3 Puro**: Não usa SQLAlchemy para melhor performance e compatibilidade com Render
 - **Sessões Flask**: Carrinho de compras persiste na sessão do usuário
+- **Context Processor**: Injeta categorias automaticamente em todos os templates
+- **Gerenciamento de Conexões**: Blocos try-finally garantem que conexões SQLite sejam sempre fechadas
 - **Imagens**: URLs do Unsplash como placeholder (substituir por imagens reais)
 - **Responsivo**: Mobile-first design com breakpoint em 768px
 - **SEO**: Meta tags, títulos e descrições otimizadas
@@ -156,6 +158,9 @@ O workflow está configurado para executar automaticamente:
 
 ## Data de Criação
 Novembro de 2024
+
+## Última Atualização
+21 de Novembro de 2025 - Aplicação testada, otimizada e pronta para produção
 
 ## Preferências do Usuário
 - Desenvolvimento em Português (PT-BR)
